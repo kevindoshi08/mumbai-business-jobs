@@ -9,7 +9,7 @@
   "006f64f484083902": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Colombia, Remote; Colombia; Remote - Colombia",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "0172c5b97cb3bb13": {
@@ -21,7 +21,7 @@
   "017dc612a1a7ccb8": {
    "checked": "2026-11-17T12:21:21+00:00",
    "location": "Bengaluru, India; Bengaluru",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 5
   },
   "019f4b2a2fdc1854": {
@@ -35,12 +35,6 @@
    "location": "Faridkot, PB, India",
    "seen": "2026-12-16T21:19:14+00:00",
    "years": 0
-  },
-  "02960923d3768870": {
-   "checked": "2026-11-13T17:50:24+00:00",
-   "location": "Bangalore, India; India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 2
   },
   "02b6d30ac8358139": {
    "checked": "2026-11-13T17:50:06+00:00",
@@ -57,7 +51,7 @@
   "02fb84aebd9f5a05": {
    "checked": "2026-11-13T17:50:09+00:00",
    "location": "Kurukshetra, HR, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "032590c7699bec4a": {
@@ -69,13 +63,13 @@
   "03634df91ae30e47": {
    "checked": "2026-11-17T12:21:22+00:00",
    "location": "Rajahmundry, Andhra Pradhesh, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "0477a5ea64f4ad44": {
    "checked": "2026-12-22T10:40:21+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "04aa2f682f6013f6": {
@@ -105,7 +99,7 @@
   "0566afdbffa2ae47": {
    "checked": "2026-12-08T14:49:31+00:00",
    "location": "Bhopal, MP, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "05bf28b775d927a9": {
@@ -114,16 +108,10 @@
    "seen": "2026-12-12T18:49:12+00:00",
    "years": 3
   },
-  "05fa1c9b0e63c8d6": {
-   "checked": "2026-11-13T17:49:50+00:00",
-   "location": "Mumbai, MH (On-site)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
   "0686bac736773ee8": {
    "checked": "2026-12-08T14:49:31+00:00",
    "location": "Surat, GJ, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "0686d07d598c080f": {
@@ -162,12 +150,6 @@
    "seen": "2026-11-18T20:48:33+00:00",
    "years": 4
   },
-  "07ee75de9af6c234": {
-   "checked": "2026-11-13T17:49:39+00:00",
-   "location": "Bangalore, India; Hyderabad, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 3
-  },
   "0804f763aece7b75": {
    "checked": "2026-11-13T17:49:47+00:00",
    "location": "Mumbai - Hiranandani (Hybrid)",
@@ -189,25 +171,25 @@
   "09918e2de028a66a": {
    "checked": "2026-11-13T17:50:10+00:00",
    "location": "Srinagar, Jammu & Kashmir, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "09a8a5d3e8e444a8": {
    "checked": "2026-12-19T17:14:44+00:00",
    "location": "Mumbai",
-   "seen": "2026-12-29T11:30:35+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 5
-  },
-  "09b033f5642380d7": {
-   "checked": "2026-11-13T17:49:55+00:00",
-   "location": "Karnataka, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 12
   },
   "0a8dfc89a64faba5": {
    "checked": "2026-12-21T11:04:47+00:00",
    "location": "IND-Maharashtra-Mumbai (On-site)",
    "seen": "2026-12-29T11:30:35+00:00",
+   "years": null
+  },
+  "0a9c937782ea05d1": {
+   "checked": "2026-12-30T19:49:51+00:00",
+   "location": "Mumbai, India",
+   "seen": "2026-12-30T19:49:51+00:00",
    "years": null
   },
   "0b811caac34a601d": {
@@ -219,7 +201,7 @@
   "0c0e4fa710bbfb4d": {
    "checked": "2026-12-16T06:04:07+00:00",
    "location": "Philippines Remote",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "0c2f68ddfb94976a": {
@@ -240,16 +222,10 @@
    "seen": "2026-11-22T19:55:00+00:00",
    "years": null
   },
-  "0d567ca97816378c": {
-   "checked": "2026-11-13T17:49:34+00:00",
-   "location": "Mumbai Maharashtra India (Hybrid)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 5
-  },
   "0d7970d5682922a9": {
    "checked": "2026-11-13T17:50:07+00:00",
    "location": "Guntur, AP, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "0d7f7acea5616304": {
@@ -257,18 +233,6 @@
    "location": "Mumbai, Maharashtra, India (Onsite)",
    "seen": "2026-12-30T11:09:23+00:00",
    "years": 7
-  },
-  "0dfa84988a11f51c": {
-   "checked": "2026-11-13T17:49:44+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 3
-  },
-  "0e29828f7ac5150c": {
-   "checked": "2026-11-13T17:49:45+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 1
   },
   "0e3173d7e31cd326": {
    "checked": "2026-11-24T14:11:06+00:00",
@@ -279,14 +243,8 @@
   "0eb27915006b9803": {
    "checked": "2026-11-13T17:49:37+00:00",
    "location": "Mumbai, India; Hyderabad, India",
-   "seen": "2026-12-18T17:48:12+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 8
-  },
-  "0f77550551201e6f": {
-   "checked": "2026-11-13T17:49:54+00:00",
-   "location": "India (Remote)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
   },
   "0fb804d43347775a": {
    "checked": "2026-11-13T17:49:53+00:00",
@@ -315,7 +273,7 @@
   "10c34b928b2e9786": {
    "checked": "2026-12-10T18:47:46+00:00",
    "location": "Thanjavur, TN, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 2
   },
   "10ee8b386e976bff": {
@@ -339,13 +297,13 @@
   "114c53e6f0b21cef": {
    "checked": "2026-11-13T17:50:06+00:00",
    "location": "Kolkata, WB, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "117b45df4969c326": {
    "checked": "2026-11-13T17:50:05+00:00",
    "location": "Visakhapatnam, AP, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "118aa1b0171118b4": {
@@ -360,18 +318,6 @@
    "seen": "2026-11-19T20:54:34+00:00",
    "years": null
   },
-  "12be47213fc44099": {
-   "checked": "2026-11-13T17:50:01+00:00",
-   "location": "Bengaluru, KA, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 6
-  },
-  "12eb43d778b0686f": {
-   "checked": "2026-11-13T17:49:40+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 8
-  },
   "134ebab10760ade7": {
    "checked": "2026-11-13T17:50:24+00:00",
    "location": "Delhi, India; India",
@@ -384,12 +330,6 @@
    "seen": "2026-11-28T20:27:36+00:00",
    "years": null
   },
-  "14e7c78675d9ab91": {
-   "checked": "2026-11-13T17:49:45+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
   "151461f8d6ce85d1": {
    "checked": "2026-11-13T17:50:11+00:00",
    "location": "Goa, Goa, India",
@@ -399,7 +339,7 @@
   "158453bb9bafac67": {
    "checked": "2026-12-17T10:23:28+00:00",
    "location": "Mumbai, India; Coimbatore, India",
-   "seen": "2026-12-18T17:48:12+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 8
   },
   "16043d0d090b420a": {
@@ -435,7 +375,7 @@
   "17950e21848a61bd": {
    "checked": "2026-12-17T10:24:04+00:00",
    "location": "Bangalore, India; Mumbai, India (Hybrid)",
-   "seen": "2026-12-29T11:30:35+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "17c9897d443172c3": {
@@ -459,7 +399,7 @@
   "182d41999747202a": {
    "checked": "2026-12-14T19:56:12+00:00",
    "location": "Dahisar, Mumbai",
-   "seen": "2026-12-26T10:31:13+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 4
   },
   "1871193dcfb4f15d": {
@@ -519,7 +459,7 @@
   "1c0a9bcb09e00286": {
    "checked": "2026-12-28T22:52:08+00:00",
    "location": "Dehradun, UK, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "1c3d31cbc78cd1cf": {
@@ -615,7 +555,7 @@
   "21bca1c02c9ac0de": {
    "checked": "2026-11-18T12:07:50+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 1
   },
   "21fb9e8e6c21ad3a": {
@@ -627,14 +567,8 @@
   "228dcfbfdbf4e863": {
    "checked": "2026-11-13T17:50:06+00:00",
    "location": "Shillong, ML, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
-  },
-  "22a2b7704aec9952": {
-   "checked": "2026-11-13T17:49:44+00:00",
-   "location": "Chennai, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 4
   },
   "2353d3022a75dc0b": {
    "checked": "2026-12-17T10:23:58+00:00",
@@ -645,7 +579,7 @@
   "23a985a7654ae2ef": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "North Carolina, USA, Remote; Tennessee, USA, Remote; Charlotte; Raleigh; Remote - North Carolina; Remote - Tennessee",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "2643fcb85f8584fe": {
@@ -657,7 +591,7 @@
   "2656c7a2bf6cecfd": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Bengaluru, India; Bengaluru",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "26ab1565cd9c7121": {
@@ -723,7 +657,7 @@
   "2fbf15c157be6d49": {
    "checked": "2026-11-13T17:50:22+00:00",
    "location": "Bengaluru, India; Mumbai, India; Mumbai, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 5
   },
   "3056e911ddbd96e4": {
@@ -735,7 +669,7 @@
   "307a120531f4d4d2": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote; Remote - Michigan; Remote - Ohio; Remote - Pennsylvania",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "30cfa2f62c1ef7ca": {
@@ -759,7 +693,7 @@
   "3195f6468eeb4732": {
    "checked": "2026-12-17T18:00:00+00:00",
    "location": "Rajkot, GJ, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 2
   },
   "31fa083377402db5": {
@@ -795,7 +729,7 @@
   "3376d4696dc36aee": {
    "checked": "2026-11-13T17:50:05+00:00",
    "location": "Chennai, TN, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "339b957634c79b29": {
@@ -849,7 +783,7 @@
   "38139052594ec3ee": {
    "checked": "2026-12-03T15:14:07+00:00",
    "location": "Goa, Maharashtra, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 2
   },
   "384f5d17b554b3c6": {
@@ -867,7 +801,7 @@
   "3996247b6cdd8f3c": {
    "checked": "2026-11-13T17:50:24+00:00",
    "location": "Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote; Chicago; Michigan; Ohio; Texas",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 7
   },
   "39e3971adcfb84fa": {
@@ -903,19 +837,19 @@
   "3c5e7fad7ecc1a80": {
    "checked": "2026-11-13T17:50:17+00:00",
    "location": "Sikar, RJ, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "3c67a039dee117c4": {
    "checked": "2026-11-20T20:38:49+00:00",
    "location": "California Remote; Colorado Remote; San Francisco, CA, United States; US Remote West Coast",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 1
   },
   "3d597878a6595999": {
    "checked": "2026-12-17T10:23:33+00:00",
    "location": "Hyderabad, India",
-   "seen": "2026-12-18T17:48:12+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "3da7fef470cda99c": {
@@ -933,7 +867,7 @@
   "3eabfa878bc4b612": {
    "checked": "2026-12-23T19:13:58+00:00",
    "location": "Jammu, Jammu and Kashmir, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "3fbfba2af89a77e9": {
@@ -945,7 +879,7 @@
   "3fd696895c93fb81": {
    "checked": "2026-12-14T19:56:04+00:00",
    "location": "Hyderabad, India",
-   "seen": "2026-12-18T17:48:12+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 8
   },
   "4059fdeb69f7fe92": {
@@ -963,20 +897,14 @@
   "4150c2378ba3ee8b": {
    "checked": "2026-11-13T17:50:14+00:00",
    "location": "Delhi, DL, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "41df29dd43ed3bec": {
    "checked": "2026-12-08T14:49:32+00:00",
    "location": "Jalandhar, PB, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
-  },
-  "436c7478152475f6": {
-   "checked": "2026-11-13T17:49:54+00:00",
-   "location": "India (Remote)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
   },
   "43fa8c6fc557ca4b": {
    "checked": "2026-12-12T06:01:08+00:00",
@@ -1041,7 +969,7 @@
   "472266cce5cfd351": {
    "checked": "2026-11-13T17:50:16+00:00",
    "location": "Mumbai, MH, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "474554ae9cc70ece": {
@@ -1059,13 +987,13 @@
   "48d6019c42e0a819": {
    "checked": "2026-11-13T17:50:16+00:00",
    "location": "Kurnool, AP, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "48e17b159b07f466": {
    "checked": "2026-12-01T21:52:43+00:00",
    "location": "Ahmedabad, GJ, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 2
   },
   "494e1de7b711ce74": {
@@ -1077,7 +1005,7 @@
   "49500698ea9c4bde": {
    "checked": "2026-12-17T10:23:47+00:00",
    "location": "Hyderabad, India; Bangalore, India",
-   "seen": "2026-12-18T17:48:12+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 7
   },
   "497d6162d0eadec9": {
@@ -1107,7 +1035,7 @@
   "4c425ab7425551f9": {
    "checked": "2026-11-13T17:50:18+00:00",
    "location": "Panipat, HR, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "4cfa4e394d8ef159": {
@@ -1137,25 +1065,25 @@
   "4e3bb8475f0dd306": {
    "checked": "2026-12-15T23:43:11+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "4ee5063d3467ded1": {
    "checked": "2026-11-18T20:48:33+00:00",
    "location": "Florida, USA, Remote; North Carolina, USA, Remote; Boston; New York; Remote - Florida; Remote - North Carolina; Remote - Rhode Island",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 7
   },
   "4f26aa678115a3d9": {
    "checked": "2026-11-13T17:50:22+00:00",
    "location": "Mumbai",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 4
   },
   "4f974f9dcd4060bb": {
    "checked": "2026-12-11T06:03:05+00:00",
    "location": "Roorkee, UK, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "4fcfc0dbaa03cb7f": {
@@ -1173,7 +1101,7 @@
   "503bb47cd59ca568": {
    "checked": "2026-12-23T19:13:57+00:00",
    "location": "India; Bangalore",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "5082b68049e6b3e7": {
@@ -1182,22 +1110,16 @@
    "seen": "2026-12-28T22:51:46+00:00",
    "years": null
   },
-  "50df327f7d2f78d5": {
-   "checked": "2026-11-13T17:49:36+00:00",
-   "location": "Mumbai, Nirlon Knowledge Park",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 2
-  },
   "51318c56529dd6c0": {
    "checked": "2026-12-24T19:05:31+00:00",
    "location": "Ahmedabad, GJ, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "516d9d27ec1bbd8d": {
    "checked": "2026-11-13T17:49:55+00:00",
    "location": "IN, Maharashtra, Mumbai (On-site)",
-   "seen": "2026-12-29T20:17:32+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "5189be26438c3527": {
@@ -1209,7 +1131,7 @@
   "51a72e5129e9bb87": {
    "checked": "2026-11-13T17:50:20+00:00",
    "location": "Hyderabad, TS, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "522c1017b1798231": {
@@ -1227,7 +1149,7 @@
   "53dcdf27ebbb2359": {
    "checked": "2026-11-13T17:49:38+00:00",
    "location": "Hyderabad, India",
-   "seen": "2026-12-18T17:48:12+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 5
   },
   "5402752e56e442a9": {
@@ -1275,7 +1197,7 @@
   "56923ce3a64410fd": {
    "checked": "2026-11-13T17:50:12+00:00",
    "location": "Gwalior, MP, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "56e98d2df1770004": {
@@ -1296,16 +1218,10 @@
    "seen": "2026-12-17T10:23:35+00:00",
    "years": 5
   },
-  "588980823af5d4a7": {
-   "checked": "2026-11-13T17:49:41+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
   "58d151a93507e121": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Florida, USA, Remote; Remote - Florida",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "5948724a21fd6009": {
@@ -1313,12 +1229,6 @@
    "location": "Delhi, DL, India",
    "seen": "2026-12-25T18:55:16+00:00",
    "years": 3
-  },
-  "597808982eab974e": {
-   "checked": "2026-11-13T17:49:57+00:00",
-   "location": "India - Mumbai",
-   "seen": "2026-11-15T11:24:59+00:00",
-   "years": 10
   },
   "599b11601b18839e": {
    "checked": "2026-11-13T17:49:53+00:00",
@@ -1341,19 +1251,19 @@
   "5b439310cde8783b": {
    "checked": "2026-12-26T10:31:16+00:00",
    "location": "Pune, India; Kolkata, India; Vijayawada, India; Noida, India; Gurgaon, India; Chennai, India; Hyderabad, India; Ahmedabad, India; New Delhi, India; Lucknow, India; Bangalore, India; Thane, India; Mumbai, India (Remote)",
-   "seen": "2026-12-29T11:30:35+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 4
   },
   "5b976c9f7fc31bde": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "India; Gurugram",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 8
   },
   "5c3c00aa4e535dc8": {
    "checked": "2026-11-13T17:49:42+00:00",
    "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 5
   },
   "5d4c5628a63b545e": {
@@ -1371,31 +1281,19 @@
   "5dd5a270bbd0d3c1": {
    "checked": "2026-11-18T20:48:33+00:00",
    "location": "Remote - Washington D.C.",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 5
-  },
-  "5e1d41a81f02440d": {
-   "checked": "2026-11-13T17:49:45+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 4
   },
   "5ea2909ac21aa6b1": {
    "checked": "2026-11-13T17:50:15+00:00",
    "location": "Jaipur, RJ, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 4
-  },
-  "5f0cfff9a83711f9": {
-   "checked": "2026-11-13T17:49:49+00:00",
-   "location": "Mumbai, MH (On-site)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
   },
   "5fb7fbf60e3cdebd": {
    "checked": "2026-11-17T21:12:47+00:00",
    "location": "Los Angeles, California; Remote - California; San Francisco, California; New Hampshire",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 7
   },
   "5fecc757167d5531": {
@@ -1431,13 +1329,13 @@
   "6122f9bf29810247": {
    "checked": "2026-11-13T17:50:00+00:00",
    "location": "Ambur, TN, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 2
   },
   "618e534b53b99160": {
    "checked": "2026-12-17T18:00:00+00:00",
    "location": "Greater Noida, UP, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "628b8df7044b6ad8": {
@@ -1458,23 +1356,11 @@
    "seen": "2026-12-18T17:48:12+00:00",
    "years": 3
   },
-  "6588d75ad2dc42a6": {
-   "checked": "2026-11-13T17:49:46+00:00",
-   "location": "Chennai, India",
-   "seen": "2026-11-15T11:24:59+00:00",
-   "years": 1
-  },
   "65cea8cb0dff1d4a": {
    "checked": "2026-11-13T17:50:11+00:00",
    "location": "Pune, MH, India",
    "seen": "2026-11-19T20:54:34+00:00",
    "years": 0
-  },
-  "6604e2b738b11c33": {
-   "checked": "2026-11-13T17:49:50+00:00",
-   "location": "Mumbai, MH (On-site)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 3
   },
   "66384482efdd1f65": {
    "checked": "2026-11-13T17:50:16+00:00",
@@ -1485,7 +1371,7 @@
   "66776cfa3aa6b06d": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Bengaluru, India; Bengaluru",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 10
   },
   "67b80f47f4a9930a": {
@@ -1497,7 +1383,7 @@
   "6844bcab9351ebed": {
    "checked": "2026-11-13T17:49:59+00:00",
    "location": "Mumbai, Maharashtra, India",
-   "seen": "2026-12-29T20:17:32+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 4
   },
   "6935919390596821": {
@@ -1539,7 +1425,7 @@
   "6b304b913f2b9950": {
    "checked": "2026-12-23T19:13:58+00:00",
    "location": "Tirupati, AP, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "6b5129692d7a2760": {
@@ -1547,12 +1433,6 @@
    "location": "IND-Mumbai-One World Center",
    "seen": "2026-12-22T10:40:16+00:00",
    "years": null
-  },
-  "6b83b4d2417c5bd4": {
-   "checked": "2026-11-13T17:49:36+00:00",
-   "location": "Mumbai, Nirlon Knowledge Park",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 8
   },
   "6ca0fb7f95845a4c": {
    "checked": "2026-11-14T10:49:41+00:00",
@@ -1566,12 +1446,6 @@
    "seen": "2026-12-14T19:55:56+00:00",
    "years": 3
   },
-  "6e334335c7f6a219": {
-   "checked": "2026-11-13T17:49:46+00:00",
-   "location": "Hyderabad, India",
-   "seen": "2026-11-15T11:24:59+00:00",
-   "years": 1
-  },
   "6f68510f30f134f5": {
    "checked": "2026-11-25T13:23:34+00:00",
    "location": "Bengaluru, KA, India",
@@ -1584,12 +1458,6 @@
    "seen": "2026-12-29T20:17:32+00:00",
    "years": 5
   },
-  "70d7428c56cdd8cc": {
-   "checked": "2026-11-13T17:50:08+00:00",
-   "location": "Patna, BR, India",
-   "seen": "2026-11-15T11:24:59+00:00",
-   "years": 3
-  },
   "7152b07b91352eb7": {
    "checked": "2026-11-13T17:50:19+00:00",
    "location": "Mumbai, MH, India",
@@ -1599,7 +1467,7 @@
   "717110e35b25abb4": {
    "checked": "2026-11-13T17:50:12+00:00",
    "location": "Kolkata, WB, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "7187b76292beb6d9": {
@@ -1611,7 +1479,7 @@
   "71b8e8237679a8de": {
    "checked": "2026-11-13T17:50:00+00:00",
    "location": "India - Mumbai; India - Mumbai - Remote (Office - Based)",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "71f2d026aa41f254": {
@@ -1620,34 +1488,10 @@
    "seen": "2026-12-21T11:04:46+00:00",
    "years": 2
   },
-  "73041e6084fcebbd": {
-   "checked": "2026-11-13T17:49:43+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
   "7327d2c8c4c32f3b": {
    "checked": "2026-12-17T10:23:49+00:00",
    "location": "Mumbai, MH (On-site)",
    "seen": "2026-12-18T17:48:12+00:00",
-   "years": 3
-  },
-  "737e6a7788d99f74": {
-   "checked": "2026-11-13T17:49:49+00:00",
-   "location": "Mumbai, MH (On-site)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 4
-  },
-  "7386329b3efeb14d": {
-   "checked": "2026-11-13T17:49:45+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
-  "73ad0238960d9341": {
-   "checked": "2026-11-13T17:49:42+00:00",
-   "location": "Hyderabad, India",
-   "seen": "2026-11-15T19:02:10+00:00",
    "years": 3
   },
   "7436563647c82e4a": {
@@ -1659,7 +1503,7 @@
   "74ad79367ee12426": {
    "checked": "2026-12-10T18:47:46+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "74bb606a0a3d2c99": {
@@ -1701,7 +1545,7 @@
   "780eaed359341823": {
    "checked": "2026-11-13T17:50:17+00:00",
    "location": "Coimbatore, TN, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 4
   },
   "7871f6aef020136c": {
@@ -1709,12 +1553,6 @@
    "location": "Mumbai, MH (On-site)",
    "seen": "2026-12-18T17:48:12+00:00",
    "years": 1
-  },
-  "789e1a775859d467": {
-   "checked": "2026-11-13T17:49:47+00:00",
-   "location": "Mumbai - Hiranandani (Hybrid)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 3
   },
   "79479373783999ca": {
    "checked": "2026-11-17T21:12:47+00:00",
@@ -1731,7 +1569,7 @@
   "7a115b589a4cbf02": {
    "checked": "2026-11-13T17:50:09+00:00",
    "location": "Mumbai, MH, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "7a4d68d3238a5b2f": {
@@ -1743,13 +1581,13 @@
   "7b51849347f917c0": {
    "checked": "2026-11-13T17:50:19+00:00",
    "location": "Mumbai, MH, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "7b6d525f75278842": {
    "checked": "2026-12-11T20:00:04+00:00",
    "location": "Bangalore, India; India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "7be9a4fd501f2077": {
@@ -1757,18 +1595,6 @@
    "location": "Raipur, CG, India",
    "seen": "2026-12-11T06:03:05+00:00",
    "years": 0
-  },
-  "7bec6975e9d0c761": {
-   "checked": "2026-11-13T17:49:54+00:00",
-   "location": "Baddi, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
-  "7c10bd9ce54171ea": {
-   "checked": "2026-11-13T17:49:51+00:00",
-   "location": "Mumbai, MH (On-site)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 3
   },
   "7c5a3a5d5eef22a8": {
    "checked": "2026-11-13T17:49:53+00:00",
@@ -1779,13 +1605,13 @@
   "7c5c23d494919b4e": {
    "checked": "2026-11-13T17:50:03+00:00",
    "location": "Pune, MH, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 4
   },
   "7c9af15ab29a2c15": {
    "checked": "2026-11-13T17:50:13+00:00",
    "location": "Jaisalmer, RJ, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "7cb0bcd220469fb4": {
@@ -1803,7 +1629,7 @@
   "7da00e82d131e606": {
    "checked": "2026-11-19T20:54:40+00:00",
    "location": "Mumbai, India (Onsite Only)",
-   "seen": "2026-12-29T11:30:35+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 8
   },
   "7dd0250591528221": {
@@ -1815,7 +1641,7 @@
   "7df3b701abd1cfdb": {
    "checked": "2026-12-17T10:23:46+00:00",
    "location": "Hyderabad, India; Bangalore, India",
-   "seen": "2026-12-18T17:48:12+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "7f2b20732e076ce1": {
@@ -1839,7 +1665,7 @@
   "7f9d1021c4fb41c9": {
    "checked": "2026-12-04T21:06:00+00:00",
    "location": "IN, Maharashtra, Mumbai (On-site)",
-   "seen": "2026-12-29T20:17:32+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 8
   },
   "8004fd3adfda2e61": {
@@ -1851,25 +1677,13 @@
   "8019be33fd792ce8": {
    "checked": "2026-12-22T10:40:20+00:00",
    "location": "India - Hyderabad; India - Bangalore; India - Pune; India - Mumbai; India - Gurgaon (Office - Flexible)",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "809ad37d31f9dbf3": {
    "checked": "2026-12-17T10:23:47+00:00",
    "location": "Mumbai, MH; Pune, MH (On-site)",
    "seen": "2026-12-18T17:48:12+00:00",
-   "years": null
-  },
-  "80b1d263cf907107": {
-   "checked": "2026-11-13T17:49:55+00:00",
-   "location": "IN, Maharashtra, Mumbai (Remote)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
-  "819723850fc79807": {
-   "checked": "2026-11-13T17:49:41+00:00",
-   "location": "Hyderabad, India",
-   "seen": "2026-11-15T19:02:10+00:00",
    "years": null
   },
   "81985741a5321bfd": {
@@ -1890,12 +1704,6 @@
    "seen": "2026-11-16T11:57:55+00:00",
    "years": 0
   },
-  "84824fb313f930b5": {
-   "checked": "2026-11-13T17:49:38+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
   "8498240006eeac88": {
    "checked": "2026-11-13T17:50:03+00:00",
    "location": "Ajmer, RJ, India",
@@ -1911,7 +1719,7 @@
   "851062d3a90ee949": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Remote - Washington; Remote - California",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 7
   },
   "85496ef346ec9ca9": {
@@ -1929,13 +1737,13 @@
   "864f4fbcd2dcf949": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Bengaluru, India; Bengaluru",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "86b18db32b261ca7": {
    "checked": "2026-11-13T17:49:46+00:00",
    "location": "Gurugram - Horizon; Mumbai - Maker Maxity (Hybrid)",
-   "seen": "2026-12-29T20:17:32+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "86b9501f8215fc0d": {
@@ -1953,7 +1761,7 @@
   "86f8c9e6bee2ec24": {
    "checked": "2026-11-13T17:50:06+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "87301676799bd1f9": {
@@ -1977,7 +1785,7 @@
   "88f3bda53525c0f6": {
    "checked": "2026-11-13T17:50:19+00:00",
    "location": "Ahmedabad, GJ, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "8976efdc939d8de2": {
@@ -2002,12 +1810,6 @@
    "checked": "2026-12-17T10:24:02+00:00",
    "location": "IND Mumbai - CHub Town Solaris; IND - Gujarat - Valsad (Field)",
    "seen": "2026-12-30T11:09:23+00:00",
-   "years": null
-  },
-  "8ca4b326e8c00752": {
-   "checked": "2026-11-13T17:49:54+00:00",
-   "location": "India (Remote)",
-   "seen": "2026-11-15T19:02:10+00:00",
    "years": null
   },
   "8cd8938ea0b018e5": {
@@ -2061,13 +1863,13 @@
   "9043fee2d0242e33": {
    "checked": "2026-12-29T11:30:35+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "904cb807df2b5310": {
    "checked": "2026-12-17T10:23:37+00:00",
    "location": "Hyderabad, India",
-   "seen": "2026-12-18T17:48:12+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "906b706acdf81184": {
@@ -2082,28 +1884,22 @@
    "seen": "2026-12-28T12:13:15+00:00",
    "years": 0
   },
-  "918fe7358d73c288": {
-   "checked": "2026-11-13T17:49:55+00:00",
-   "location": "Bhiwandi, Mumbai",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 3
-  },
   "91ca4fb50bca4854": {
    "checked": "2026-12-17T10:23:41+00:00",
    "location": "Gurugram - Horizon; Mumbai - Maker Maxity (Hybrid)",
-   "seen": "2026-12-29T20:17:32+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "91e7d69f9a1f9692": {
    "checked": "2026-12-04T04:44:01+00:00",
    "location": "Mumbai, India (Hybrid)",
-   "seen": "2026-12-29T11:30:35+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "9217a8eae6d8e002": {
    "checked": "2026-11-13T17:50:16+00:00",
    "location": "Hyderabad, TS, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "924ca01e167c9fe5": {
@@ -2121,25 +1917,19 @@
   "9323145847a6841d": {
    "checked": "2026-12-14T19:56:08+00:00",
    "location": "Kolkata, WB, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "9372b90b3d59a6f2": {
    "checked": "2026-12-29T11:30:35+00:00",
    "location": "Mumbai, MH, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 2
   },
   "93842ecc8f3d705b": {
    "checked": "2026-11-24T14:11:05+00:00",
    "location": "Bangalore, India; India",
-   "seen": "2026-12-30T11:09:23+00:00",
-   "years": null
-  },
-  "95a07b5ea556b81e": {
-   "checked": "2026-11-13T17:49:38+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "96b9259f5c733387": {
@@ -2175,7 +1965,7 @@
   "984c982280cebd78": {
    "checked": "2026-11-13T17:50:22+00:00",
    "location": "Vadodara, GJ, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "98519639c111ddcd": {
@@ -2214,18 +2004,6 @@
    "seen": "2026-11-22T19:55:00+00:00",
    "years": null
   },
-  "9a2059684484d903": {
-   "checked": "2026-11-13T17:49:36+00:00",
-   "location": "Mumbai, Hazarimal Somani Marg",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
-  "9ad8ce203cc65cc4": {
-   "checked": "2026-11-13T17:49:50+00:00",
-   "location": "Navi Mumbai, MH (On-site)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
   "9ae8578a3a62f4a9": {
    "checked": "2026-11-13T17:49:52+00:00",
    "location": "Mumbai, MH (On-site)",
@@ -2241,7 +2019,7 @@
   "9b07cfd48aabd6d4": {
    "checked": "2026-11-27T12:59:59+00:00",
    "location": "Srinagar, Jammu & Kashmir, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "9b2d556e5296fefc": {
@@ -2250,22 +2028,16 @@
    "seen": "2026-12-04T04:43:46+00:00",
    "years": 10
   },
-  "9b89aa7a4d993392": {
-   "checked": "2026-11-13T17:49:44+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 9
-  },
   "9ba84c0cf29aea8a": {
    "checked": "2026-11-13T17:50:21+00:00",
    "location": "Hyderabad, TS, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 2
   },
   "9becf922181843ee": {
    "checked": "2026-11-28T20:27:40+00:00",
    "location": "Mumbai, India; Bangalore, India (Hybrid)",
-   "seen": "2026-12-29T11:30:35+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 10
   },
   "9cacf3018689d66b": {
@@ -2283,20 +2055,14 @@
   "9dd39d47f2a64656": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Texas, USA, Remote; Remote - Texas",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "9e171f14da0e9452": {
    "checked": "2026-11-17T12:21:22+00:00",
    "location": "Surat, GJ, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
-  },
-  "9e2aed5647e9fed9": {
-   "checked": "2026-11-13T17:49:43+00:00",
-   "location": "Hyderabad, India; Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
   },
   "9e6cbd296c87aa8c": {
    "checked": "2026-11-20T20:38:49+00:00",
@@ -2313,7 +2079,7 @@
   "9f031accdef7deb5": {
    "checked": "2026-11-13T17:50:00+00:00",
    "location": "Mumbai, India (Hybrid)",
-   "seen": "2026-12-29T11:30:35+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 15
   },
   "9f4323f0ac89db78": {
@@ -2322,16 +2088,10 @@
    "seen": "2026-11-16T11:57:55+00:00",
    "years": 0
   },
-  "9f69f7c1e2f5d564": {
-   "checked": "2026-11-13T17:49:35+00:00",
-   "location": "Mumbai, Nirlon Knowledge Park",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
   "9f9d0c46b072624c": {
    "checked": "2026-11-13T17:50:24+00:00",
    "location": "California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote; San Francisco",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 7
   },
   "a0f52c32b7c070b7": {
@@ -2349,13 +2109,13 @@
   "a2e3df1d1725babf": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Georgia, USA, Remote; Atlanta; Remote - Georgia",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "a3621fe17146ab5a": {
    "checked": "2026-12-15T10:15:14+00:00",
    "location": "Jabalpur, MP, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "a3ff837a2571cdef": {
@@ -2379,7 +2139,7 @@
   "a5b1dd1fabeb77f3": {
    "checked": "2026-11-13T17:50:24+00:00",
    "location": "District of Columbia, USA, Remote; North Carolina, USA, Remote; Boston; New York; Remote - DC; Remote - North Carolina",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "a5d570ecbfd93171": {
@@ -2403,7 +2163,7 @@
   "a6a168e6f26683ce": {
    "checked": "2026-11-13T17:50:15+00:00",
    "location": "Chandigarh, CH, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "a6e92405074396c1": {
@@ -2415,7 +2175,7 @@
   "a72c046e61a3d37b": {
    "checked": "2026-12-17T10:23:35+00:00",
    "location": "Hyderabad, India",
-   "seen": "2026-12-18T17:48:12+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 10
   },
   "a787089c4fb112ad": {
@@ -2448,17 +2208,17 @@
    "seen": "2026-12-06T20:49:03+00:00",
    "years": 3
   },
+  "aa4ddbee2f5179c9": {
+   "checked": "2026-12-30T19:49:57+00:00",
+   "location": "Darbhanga, BR, India",
+   "seen": "2026-12-30T19:49:57+00:00",
+   "years": 0
+  },
   "aa881d86a3a6efbc": {
    "checked": "2026-11-13T17:49:34+00:00",
    "location": "Mumbai Maharashtra India",
    "seen": "2026-12-17T10:23:28+00:00",
    "years": 5
-  },
-  "aaba4888bc026f6b": {
-   "checked": "2026-11-13T17:49:36+00:00",
-   "location": "Mumbai Nirlon Knowledge Pk B1",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 3
   },
   "ac157f6534708317": {
    "checked": "2026-12-15T23:43:11+00:00",
@@ -2511,7 +2271,7 @@
   "adb218455f71eac5": {
    "checked": "2026-11-13T17:50:14+00:00",
    "location": "Tiruchirappalli, TN, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "ae457d3386630d9b": {
@@ -2535,19 +2295,19 @@
   "afbad16d6439345d": {
    "checked": "2026-11-13T17:50:07+00:00",
    "location": "Mumbai, MH, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "b03d85b389cda7f9": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Remote; Chicago; Denver; Remote - Texas",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "b18603c41954e33a": {
    "checked": "2026-12-16T14:46:45+00:00",
    "location": "Hyderabad, TS, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "b19d8dce297a4d72": {
@@ -2562,16 +2322,10 @@
    "seen": "2026-11-29T20:47:21+00:00",
    "years": 0
   },
-  "b2b0a28b208ba928": {
-   "checked": "2026-11-13T17:49:52+00:00",
-   "location": "Mumbai, MH (On-site)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 12
-  },
   "b31defc38619dad2": {
    "checked": "2026-11-13T17:50:24+00:00",
    "location": "California, USA, Remote; Remote - California; San Francisco",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "b3bafd70df2a89be": {
@@ -2583,7 +2337,7 @@
   "b3e452d0ef2c909e": {
    "checked": "2026-11-13T17:50:15+00:00",
    "location": "Delhi, DL, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "b4054b717df3ca64": {
@@ -2601,19 +2355,19 @@
   "b50d7c6137a3590e": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Washington, USA, Remote; Atlanta; Boston; Remote - DC; Remote - Florida",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "b51702efa04d1623": {
    "checked": "2026-11-16T11:57:55+00:00",
    "location": "Bengaluru, India; Bengaluru",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "b52c2fce0000c26c": {
    "checked": "2026-12-10T18:47:48+00:00",
    "location": "Mumbai, Maharashtra, India",
-   "seen": "2026-12-29T20:17:32+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 4
   },
   "b5a8830a31eb6c8d": {
@@ -2661,14 +2415,8 @@
   "b89e90df0d98035a": {
    "checked": "2026-12-01T02:54:23+00:00",
    "location": "Remote - California; Remote - New York; Remote - Texas; San Francisco, California; Remote - Texas",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 5
-  },
-  "b9f0611b221e104d": {
-   "checked": "2026-11-13T17:49:51+00:00",
-   "location": "Mumbai, MH (On-site)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 3
   },
   "ba07f76bc7ba2bfa": {
    "checked": "2026-12-17T10:23:38+00:00",
@@ -2691,13 +2439,13 @@
   "bacb6b11cc48f49a": {
    "checked": "2026-11-13T17:49:59+00:00",
    "location": "Mumbai, Maharashtra, India",
-   "seen": "2026-12-29T20:17:32+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 2
   },
   "bb1d2a84b103fdcd": {
    "checked": "2026-12-21T11:04:47+00:00",
    "location": "Chennai, TN, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 2
   },
   "bb7d726c23e2df36": {
@@ -2709,26 +2457,26 @@
   "bb81d6a81750553e": {
    "checked": "2026-12-29T20:17:33+00:00",
    "location": "Ajmer, RJ, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "bba82ed45e533280": {
    "checked": "2026-11-13T17:49:55+00:00",
    "location": "IN, Maharashtra, Mumbai (Remote)",
-   "seen": "2026-12-29T20:17:32+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
+  },
+  "bbe79ab66186cb8d": {
+   "checked": "2026-12-30T19:50:03+00:00",
+   "location": "Mumbai",
+   "seen": "2026-12-30T19:50:03+00:00",
+   "years": 5
   },
   "bdf0f454fa6d6d9e": {
    "checked": "2026-12-17T10:23:35+00:00",
    "location": "Hyderabad, India",
    "seen": "2026-12-17T10:23:35+00:00",
    "years": 4
-  },
-  "be3967889b58dddb": {
-   "checked": "2026-11-13T17:49:55+00:00",
-   "location": "Dahisar, Mumbai",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 3
   },
   "bedaf979835c41a4": {
    "checked": "2026-11-13T17:50:20+00:00",
@@ -2742,23 +2490,11 @@
    "seen": "2026-12-01T21:52:42+00:00",
    "years": 5
   },
-  "c06b794b50ec37c0": {
-   "checked": "2026-11-13T17:49:45+00:00",
-   "location": "Chennai, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
   "c209e8e1a3beea4e": {
    "checked": "2026-11-13T17:50:01+00:00",
    "location": "Moradabad, UP, India",
    "seen": "2026-11-16T22:26:14+00:00",
    "years": 0
-  },
-  "c3046ba02827e519": {
-   "checked": "2026-11-13T17:49:43+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 3
   },
   "c32a29782a5dbf42": {
    "checked": "2026-12-23T10:43:32+00:00",
@@ -2771,12 +2507,6 @@
    "location": "Mumbai, MH (On-site)",
    "seen": "2026-12-18T17:48:12+00:00",
    "years": 12
-  },
-  "c37309c9b25cdd81": {
-   "checked": "2026-11-13T17:49:34+00:00",
-   "location": "Mumbai Maharashtra India (Hybrid)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 5
   },
   "c47c1bb479e839f7": {
    "checked": "2026-12-23T10:43:34+00:00",
@@ -2793,20 +2523,8 @@
   "c4b6fa172a7e7289": {
    "checked": "2026-11-13T17:50:15+00:00",
    "location": "Jaipur, RJ, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
-  },
-  "c4e40da11a01bace": {
-   "checked": "2026-11-13T17:49:51+00:00",
-   "location": "Mumbai, MH (On-site)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
-  "c4eb941eeac4d567": {
-   "checked": "2026-11-13T17:49:58+00:00",
-   "location": "Mumbai, India (Field-based)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 0
   },
   "c541ebb74b9012e5": {
    "checked": "2026-11-13T17:49:38+00:00",
@@ -2841,7 +2559,7 @@
   "c8963426418d2316": {
    "checked": "2026-12-23T10:43:32+00:00",
    "location": "Lucknow, UP, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "c8b9badc91836f2f": {
@@ -2849,12 +2567,6 @@
    "location": "Bareilly, UP, India",
    "seen": "2026-12-10T03:28:33+00:00",
    "years": 3
-  },
-  "c8c4856760151943": {
-   "checked": "2026-11-13T17:49:40+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 8
   },
   "c999e8144bd00b5e": {
    "checked": "2026-11-13T17:50:13+00:00",
@@ -2868,16 +2580,10 @@
    "seen": "2026-12-23T19:13:57+00:00",
    "years": null
   },
-  "ca5a54c01bc53b0e": {
-   "checked": "2026-11-13T17:49:51+00:00",
-   "location": "Navi Mumbai, MH (On-site)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
   "cb15f63f19d2cefa": {
    "checked": "2026-12-15T10:15:14+00:00",
    "location": "Ujjain, MP, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "cb2cb76c41cfbfb5": {
@@ -2913,7 +2619,7 @@
   "cce229ba69ae17cc": {
    "checked": "2026-12-10T18:47:46+00:00",
    "location": "Madurai, TN, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 2
   },
   "cd432e412d16fc2c": {
@@ -2933,12 +2639,6 @@
    "location": "India - Mumbai",
    "seen": "2026-12-28T22:51:46+00:00",
    "years": null
-  },
-  "ce557dd3fd8d55bb": {
-   "checked": "2026-11-13T17:49:35+00:00",
-   "location": "Mumbai Maharashtra India (Hybrid)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 0
   },
   "cfc17bbc88aa88c4": {
    "checked": "2026-12-18T17:48:13+00:00",
@@ -2961,7 +2661,7 @@
   "d2141d7a9dad3980": {
    "checked": "2026-11-13T17:50:05+00:00",
    "location": "Guwahati, AS, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "d288372c29c894c4": {
@@ -2979,13 +2679,13 @@
   "d35f0d1132ffdde8": {
    "checked": "2026-11-18T12:07:50+00:00",
    "location": "Vadodara, GJ, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "d376018fedbe385a": {
    "checked": "2026-11-13T17:50:04+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 5
   },
   "d37ae79be31cb91f": {
@@ -2994,16 +2694,10 @@
    "seen": "2026-12-22T10:40:17+00:00",
    "years": null
   },
-  "d382321506ced702": {
-   "checked": "2026-11-13T17:49:50+00:00",
-   "location": "Mumbai, MH (On-site)",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 10
-  },
   "d3ae5947809a47dc": {
    "checked": "2026-11-13T17:49:49+00:00",
    "location": "Mumbai; Bangalore",
-   "seen": "2026-12-29T11:30:35+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 5
   },
   "d3baf9f221dd3bac": {
@@ -3051,7 +2745,7 @@
   "d6332cf2f7d10533": {
    "checked": "2026-11-30T14:16:45+00:00",
    "location": "India - Mumbai (Office - Based)",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 10
   },
   "d63ba73efca59a2f": {
@@ -3069,25 +2763,25 @@
   "d719f17c5a55b0ba": {
    "checked": "2026-11-13T17:49:59+00:00",
    "location": "Gurugram, Haryana, India; Mumbai, Maharashtra, India",
-   "seen": "2026-12-29T20:17:32+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 7
   },
   "d76a43bf08a5a0c9": {
    "checked": "2026-11-13T17:50:22+00:00",
    "location": "Chennai, TN, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "d7df5f27b5c42346": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Bengaluru, India; Mumbai, India; Mumbai, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 7
   },
   "d8038fe1dc97f1eb": {
    "checked": "2026-11-13T17:50:08+00:00",
    "location": "Tiruppur, TN, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "d8c9f13de4496cde": {
@@ -3111,26 +2805,8 @@
   "dababfdedd1dc0c9": {
    "checked": "2026-12-28T12:13:16+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 4
-  },
-  "dbae4c3a47aa3d6f": {
-   "checked": "2026-11-13T17:49:57+00:00",
-   "location": "INDIA - MAHARASHTRA - MUMBAI",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
-  "dbd5f2abf6ab9057": {
-   "checked": "2026-11-13T17:49:39+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": null
-  },
-  "dc0819db63655a60": {
-   "checked": "2026-11-13T17:49:41+00:00",
-   "location": "Bangalore, India; Hyderabad, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 12
   },
   "dc2885d909398e1c": {
    "checked": "2026-11-13T17:50:05+00:00",
@@ -3141,7 +2817,7 @@
   "dc51633e32f5a81e": {
    "checked": "2026-11-13T17:49:39+00:00",
    "location": "Hyderabad, India",
-   "seen": "2026-12-18T17:48:12+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 5
   },
   "dc5d8d8594660249": {
@@ -3165,7 +2841,7 @@
   "dc7c5f12cfbf01b1": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Bangalore, India; Bangalore",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 2
   },
   "dc9ee98f20200791": {
@@ -3195,7 +2871,7 @@
   "ded5ca010435beae": {
    "checked": "2026-12-04T04:43:49+00:00",
    "location": "Mumbai, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "df149684961028b6": {
@@ -3225,14 +2901,8 @@
   "e222977c33624ba2": {
    "checked": "2026-12-04T04:43:53+00:00",
    "location": "Mumbai, India",
-   "seen": "2026-12-18T17:48:12+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 8
-  },
-  "e318fe2412f5185d": {
-   "checked": "2026-11-13T17:49:38+00:00",
-   "location": "Mumbai, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 3
   },
   "e3b2d5363fdb75f4": {
    "checked": "2026-12-02T11:06:13+00:00",
@@ -3261,7 +2931,7 @@
   "e42724776ba18ccd": {
    "checked": "2026-11-21T19:38:45+00:00",
    "location": "Mumbai - One World Center (Hybrid)",
-   "seen": "2026-12-29T20:17:32+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "e43bee1d0ae2a5a2": {
@@ -3279,7 +2949,7 @@
   "e674b74f81f1e0da": {
    "checked": "2026-12-22T10:40:17+00:00",
    "location": "Gurugram - Horizon; Mumbai - Maker Maxity (Hybrid)",
-   "seen": "2026-12-29T20:17:32+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "e67fae353af2d465": {
@@ -3297,7 +2967,7 @@
   "e836c29e5b9cfedc": {
    "checked": "2026-12-10T18:47:46+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "e8cc124c3dd814c8": {
@@ -3348,12 +3018,6 @@
    "seen": "2026-11-25T21:55:09+00:00",
    "years": 0
   },
-  "eb14d555bf652d0d": {
-   "checked": "2026-11-13T17:49:43+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 3
-  },
   "eb32b0de12635bf3": {
    "checked": "2026-12-17T10:23:58+00:00",
    "location": "Aurangabad, Maharashtra, India; Mumbai, Maharashtra, India (Hybrid Work)",
@@ -3381,7 +3045,7 @@
   "ee9b720c2ab73266": {
    "checked": "2026-12-28T22:52:08+00:00",
    "location": "Kashipur, UP, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "efeea298f11121f7": {
@@ -3399,13 +3063,7 @@
   "f089136757498b4d": {
    "checked": "2026-11-13T17:50:19+00:00",
    "location": "Chennai, TN, India",
-   "seen": "2026-12-30T11:09:23+00:00",
-   "years": null
-  },
-  "f15446e038222de7": {
-   "checked": "2026-11-13T17:49:54+00:00",
-   "location": "India (Remote)",
-   "seen": "2026-11-15T19:02:10+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "f1a209eb902a313b": {
@@ -3417,25 +3075,25 @@
   "f21d135929b384f2": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Bengaluru, India; Mumbai, India; Bengaluru, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "f23877db0a0528d2": {
    "checked": "2026-11-13T17:50:17+00:00",
    "location": "Nagercoil, TN, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "f2f667d0bffa8fdf": {
    "checked": "2026-11-13T17:50:18+00:00",
    "location": "Ludhiana, PB, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "f301061e7fe38122": {
    "checked": "2026-11-25T13:23:34+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": null
   },
   "f3e1d5cf092d9b94": {
@@ -3447,19 +3105,13 @@
   "f4068e2a698aed97": {
    "checked": "2026-11-13T17:49:55+00:00",
    "location": "IN, Maharashtra, Mumbai (On-site)",
-   "seen": "2026-12-29T20:17:32+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 4
-  },
-  "f44895a7a34382b6": {
-   "checked": "2026-11-13T17:49:36+00:00",
-   "location": "Mumbai, Nirlon Knowledge Park",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 5
   },
   "f500b6120ec0c098": {
    "checked": "2026-11-13T17:50:22+00:00",
    "location": "Bengaluru, India; Mumbai, India; Bengaluru, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 7
   },
   "f54777a595fb21de": {
@@ -3471,14 +3123,8 @@
   "f59ed334661ae066": {
    "checked": "2026-11-16T11:57:55+00:00",
    "location": "United Kingdom, Remote; London; Remote - UK",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 7
-  },
-  "f6a6574dc440b236": {
-   "checked": "2026-11-13T17:49:42+00:00",
-   "location": "Hyderabad, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 3
   },
   "f6d0b8ede878b149": {
    "checked": "2026-12-22T19:33:56+00:00",
@@ -3489,13 +3135,13 @@
   "f6ee2355a0fbea3b": {
    "checked": "2026-11-13T17:49:46+00:00",
    "location": "Gurugram - Horizon; Mumbai - Maker Maxity (Hybrid)",
-   "seen": "2026-12-29T20:17:32+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 6
   },
   "f72f2936cba52cd6": {
    "checked": "2026-12-21T11:04:46+00:00",
    "location": "Firozabad, UP, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "f74a668ed1ed9bfe": {
@@ -3525,7 +3171,7 @@
   "f8a3c068c7e0f051": {
    "checked": "2026-12-21T11:04:47+00:00",
    "location": "Dharamshala, HP, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 0
   },
   "f8f10c589187b0d0": {
@@ -3534,22 +3180,10 @@
    "seen": "2026-12-04T04:43:46+00:00",
    "years": 2
   },
-  "f8f19ce6bb9dee1b": {
-   "checked": "2026-11-13T17:49:59+00:00",
-   "location": "Mumbai, Maharashtra, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 5
-  },
-  "f916b53ca89d594d": {
-   "checked": "2026-11-13T17:49:40+00:00",
-   "location": "Bangalore, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 8
-  },
   "f9a424bb80bec7da": {
    "checked": "2026-11-13T17:50:21+00:00",
    "location": "Kolhapur, MH, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "fa4b2c5877e618d0": {
@@ -3561,7 +3195,7 @@
   "fb457f276e20d1a8": {
    "checked": "2026-11-13T17:50:15+00:00",
    "location": "Warangal, TS, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "fb7c08b868543c5f": {
@@ -3585,20 +3219,14 @@
   "fc2809441dd993d0": {
    "checked": "2026-11-13T17:50:21+00:00",
    "location": "Chennai, TN, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 2
   },
   "fd6f9f2fb924336f": {
    "checked": "2026-12-28T12:13:16+00:00",
    "location": "Chennai, TN, India",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 2
-  },
-  "fdef6ad26c77e274": {
-   "checked": "2026-11-13T17:49:38+00:00",
-   "location": "Hyderabad, India; Mumbai, India",
-   "seen": "2026-11-15T19:02:10+00:00",
-   "years": 8
   },
   "fe83579059506e5f": {
    "checked": "2026-12-14T19:55:53+00:00",
@@ -3627,7 +3255,7 @@
   "ffc0eafe712cf2be": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Maryland, USA, Remote; Virginia, USA, Remote; Remote - DC; Remote - Maryland; Remote - Virginia; Virginia; Washington, DC",
-   "seen": "2026-12-30T11:09:23+00:00",
+   "seen": "2026-12-30T19:49:50+00:00",
    "years": 3
   },
   "ffddeda16cee4bd6": {
@@ -3648,31 +3276,31 @@
    "count": 251,
    "label": "Amazon Jobs",
    "ok": true,
-   "seconds": 2.8
+   "seconds": 3.1
   },
   "ashby:Snowflake": {
-   "count": 392,
+   "count": 391,
    "label": "Snowflake",
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "greenhouse:Databricks": {
-   "count": 685,
+   "count": 683,
    "label": "Databricks",
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "greenhouse:Datadog": {
-   "count": 373,
+   "count": 372,
    "label": "Datadog",
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "greenhouse:Elastic": {
-   "count": 297,
+   "count": 296,
    "label": "Elastic",
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "greenhouse:Glance": {
    "count": 24,
@@ -3690,85 +3318,85 @@
    "count": 55,
    "label": "InMobi",
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "greenhouse:MongoDB": {
-   "count": 430,
+   "count": 432,
    "label": "MongoDB",
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "greenhouse:Okta": {
-   "count": 309,
+   "count": 307,
    "label": "Okta",
    "ok": true,
    "seconds": 0.1
   },
   "himalayas": {
-   "count": 378,
+   "count": 377,
    "label": "Himalayas",
    "ok": true,
-   "seconds": 11.2
+   "seconds": 13.5
   },
   "jobicy": {
    "count": 104,
    "label": "Jobicy",
    "ok": true,
-   "seconds": 0.4
+   "seconds": 0.7
   },
   "lever:CRED": {
    "count": 12,
    "label": "CRED",
    "ok": true,
-   "seconds": 1.1
+   "seconds": 0.5
   },
   "lever:Meesho": {
    "count": 61,
    "label": "Meesho",
    "ok": true,
-   "seconds": 10.6
+   "seconds": 0.6
   },
   "lever:Paytm": {
    "count": 187,
    "label": "Paytm",
    "ok": true,
-   "seconds": 0.8
+   "seconds": 0.7
   },
   "lever:Spotify": {
    "count": 0,
    "label": "Spotify",
    "ok": true,
-   "seconds": 1.5
+   "seconds": 0.2
   },
   "lever:Zeta": {
    "count": 31,
    "label": "Zeta",
    "ok": true,
-   "seconds": 7.1
+   "seconds": 5.7
   },
   "oracle:JPMorganChase": {
-   "count": 96,
+   "count": 97,
    "label": "JPMorganChase",
    "ok": true,
-   "seconds": 3.5
+   "seconds": 3.6
   },
   "remotive": {
    "count": 10,
    "label": "Remotive",
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "smartrecruiters:Swiggy": {
-   "count": 118,
+   "count": 119,
    "label": "Swiggy",
    "ok": true,
-   "seconds": 0.6
+   "seconds": 0.8
   },
   "weworkremotely": {
-   "count": 648,
+   "count": 641,
    "label": "We Work Remotely",
    "ok": true,
-   "seconds": 1.2
+   "seconds": 1.0
   },
   "workable": {
    "count": 0,
@@ -3777,10 +3405,10 @@
    "ok": false
   },
   "workday:3M": {
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "count": 9,
    "label": "3M",
-   "ok": false
+   "ok": true,
+   "seconds": 6.9
   },
   "workday:Abbott": {
    "count": 0,
@@ -3795,22 +3423,22 @@
    "ok": false
   },
   "workday:BD": {
-   "count": 4,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "BD",
-   "ok": true,
-   "seconds": 2.8
+   "ok": false
   },
   "workday:BlackRock": {
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "count": 6,
    "label": "BlackRock",
-   "ok": false
+   "ok": true,
+   "seconds": 0.3
   },
   "workday:Cisco": {
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "count": 17,
    "label": "Cisco",
-   "ok": false
+   "ok": true,
+   "seconds": 2.5
   },
   "workday:Citi": {
    "count": 0,
@@ -3826,9 +3454,9 @@
   },
   "workday:Diageo": {
    "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Diageo",
-   "ok": true,
-   "seconds": 3.4
+   "ok": false
   },
   "workday:GSK": {
    "count": 0,
@@ -3837,22 +3465,22 @@
    "ok": false
   },
   "workday:Gartner": {
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "count": 3,
    "label": "Gartner",
-   "ok": false
+   "ok": true,
+   "seconds": 2.7
   },
   "workday:HP": {
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "count": 5,
    "label": "HP",
-   "ok": false
-  },
-  "workday:Hitachi": {
-   "count": 14,
-   "label": "Hitachi",
    "ok": true,
    "seconds": 3.0
+  },
+  "workday:Hitachi": {
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "label": "Hitachi",
+   "ok": false
   },
   "workday:JLL": {
    "count": 0,
@@ -3897,22 +3525,22 @@
    "ok": false
   },
   "workday:Marsh McLennan": {
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "count": 25,
    "label": "Marsh McLennan",
-   "ok": false
+   "ok": true,
+   "seconds": 1.6
   },
   "workday:Mastercard": {
    "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Mastercard",
-   "ok": false
+   "ok": true,
+   "seconds": 0.8
   },
   "workday:Medtronic": {
-   "count": 5,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Medtronic",
-   "ok": true,
-   "seconds": 7.3
+   "ok": false
   },
   "workday:Mondelez": {
    "count": 0,
@@ -3921,22 +3549,22 @@
    "ok": false
   },
   "workday:Morgan Stanley": {
-   "count": 49,
+   "count": 47,
    "label": "Morgan Stanley",
    "ok": true,
-   "seconds": 2.5
+   "seconds": 4.9
   },
   "workday:Morningstar": {
    "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Morningstar",
-   "ok": false
+   "ok": true,
+   "seconds": 0.7
   },
   "workday:Nike": {
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "count": 4,
    "label": "Nike",
-   "ok": false
+   "ok": true,
+   "seconds": 0.4
   },
   "workday:Novartis": {
    "count": 0,
@@ -3954,7 +3582,7 @@
    "count": 5,
    "label": "S&P Global",
    "ok": true,
-   "seconds": 0.8
+   "seconds": 1.0
   },
   "workday:Salesforce": {
    "count": 19,
@@ -3969,25 +3597,25 @@
    "ok": false
   },
   "workday:State Street": {
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "count": 124,
    "label": "State Street",
-   "ok": false
+   "ok": true,
+   "seconds": 8.4
   },
   "workday:Stryker": {
-   "count": 2,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Stryker",
-   "ok": true,
-   "seconds": 2.7
+   "ok": false
   },
   "workday:Thomson Reuters": {
    "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Thomson Reuters",
-   "ok": false
+   "ok": true,
+   "seconds": 0.8
   },
   "workday:TransUnion": {
-   "count": 4,
+   "count": 2,
    "label": "TransUnion",
    "ok": true,
    "seconds": 0.6
@@ -4002,7 +3630,7 @@
    "count": 35,
    "label": "Working Nomads",
    "ok": true,
-   "seconds": 0.4
+   "seconds": 0.5
   }
  },
  "jobs": {
@@ -4113,7 +3741,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "010ea73aba898b2b",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -4233,7 +3861,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "026d3db29c6468ef",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -4333,7 +3961,7 @@
    "family": "admin",
    "first_seen": "2026-12-15T23:43:17+00:00",
    "key": "030745b4758c9180",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -4393,7 +4021,7 @@
    "family": "ea",
    "first_seen": "2026-11-14T18:24:39+00:00",
    "key": "03c34fb7f688ee39",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -4413,7 +4041,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "03cc8bb32a3deb71",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -4433,7 +4061,7 @@
    "family": "ops",
    "first_seen": "2026-12-28T12:13:22+00:00",
    "key": "041b1a78692f87b8",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -4586,26 +4214,6 @@
    "via": "Workable",
    "years": 2
   },
-  "05fa1c9b0e63c8d6": {
-   "active": false,
-   "baseline": true,
-   "company": "JLL",
-   "family": "ea",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "05fa1c9b0e63c8d6",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, MH (On-site)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-12T19:01:41+00:00",
-   "source_id": "workday:JLL",
-   "title": "Executive Assistant",
-   "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Mumbai-MH/Executive--Assistant_REQ534094-1",
-   "via": "Company site",
-   "years": null
-  },
   "068a905d4e5686e1": {
    "active": false,
    "baseline": false,
@@ -4733,7 +4341,7 @@
    "family": "management",
    "first_seen": "2026-11-17T12:21:28+00:00",
    "key": "088f79b1a02bb797",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: American Samoa, Anguilla, Antigua and Barbuda, Argentina, Aruba, Australia…",
    "places": [
@@ -4793,7 +4401,7 @@
    "family": "sales",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "0a46b9bf884e05a1",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola…",
    "places": [
@@ -4873,13 +4481,13 @@
    "family": "ops",
    "first_seen": "2026-12-30T11:09:30+00:00",
    "key": "0a9c937782ea05d1",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
-   "location": "Mumbai, India; Mumbai India",
+   "location": "Mumbai, India",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-12-30T11:08:50+00:00",
+   "posted_at": "2026-12-30T19:49:24+00:00",
    "source_id": "workday:Morgan Stanley",
    "title": "Security Settlements- Associate- Core Services",
    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Mumbai-India/Assoc--Professional--P2--Core-Services---Job-Level---Associate_PT-JR047825",
@@ -5006,46 +4614,6 @@
    "via": "Himalayas",
    "years": null
   },
-  "0c3c04bd3c96d3c9": {
-   "active": false,
-   "baseline": true,
-   "company": "ADCI - Maharashtra",
-   "family": "hr",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "0c3c04bd3c96d3c9",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, Maharashtra, IND",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-09-17T00:00:00+00:00",
-   "source_id": "amazon",
-   "title": "GSS - Tech Sourcing Recruiter , WWAS TA C Sourcing",
-   "url": "https://www.amazon.jobs/en/jobs/10551533/gss-tech-sourcing-recruiter-wwas-ta-c-sourcing",
-   "via": "Amazon Jobs",
-   "years": 2
-  },
-  "0cd111d5838182ad": {
-   "active": false,
-   "baseline": true,
-   "company": "Paytm",
-   "family": "sales",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "0cd111d5838182ad",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "stretch",
-   "location": "Mumbai, Maharashtra (onsite)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-09-17T11:32:34+00:00",
-   "source_id": "lever:Paytm",
-   "title": "Insurance Sales - Team Lead - Lending",
-   "url": "https://jobs.lever.co/paytm/c53fa192-71f2-4566-afde-a6523d6b75e6",
-   "via": "Company site",
-   "years": null
-  },
   "0cebca8f0ff4e351": {
    "active": false,
    "baseline": true,
@@ -5065,26 +4633,6 @@
    "url": "https://himalayas.app/companies/fundamento/jobs/sales-specialist?utm_source=api",
    "via": "Himalayas",
    "years": null
-  },
-  "0d567ca97816378c": {
-   "active": false,
-   "baseline": true,
-   "company": "Citi",
-   "family": "hr",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "0d567ca97816378c",
-   "last_seen": "2026-11-15T11:24:59+00:00",
-   "level": "fit",
-   "location": "Mumbai Maharashtra India (Hybrid)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-02T11:24:41+00:00",
-   "source_id": "workday:Citi",
-   "title": "HR Benefits Analyst",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/HR-Benefits-Analyst_261003282",
-   "via": "Company site",
-   "years": 5
   },
   "0d7f7acea5616304": {
    "active": false,
@@ -5113,7 +4661,7 @@
    "family": "sales",
    "first_seen": "2026-12-07T14:02:59+00:00",
    "key": "0e2c7ef4bc65d0a0",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -5145,26 +4693,6 @@
    "url": "https://jobicy.com/jobs/165205-supply-chain-manager-2",
    "via": "Jobicy",
    "years": 5
-  },
-  "0e786c21a801b331": {
-   "active": false,
-   "baseline": true,
-   "company": "AWS ProServe IN - Maharashtra",
-   "family": "hr",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "0e786c21a801b331",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, Maharashtra, IND",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-10-21T00:00:00+00:00",
-   "source_id": "amazon",
-   "title": "Full Life Cycle Recruiter, Amazon Web Services",
-   "url": "https://www.amazon.jobs/en/jobs/10584796/full-life-cycle-recruiter-amazon-web-services",
-   "via": "Amazon Jobs",
-   "years": null
   },
   "0f3f852f5d51fad8": {
    "active": false,
@@ -5233,7 +4761,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "10206348ec987a89",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -5253,7 +4781,7 @@
    "family": "sales",
    "first_seen": "2026-11-27T13:00:06+00:00",
    "key": "10c564b229fa18f1",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -5333,7 +4861,7 @@
    "family": "sales",
    "first_seen": "2026-12-27T10:39:38+00:00",
    "key": "11f3da19254a2d00",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -5346,6 +4874,26 @@
    "via": "Himalayas",
    "years": 3
   },
+  "11f5a2d2c7bc49c3": {
+   "active": true,
+   "baseline": false,
+   "company": "State Street",
+   "family": "management",
+   "first_seen": "2026-12-30T19:50:03+00:00",
+   "key": "11f5a2d2c7bc49c3",
+   "last_seen": "2026-12-30T19:50:03+00:00",
+   "level": "fit",
+   "location": "Mumbai, India; Mumbai India",
+   "places": [
+    "mumbai"
+   ],
+   "posted_at": "2026-12-22T19:49:25+00:00",
+   "source_id": "workday:State Street",
+   "title": "Transfer Agency Senior Business Analyst, Officer",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Mumbai-India/Transfer-Agency-Senior-Business-Analyst--Officer_R-802580",
+   "via": "Company site",
+   "years": null
+  },
   "122badf58c97138a": {
    "active": true,
    "baseline": true,
@@ -5353,7 +4901,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "122badf58c97138a",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan…",
    "places": [
@@ -5413,7 +4961,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "12e51625c5cffff0",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: American Samoa, Anguilla, Antigua and Barbuda, Argentina, Aruba, Australia…",
    "places": [
@@ -5526,26 +5074,6 @@
    "via": "Amazon Jobs",
    "years": 1
   },
-  "15f42a6415c3efe1": {
-   "active": false,
-   "baseline": true,
-   "company": "JPMorganChase",
-   "family": "ops",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "15f42a6415c3efe1",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, Maharashtra, India",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-06T00:00:00+00:00",
-   "source_id": "oracle:JPMorganChase",
-   "title": "Markets Operations (Funding & Nostro) - Analyst",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805007",
-   "via": "Company site",
-   "years": null
-  },
   "16225ecca28aba2a": {
    "active": true,
    "baseline": true,
@@ -5553,7 +5081,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "16225ecca28aba2a",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: Argentina, Brazil, Colombia, Costa Rica, India, Malaysia…",
    "places": [
@@ -5593,7 +5121,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "1630022dce0b071a",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola…",
    "places": [
@@ -5693,7 +5221,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "1794b3c5207c2025",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -5713,13 +5241,13 @@
    "family": "sales",
    "first_seen": "2026-12-17T10:24:08+00:00",
    "key": "17950e21848a61bd",
-   "last_seen": "2026-12-29T11:30:42+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Bangalore, India; Mumbai, India (Hybrid)",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-12-14T11:30:32+00:00",
+   "posted_at": "2026-12-14T19:49:45+00:00",
    "source_id": "workday:Cisco",
    "title": "Account Executive – Identity Security (Duo)",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Account-Executive---Identity-Security--Duo-_2026811-1",
@@ -5733,7 +5261,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "17bee0434fad6118",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -5753,7 +5281,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "17c01412a10b57ef",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -5787,19 +5315,19 @@
    "years": null
   },
   "182d41999747202a": {
-   "active": false,
+   "active": true,
    "baseline": false,
    "company": "Nike",
    "family": "management",
    "first_seen": "2026-12-14T19:56:13+00:00",
    "key": "182d41999747202a",
-   "last_seen": "2026-12-26T10:31:20+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Dahisar, Mumbai",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-12-11T10:30:57+00:00",
+   "posted_at": "2026-12-11T19:49:34+00:00",
    "source_id": "workday:Nike",
    "title": "Store Manager - Nike Company-owned (Dahisar, Mumbai)",
    "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Dahisar-Mumbai/Store-Manager---Nike--Mumbai-_R-89218",
@@ -5913,7 +5441,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "1a3a8236aa121559",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -5984,6 +5512,26 @@
    "title": "Project Manager, Marketing Services",
    "url": "https://himalayas.app/companies/enero/jobs/project-manager-marketing-services?utm_source=api",
    "via": "Himalayas",
+   "years": null
+  },
+  "1c12425cac91e5aa": {
+   "active": true,
+   "baseline": false,
+   "company": "JPMorganChase",
+   "family": "management",
+   "first_seen": "2026-12-30T19:50:03+00:00",
+   "key": "1c12425cac91e5aa",
+   "last_seen": "2026-12-30T19:50:03+00:00",
+   "level": "stretch",
+   "location": "Mumbai, Maharashtra, India; Bengaluru, Karnataka, India",
+   "places": [
+    "mumbai"
+   ],
+   "posted_at": "2026-12-30T00:00:00+00:00",
+   "source_id": "oracle:JPMorganChase",
+   "title": "Performance & Attribution - Reporting & Analysis - Team Leader",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818260",
+   "via": "Company site",
    "years": null
   },
   "1c698a47978b5583": {
@@ -6113,7 +5661,7 @@
    "family": "sales",
    "first_seen": "2026-12-09T17:14:35+00:00",
    "key": "202e0dbecd4f6102",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -6173,7 +5721,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "20f66b6173f399b8",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Brazil, India, Indonesia, Malaysia, Peru, Philippines…",
    "places": [
@@ -6226,26 +5774,6 @@
    "via": "Workable",
    "years": 4
   },
-  "21c98331434100e9": {
-   "active": false,
-   "baseline": true,
-   "company": "JPMorganChase",
-   "family": "ops",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "21c98331434100e9",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, Maharashtra, India",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-11T00:00:00+00:00",
-   "source_id": "oracle:JPMorganChase",
-   "title": "Trade Services Associate",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806471",
-   "via": "Company site",
-   "years": null
-  },
   "21fb9e8e6c21ad3a": {
    "active": false,
    "baseline": true,
@@ -6293,7 +5821,7 @@
    "family": "sales",
    "first_seen": "2026-12-11T20:00:08+00:00",
    "key": "2267e7412b132681",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Asia Only",
    "places": [
@@ -6453,7 +5981,7 @@
    "family": "management",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "250f9ef368b8de37",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India, United Kingdom, United States",
    "places": [
@@ -6493,13 +6021,13 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "2788172e2194afb8",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
     "remote"
    ],
-   "posted_at": "2026-11-19T16:59:50+00:00",
+   "posted_at": "2026-12-30T19:31:20+00:00",
    "source_id": "himalayas",
    "title": "Technology Recruiter (PL706)",
    "url": "https://himalayas.app/companies/paralucent/jobs/technology-recruiter-pl706?utm_source=api",
@@ -6713,7 +6241,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "2994126a707eed27",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -6793,7 +6321,7 @@
    "family": "sales",
    "first_seen": "2026-11-18T20:48:40+00:00",
    "key": "2ac6b13db1d0fb09",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -6913,7 +6441,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "2c8a1c98fe542dc1",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -6973,7 +6501,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "2e3b90bc20d83d02",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7013,7 +6541,7 @@
    "family": "sales",
    "first_seen": "2026-12-12T18:49:20+00:00",
    "key": "2faa038ca45a1ab7",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7073,7 +6601,7 @@
    "family": "sales",
    "first_seen": "2026-11-16T11:57:56+00:00",
    "key": "307b375c6cdbbdcd",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7093,7 +6621,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "30963bc97ae60cfb",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7113,7 +6641,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "3100aabeae3bf34f",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7347,26 +6875,6 @@
    "via": "Himalayas",
    "years": 3
   },
-  "34f18328df069ab6": {
-   "active": false,
-   "baseline": true,
-   "company": "JLL",
-   "family": "management",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "34f18328df069ab6",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "stretch",
-   "location": "Mumbai, MH (On-site)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-10T19:01:42+00:00",
-   "source_id": "workday:JLL",
-   "title": "Assistant Project Lead",
-   "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Mumbai-MH/Assistant-Project-Lead_REQ516779",
-   "via": "Company site",
-   "years": null
-  },
   "35047259145024e1": {
    "active": false,
    "baseline": false,
@@ -7414,7 +6922,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "35da35a6ce288db9",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7428,7 +6936,7 @@
    "years": null
   },
   "35ddc9130644c446": {
-   "active": true,
+   "active": false,
    "baseline": false,
    "company": "RZ HR Studio",
    "family": "sales",
@@ -7454,7 +6962,7 @@
    "family": "sales",
    "first_seen": "2026-11-18T20:48:40+00:00",
    "key": "36320ceea08ce635",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7554,7 +7062,7 @@
    "family": "hr",
    "first_seen": "2026-12-23T19:14:04+00:00",
    "key": "38840a4edbe0d755",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7574,7 +7082,7 @@
    "family": "ops",
    "first_seen": "2026-12-15T23:43:17+00:00",
    "key": "38a33cb6c08aa0ec",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7585,6 +7093,26 @@
    "title": "GTM Operations & Campaign Coordinator",
    "url": "https://himalayas.app/companies/adapts/jobs/gtm-operations-campaign-coordinator?utm_source=api",
    "via": "Himalayas",
+   "years": null
+  },
+  "393a22fa30757c84": {
+   "active": true,
+   "baseline": false,
+   "company": "State Street",
+   "family": "management",
+   "first_seen": "2026-12-30T19:50:03+00:00",
+   "key": "393a22fa30757c84",
+   "last_seen": "2026-12-30T19:50:03+00:00",
+   "level": "fit",
+   "location": "Mumbai, India; Mumbai India",
+   "places": [
+    "mumbai"
+   ],
+   "posted_at": "2026-12-24T19:49:25+00:00",
+   "source_id": "workday:State Street",
+   "title": "Corporate Actions, Assistant Manager",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Mumbai-India/Corporate-Actions--Emerging-Lead_R-797751",
+   "via": "Company site",
    "years": null
   },
   "39568185cd73c566": {
@@ -7614,7 +7142,7 @@
    "family": "ops",
    "first_seen": "2026-11-23T13:32:20+00:00",
    "key": "395d1a1e49e29fca",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -7814,7 +7342,7 @@
    "family": "sales",
    "first_seen": "2026-12-19T09:34:52+00:00",
    "key": "3b40dd4a92004dd1",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7894,7 +7422,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "3da5ffd52a6ecd82",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7988,7 +7516,7 @@
    "years": 3
   },
   "3f6ddaaefafa7986": {
-   "active": true,
+   "active": false,
    "baseline": false,
    "company": "Johnson & Johnson",
    "family": "sales",
@@ -8034,7 +7562,7 @@
    "family": "ops",
    "first_seen": "2026-11-20T12:03:21+00:00",
    "key": "3f879b1899decc83",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -8094,7 +7622,7 @@
    "family": "hr",
    "first_seen": "2026-12-20T09:41:17+00:00",
    "key": "400633c89cf2873c",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -8134,7 +7662,7 @@
    "family": "hr",
    "first_seen": "2026-12-24T19:05:37+00:00",
    "key": "40b96f59108fd123",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -8194,7 +7722,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "42fbc60f59218219",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -8207,26 +7735,6 @@
    "via": "Himalayas",
    "years": null
   },
-  "4319073c1ae1d835": {
-   "active": false,
-   "baseline": true,
-   "company": "Zeal Group",
-   "family": "sales",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "4319073c1ae1d835",
-   "last_seen": "2026-11-15T11:24:59+00:00",
-   "level": "stretch",
-   "location": "TELECOMMUTE; India (remote)",
-   "places": [
-    "remote"
-   ],
-   "posted_at": "2026-10-20T11:15:02+00:00",
-   "source_id": "workable",
-   "title": "Business Development Manager- Forex/CFD",
-   "url": "https://jobs.workable.com/view/riBFr3QNjz5baSJGY5egb2/remote-business-development-manager--forex%2Fcfd-in-india-at-zeal-group",
-   "via": "Workable",
-   "years": 4
-  },
   "4391dc83741529f3": {
    "active": true,
    "baseline": false,
@@ -8234,7 +7742,7 @@
    "family": "sales",
    "first_seen": "2026-12-25T10:59:07+00:00",
    "key": "4391dc83741529f3",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -8254,7 +7762,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "43e3207dbb0aa231",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan…",
    "places": [
@@ -8314,7 +7822,7 @@
    "family": "hr",
    "first_seen": "2026-12-23T19:14:04+00:00",
    "key": "447282cef8fae00f",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Asia Only",
    "places": [
@@ -8354,7 +7862,7 @@
    "family": "admin",
    "first_seen": "2026-12-12T18:49:20+00:00",
    "key": "45209f52e81df1c8",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -8414,7 +7922,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "456fcae9030f9583",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -8475,7 +7983,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "45c1bef44564d1c7",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -8595,7 +8103,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "477e9bb4da77cd0f",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -8635,7 +8143,7 @@
    "family": "sales",
    "first_seen": "2026-12-17T18:00:08+00:00",
    "key": "48750a6148a37324",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -8735,7 +8243,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "4ade1df449901e78",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -8755,7 +8263,7 @@
    "family": "hr",
    "first_seen": "2026-12-19T17:14:44+00:00",
    "key": "4c14ebaa4aa97a3f",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -8996,7 +8504,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "50d4208f2f5d0929",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -9007,26 +8515,6 @@
    "title": "Anteelo - Digital Marketing Manager",
    "url": "https://himalayas.app/companies/anteelo/jobs/anteelo-digital-marketing-manager-3265683375?utm_source=api",
    "via": "Himalayas",
-   "years": 2
-  },
-  "50df327f7d2f78d5": {
-   "active": false,
-   "baseline": true,
-   "company": "Deutsche Bank",
-   "family": "admin",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "50df327f7d2f78d5",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, Nirlon Knowledge Park",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-10-19T19:01:38+00:00",
-   "source_id": "workday:Deutsche Bank",
-   "title": "CLO Administrator (TSS Operations), NCT",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/CLO-Administrator--TSS-Operations---NCT_R0451423-1",
-   "via": "Company site",
    "years": 2
   },
   "51030ae89fc5cf8e": {
@@ -9056,13 +8544,13 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "516d9d27ec1bbd8d",
-   "last_seen": "2026-12-29T20:17:40+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "IN, Maharashtra, Mumbai (On-site)",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-11-29T20:17:18+00:00",
+   "posted_at": "2026-11-30T19:49:41+00:00",
    "source_id": "workday:3M",
    "title": "Area Sales Manager",
    "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/IN-Maharashtra-Mumbai/Area-Sales-Manager_R01170315",
@@ -9076,7 +8564,7 @@
    "family": "ops",
    "first_seen": "2026-12-04T21:06:02+00:00",
    "key": "51c638c3787d1e00",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India, Philippines",
    "places": [
@@ -9090,19 +8578,19 @@
    "years": null
   },
   "51d719d66d1a5d44": {
-   "active": false,
+   "active": true,
    "baseline": false,
    "company": "Weekday",
    "family": "ops",
    "first_seen": "2026-12-11T06:03:13+00:00",
    "key": "51d719d66d1a5d44",
-   "last_seen": "2026-12-11T06:03:13+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
     "remote"
    ],
-   "posted_at": "2026-11-28T00:40:57+00:00",
+   "posted_at": "2026-12-18T21:18:29+00:00",
    "source_id": "himalayas",
    "title": "Talent Operations Associate Consultant",
    "url": "https://himalayas.app/companies/weekday/jobs/talent-operations-associate-consultant?utm_source=api",
@@ -9116,7 +8604,7 @@
    "family": "sales",
    "first_seen": "2026-12-08T14:49:38+00:00",
    "key": "51de2c42204fb3ea",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -9196,7 +8684,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "53a9d8d5ea798a1d",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -9356,7 +8844,7 @@
    "family": "sales",
    "first_seen": "2026-11-24T14:11:06+00:00",
    "key": "567e8eb3163d331b",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -9376,7 +8864,7 @@
    "family": "ops",
    "first_seen": "2026-12-30T11:09:30+00:00",
    "key": "56dc72f4bb50148b",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -9456,7 +8944,7 @@
    "family": "ops",
    "first_seen": "2026-11-26T13:02:30+00:00",
    "key": "5827de8aec9acf21",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Brazil, Canada, Colombia, France, Germany, Ghana…",
    "places": [
@@ -9489,6 +8977,26 @@
    "via": "Workable",
    "years": null
   },
+  "58e5473160c83d4d": {
+   "active": true,
+   "baseline": false,
+   "company": "Hire Hangar",
+   "family": "sales",
+   "first_seen": "2026-12-30T19:50:03+00:00",
+   "key": "58e5473160c83d4d",
+   "last_seen": "2026-12-30T19:50:03+00:00",
+   "level": "fit",
+   "location": "Remote: India, Philippines",
+   "places": [
+    "remote"
+   ],
+   "posted_at": "2026-12-30T02:29:52+00:00",
+   "source_id": "himalayas",
+   "title": "Go-To-Market (GTM) Specialist",
+   "url": "https://himalayas.app/companies/hire-hangar/jobs/go-to-market-gtm-specialist?utm_source=api",
+   "via": "Himalayas",
+   "years": 1
+  },
   "598862fa9e751f8d": {
    "active": true,
    "baseline": true,
@@ -9496,7 +9004,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "598862fa9e751f8d",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -9596,7 +9104,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "5acfc315577c8092",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -9616,7 +9124,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "5aeb5134d683cb24",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -9636,14 +9144,14 @@
    "family": "management",
    "first_seen": "2026-12-26T10:31:20+00:00",
    "key": "5b439310cde8783b",
-   "last_seen": "2026-12-29T11:30:42+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Pune, India; Kolkata, India; Vijayawada, India; Noida, India; Gurgaon, India; Chennai, India; Hyderabad, India; Ahmedabad, India; New Delhi, India; Lucknow, In…",
    "places": [
     "mumbai",
     "remote"
    ],
-   "posted_at": "2026-12-26T11:30:32+00:00",
+   "posted_at": "2026-12-26T19:49:45+00:00",
    "source_id": "workday:Cisco",
    "title": "Strategy & Planning Manager",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Pune-India/Strategy---Planning-Manager_2034258-1",
@@ -9697,7 +9205,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "5c65f0d958ae9375",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -9737,7 +9245,7 @@
    "family": "ops",
    "first_seen": "2026-12-08T14:49:38+00:00",
    "key": "5ce24a9e12cca77f",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -9757,7 +9265,7 @@
    "family": "sales",
    "first_seen": "2026-12-08T02:27:42+00:00",
    "key": "5ce9e4c88945dbb2",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: Asia Only",
    "places": [
@@ -9777,7 +9285,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "5d0d5dc7924cf74c",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -9910,26 +9418,6 @@
    "via": "Company site",
    "years": null
   },
-  "5f0cfff9a83711f9": {
-   "active": false,
-   "baseline": true,
-   "company": "JLL",
-   "family": "admin",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "5f0cfff9a83711f9",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, MH (On-site)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-12T19:01:41+00:00",
-   "source_id": "workday:JLL",
-   "title": "Facility Executive - Soft Services",
-   "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Mumbai-MH/Facility-Executive---Soft-Services_REQ548427",
-   "via": "Company site",
-   "years": null
-  },
   "5fa3977ab5f881e2": {
    "active": false,
    "baseline": false,
@@ -9997,7 +9485,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "61e42e3acf292813",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10057,7 +9545,7 @@
    "family": "hr",
    "first_seen": "2026-12-22T19:33:56+00:00",
    "key": "63514709cf7d949c",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10117,7 +9605,7 @@
    "family": "ops",
    "first_seen": "2026-11-24T14:11:06+00:00",
    "key": "64085c68ffcc3e2e",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10197,7 +9685,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "65fb3489917200eb",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -10210,26 +9698,6 @@
    "via": "Himalayas",
    "years": null
   },
-  "6604e2b738b11c33": {
-   "active": false,
-   "baseline": true,
-   "company": "JLL",
-   "family": "admin",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "6604e2b738b11c33",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "stretch",
-   "location": "Mumbai, MH (On-site)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-12T19:01:41+00:00",
-   "source_id": "workday:JLL",
-   "title": "Facility Manager",
-   "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Mumbai-MH/Facility-Manager_REQ536153",
-   "via": "Company site",
-   "years": 3
-  },
   "663896b45863752e": {
    "active": true,
    "baseline": false,
@@ -10237,7 +9705,7 @@
    "family": "ops",
    "first_seen": "2026-11-26T13:02:30+00:00",
    "key": "663896b45863752e",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10317,7 +9785,7 @@
    "family": "sales",
    "first_seen": "2026-12-22T10:40:24+00:00",
    "key": "684748bf74ddd914",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: Asia Only",
    "places": [
@@ -10357,7 +9825,7 @@
    "family": "sales",
    "first_seen": "2026-12-27T10:39:38+00:00",
    "key": "69414302622f4968",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10417,7 +9885,7 @@
    "family": "hr",
    "first_seen": "2026-11-18T20:48:40+00:00",
    "key": "6aa2b69227827a95",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10457,7 +9925,7 @@
    "family": "ops",
    "first_seen": "2026-11-25T13:23:34+00:00",
    "key": "6b149883a553c17d",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -10618,7 +10086,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "6e84460532a1cf56",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10658,7 +10126,7 @@
    "family": "hr",
    "first_seen": "2026-12-12T18:49:20+00:00",
    "key": "6ed2d3b909627f02",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10731,26 +10199,6 @@
    "via": "Company site",
    "years": null
   },
-  "7016c038d6146e05": {
-   "active": false,
-   "baseline": true,
-   "company": "Weekday AI",
-   "family": "sales",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "7016c038d6146e05",
-   "last_seen": "2026-11-15T11:24:59+00:00",
-   "level": "stretch",
-   "location": "Mumbai, Maharashtra, India",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-12T14:50:22+00:00",
-   "source_id": "workable",
-   "title": "Account Manager",
-   "url": "https://jobs.workable.com/view/9YE1bcAC6JNvkBzNCUJPFw/account-manager-in-mumbai-at-weekday-ai",
-   "via": "Workable",
-   "years": 0
-  },
   "709d4de752be877d": {
    "active": false,
    "baseline": true,
@@ -10818,7 +10266,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "70f8ba55a8f81465",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10838,7 +10286,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "711db62f29b04b05",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -10878,14 +10326,14 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "71b8e8237679a8de",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "India - Mumbai; India - Mumbai - Remote (Office - Based)",
    "places": [
     "mumbai",
     "remote"
    ],
-   "posted_at": "2026-11-30T11:09:12+00:00",
+   "posted_at": "2026-11-30T19:49:44+00:00",
    "source_id": "workday:Salesforce",
    "title": "Territory Account Executive - Healthcare & Realestate",
    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Account-Executive_JR350379",
@@ -10979,7 +10427,7 @@
    "family": "sales",
    "first_seen": "2026-11-24T14:11:06+00:00",
    "key": "726c55ebe98a600c",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -10999,7 +10447,7 @@
    "family": "sales",
    "first_seen": "2026-11-22T11:52:12+00:00",
    "key": "7291ca85ff69ee19",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -11051,26 +10499,6 @@
    "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Mumbai-MH/Assistant-Manager---Soft-Services-Events_REQ549389",
    "via": "Company site",
    "years": 3
-  },
-  "737e6a7788d99f74": {
-   "active": false,
-   "baseline": true,
-   "company": "JLL",
-   "family": "admin",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "737e6a7788d99f74",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, MH (On-site)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-13T19:01:41+00:00",
-   "source_id": "workday:JLL",
-   "title": "MIS Executive",
-   "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Mumbai-MH/MIS-Executive_REQ545764-1",
-   "via": "Company site",
-   "years": 4
   },
   "739cd7b52661cd73": {
    "active": false,
@@ -11179,7 +10607,7 @@
    "family": "management",
    "first_seen": "2026-12-30T11:09:30+00:00",
    "key": "74b1faa446be3b8b",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -11219,7 +10647,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "7557857cfeab782f",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -11319,7 +10747,7 @@
    "family": "sales",
    "first_seen": "2026-12-23T19:14:04+00:00",
    "key": "75ee032de0303532",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: Asia Only",
    "places": [
@@ -11440,7 +10868,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "783129f4d7001d37",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -11452,26 +10880,6 @@
    "url": "https://himalayas.app/companies/shipa/jobs/outbound-marketing-specialist-5231941319?utm_source=api",
    "via": "Himalayas",
    "years": 2
-  },
-  "7871f6aef020136c": {
-   "active": false,
-   "baseline": true,
-   "company": "JLL",
-   "family": "admin",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "7871f6aef020136c",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, MH (On-site)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-11T19:01:42+00:00",
-   "source_id": "workday:JLL",
-   "title": "Front Office Executive",
-   "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Mumbai-MH/Front-Office-Executive_REQ540800",
-   "via": "Company site",
-   "years": 1
   },
   "7969c8834f795270": {
    "active": false,
@@ -11520,7 +10928,7 @@
    "family": "hr",
    "first_seen": "2026-12-21T21:14:20+00:00",
    "key": "79e61aa598d67705",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -11540,7 +10948,7 @@
    "family": "sales",
    "first_seen": "2026-12-21T21:14:20+00:00",
    "key": "7a33c021a442a2c8",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -11560,7 +10968,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "7ab3315cdca49552",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -11600,7 +11008,7 @@
    "family": "sales",
    "first_seen": "2026-12-08T02:27:42+00:00",
    "key": "7b08c4332c75518f",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: Asia Only",
    "places": [
@@ -11612,26 +11020,6 @@
    "url": "https://weworkremotely.com/remote-jobs/pulse-id-regional-marketing-communications-manager-apac?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
    "via": "We Work Remotely",
    "years": null
-  },
-  "7c10bd9ce54171ea": {
-   "active": false,
-   "baseline": true,
-   "company": "JLL",
-   "family": "admin",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "7c10bd9ce54171ea",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, MH (On-site)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-10T19:01:42+00:00",
-   "source_id": "workday:JLL",
-   "title": "Senior Facility Executive",
-   "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Mumbai-MH/Senior-Facility-Executive_REQ523352",
-   "via": "Company site",
-   "years": 3
   },
   "7c5a3a5d5eef22a8": {
    "active": false,
@@ -11700,7 +11088,7 @@
    "family": "ops",
    "first_seen": "2026-12-23T19:14:04+00:00",
    "key": "7d68316bdf955805",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -11820,7 +11208,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "7ee39bf94ccd6559",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -11900,7 +11288,7 @@
    "family": "ops",
    "first_seen": "2026-12-16T14:46:52+00:00",
    "key": "7fa8f3df47168cd2",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -11960,13 +11348,13 @@
    "family": "management",
    "first_seen": "2026-12-22T10:40:24+00:00",
    "key": "8019be33fd792ce8",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "India - Hyderabad; India - Bangalore; India - Pune; India - Mumbai; India - Gurgaon (Office - Flexible)",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-12-22T11:09:12+00:00",
+   "posted_at": "2026-12-22T19:49:44+00:00",
    "source_id": "workday:Salesforce",
    "title": "Salesforce Project Manager",
    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Salesforce-Project-Manager_JR373440-1",
@@ -12040,7 +11428,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "80fbf3d341245ce0",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12060,7 +11448,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "813543b1788f9e22",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12080,7 +11468,7 @@
    "family": "sales",
    "first_seen": "2026-12-12T18:49:20+00:00",
    "key": "81cfe245c4f8223f",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -12100,7 +11488,7 @@
    "family": "ea",
    "first_seen": "2026-12-14T03:56:11+00:00",
    "key": "8221b64a270a6113",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12120,7 +11508,7 @@
    "family": "management",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "82362a8262f3186d",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -12140,7 +11528,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "825e54d1c9a51b71",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -12160,7 +11548,7 @@
    "family": "sales",
    "first_seen": "2026-12-25T18:55:16+00:00",
    "key": "82c820ff112cf145",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12200,7 +11588,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "82ff6b9cb0f99798",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12220,7 +11608,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "8391bc0a54a369d6",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12360,7 +11748,7 @@
    "family": "hr",
    "first_seen": "2026-12-24T10:50:43+00:00",
    "key": "8508c08675f078a2",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12400,7 +11788,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "85d5c2960fa73d96",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Argentina, Brazil, Cameroon, Colombia, India, Kenya…",
    "places": [
@@ -12440,13 +11828,13 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "86b18db32b261ca7",
-   "last_seen": "2026-12-29T20:17:40+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Gurugram - Horizon; Mumbai - Maker Maxity (Hybrid)",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-11-29T20:17:07+00:00",
+   "posted_at": "2026-11-30T19:49:25+00:00",
    "source_id": "workday:Marsh McLennan",
    "title": "Oliver Wyman - Executive Assistant - Gurugram or Mumbai",
    "url": "https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Gurugram---Horizon/Oliver-Wyman---Executive-Assistant---Gurugram-or-Mumbai_R_364594-1",
@@ -12540,7 +11928,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "8915cbf218dbf83c",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -12560,7 +11948,7 @@
    "family": "sales",
    "first_seen": "2026-12-30T11:09:30+00:00",
    "key": "89415726f2fa9393",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12580,7 +11968,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "89c22e8de75352d3",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Argentina, Brazil, Cameroon, Colombia, Guatemala, India…",
    "places": [
@@ -12594,19 +11982,19 @@
    "years": 2
   },
   "89e6e61da274b4b8": {
-   "active": false,
+   "active": true,
    "baseline": true,
    "company": "Proof of Skill",
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "89e6e61da274b4b8",
-   "last_seen": "2026-12-29T20:17:40+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
     "remote"
    ],
-   "posted_at": "2026-11-19T17:00:48+00:00",
+   "posted_at": "2026-12-30T19:31:57+00:00",
    "source_id": "himalayas",
    "title": "Customer Success Executive",
    "url": "https://himalayas.app/companies/proof-of-skill/jobs/customer-success-executive?utm_source=api",
@@ -12620,7 +12008,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "8a32f42327a5251d",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12660,7 +12048,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "8a562c312fb47b9c",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola…",
    "places": [
@@ -12880,7 +12268,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "8e33fde87e752d37",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12900,7 +12288,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "8e5c0e2fb3636d8b",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12954,19 +12342,19 @@
    "years": 1
   },
   "8fcd610bc75697ae": {
-   "active": false,
+   "active": true,
    "baseline": true,
    "company": "uvation",
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "8fcd610bc75697ae",
-   "last_seen": "2026-12-29T20:17:40+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
     "remote"
    ],
-   "posted_at": "2026-10-31T02:49:34+00:00",
+   "posted_at": "2026-12-30T19:32:12+00:00",
    "source_id": "himalayas",
    "title": "Lead Recruiter -Global Talent Acquisition & HR Coordination",
    "url": "https://himalayas.app/companies/uvation/jobs/lead-recruiter-global-talent-acquisition-hr-coordination?utm_source=api",
@@ -13040,7 +12428,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "9114c6842029c6ff",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -13073,26 +12461,6 @@
    "via": "Workable",
    "years": null
   },
-  "918fe7358d73c288": {
-   "active": false,
-   "baseline": true,
-   "company": "Nike",
-   "family": "management",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "918fe7358d73c288",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "stretch",
-   "location": "Bhiwandi, Mumbai",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-10-16T19:01:42+00:00",
-   "source_id": "workday:Nike",
-   "title": "Retail Team Lead - Nike (Bhiwandi, Mumbai)",
-   "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Bhiwandi-Mumbai/Retail-Supervisor---Nike--Bhiwandi--Mumbai-_R-92474",
-   "via": "Company site",
-   "years": 3
-  },
   "91c1f5c90d7cd8af": {
    "active": false,
    "baseline": true,
@@ -13120,13 +12488,13 @@
    "family": "ops",
    "first_seen": "2026-12-17T10:24:08+00:00",
    "key": "91ca4fb50bca4854",
-   "last_seen": "2026-12-29T20:17:40+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Gurugram - Horizon; Mumbai - Maker Maxity (Hybrid)",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-12-16T20:17:07+00:00",
+   "posted_at": "2026-12-16T19:49:25+00:00",
    "source_id": "workday:Marsh McLennan",
    "title": "Oliver Wyman - Specialist - Contingent Workforce Operations (Data and Systems) - Gurugram or Mumbai",
    "url": "https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Gurugram---Horizon/Oliver-Wyman---Specialist---Contingent-Workforce-Operations--Data-and-Systems----Gurugram-or-Mumbai_R_376232-1",
@@ -13140,13 +12508,13 @@
    "family": "sales",
    "first_seen": "2026-12-03T02:59:06+00:00",
    "key": "91e7d69f9a1f9692",
-   "last_seen": "2026-12-29T11:30:42+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, India (Hybrid)",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-12-01T11:30:32+00:00",
+   "posted_at": "2026-12-01T19:49:45+00:00",
    "source_id": "workday:Cisco",
    "title": "Account Executive - Architecture - Security",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Mumbai-India/Account-Executive---Architecture_2030969-1",
@@ -13200,7 +12568,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "92ac44aa57b3d3f1",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -13220,7 +12588,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "92ad3bb619a93965",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -13280,7 +12648,7 @@
    "family": "sales",
    "first_seen": "2026-12-29T11:30:42+00:00",
    "key": "9372b90b3d59a6f2",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Mumbai, MH, India",
    "places": [
@@ -13300,7 +12668,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "938ae864bef9b19e",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -13320,7 +12688,7 @@
    "family": "sales",
    "first_seen": "2026-11-20T12:03:21+00:00",
    "key": "93b48e81a5601ecf",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -13420,7 +12788,7 @@
    "family": "ops",
    "first_seen": "2026-11-26T13:02:30+00:00",
    "key": "9556f6af0cbf3760",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Australia, India, Japan, New Zealand, Singapore, South Korea",
    "places": [
@@ -13440,7 +12808,7 @@
    "family": "sales",
    "first_seen": "2026-12-06T20:49:16+00:00",
    "key": "95a3293078f745bf",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -13511,26 +12879,6 @@
    "title": "Partner Enablement Team Coordinator",
    "url": "https://himalayas.app/companies/peek-vision/jobs/partner-enablement-team-coordinator?utm_source=api",
    "via": "Himalayas",
-   "years": null
-  },
-  "968bf1e121aea841": {
-   "active": false,
-   "baseline": true,
-   "company": "JPMorganChase",
-   "family": "management",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "968bf1e121aea841",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, Maharashtra, India",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-04T00:00:00+00:00",
-   "source_id": "oracle:JPMorganChase",
-   "title": "Associate - Global Program Management",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799209",
-   "via": "Company site",
    "years": null
   },
   "96b9259f5c733387": {
@@ -13733,26 +13081,6 @@
    "via": "Himalayas",
    "years": 5
   },
-  "9a2059684484d903": {
-   "active": false,
-   "baseline": true,
-   "company": "Deutsche Bank",
-   "family": "sales",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "9a2059684484d903",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "stretch",
-   "location": "Mumbai, Hazarimal Somani Marg",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-11T19:01:39+00:00",
-   "source_id": "workday:Deutsche Bank",
-   "title": "Sales Manager – Mortgage, NCT",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Mumbai-Hazarimal-Somani-Marg/Sales-Manager---Mortgage--NCT_R0451793",
-   "via": "Company site",
-   "years": null
-  },
   "9a37875545d3a763": {
    "active": false,
    "baseline": false,
@@ -13771,26 +13099,6 @@
    "title": "Talent Acquisition Specialist (Remote India) | Jobs in Recruitment",
    "url": "https://himalayas.app/companies/talent-bridge-hr-consultancy-dubai/jobs/talent-acquisition-specialist-remote-india-jobs-in-recruitment?utm_source=api",
    "via": "Himalayas",
-   "years": null
-  },
-  "9ad8ce203cc65cc4": {
-   "active": false,
-   "baseline": true,
-   "company": "JLL",
-   "family": "admin",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "9ad8ce203cc65cc4",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Navi Mumbai, MH (On-site)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-13T19:01:41+00:00",
-   "source_id": "workday:JLL",
-   "title": "Soft Services-O2",
-   "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Navi-Mumbai-MH/Soft-Services-O2_REQ542420",
-   "via": "Company site",
    "years": null
   },
   "9adbe547d76e7ce7": {
@@ -13980,7 +13288,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "9cc547fba0344125",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -14020,7 +13328,7 @@
    "family": "admin",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "9de380800a748440",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -14040,7 +13348,7 @@
    "family": "ops",
    "first_seen": "2026-11-24T14:11:06+00:00",
    "key": "9e0e7b80c061c822",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -14090,26 +13398,6 @@
    "source_id": "workday:LSEG",
    "title": "Sales Success Manager",
    "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-Mumbai-One-World-Center/Sales-Success-Manager_R0125185",
-   "via": "Company site",
-   "years": null
-  },
-  "9e6d041b9629352a": {
-   "active": false,
-   "baseline": true,
-   "company": "JPMorganChase",
-   "family": "ops",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "9e6d041b9629352a",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, Maharashtra, India; Bengaluru, Karnataka, India",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-12T00:00:00+00:00",
-   "source_id": "oracle:JPMorganChase",
-   "title": "Payment Lifecycle Specialist Analyst",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808649",
    "via": "Company site",
    "years": null
   },
@@ -14194,26 +13482,6 @@
    "via": "Company site",
    "years": null
   },
-  "9f69f7c1e2f5d564": {
-   "active": false,
-   "baseline": true,
-   "company": "Deutsche Bank",
-   "family": "sales",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "9f69f7c1e2f5d564",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "stretch",
-   "location": "Mumbai, Nirlon Knowledge Park",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-10-23T19:01:37+00:00",
-   "source_id": "workday:Deutsche Bank",
-   "title": "Sales Manager - BIL",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Sales-Manager---BIL_R0438482",
-   "via": "Company site",
-   "years": null
-  },
   "9ff5d3e4d5b63f84": {
    "active": false,
    "baseline": true,
@@ -14241,7 +13509,7 @@
    "family": "hr",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "a00514f2641a9864",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia…",
    "places": [
@@ -14261,7 +13529,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "a062fd2d182f7a87",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -14281,7 +13549,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "a06c64f6cfcb7de2",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -14442,7 +13710,7 @@
    "family": "management",
    "first_seen": "2026-12-15T10:15:20+00:00",
    "key": "a34694511cf47a25",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -14462,7 +13730,7 @@
    "family": "ops",
    "first_seen": "2026-12-23T10:43:38+00:00",
    "key": "a3b2e7f90ea0ab3f",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -14602,7 +13870,7 @@
    "family": "sales",
    "first_seen": "2026-12-24T19:05:37+00:00",
    "key": "a641b3af6738a2e3",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -14622,7 +13890,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "a64ef6095837615e",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -14742,7 +14010,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "a7802bd41a1d01e4",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -14762,7 +14030,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "a84b5e27ed680853",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola…",
    "places": [
@@ -14782,7 +14050,7 @@
    "family": "hr",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "a8f67ff61ddc1eb0",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -14875,26 +14143,6 @@
    "via": "Himalayas",
    "years": 2
   },
-  "aaba4888bc026f6b": {
-   "active": false,
-   "baseline": true,
-   "company": "Deutsche Bank",
-   "family": "ops",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "aaba4888bc026f6b",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai Nirlon Knowledge Pk B1",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-10-16T19:01:40+00:00",
-   "source_id": "workday:Deutsche Bank",
-   "title": "Branch Operations Analyst, NCT",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/do-not-use-Mumbai-Nirlon-Knowledge-Pk-B1/Branch-Operations-Analyst--NCT_R0442346",
-   "via": "Company site",
-   "years": 3
-  },
   "aaebed9123e2c6e3": {
    "active": false,
    "baseline": false,
@@ -14922,7 +14170,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ab504297a13d15b2",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -14995,26 +14243,6 @@
    "via": "Company site",
    "years": null
   },
-  "ac23eb7c2fe13e10": {
-   "active": false,
-   "baseline": true,
-   "company": "Maersk",
-   "family": "ops",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "ac23eb7c2fe13e10",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "stretch",
-   "location": "IN - Mumbai (Site Based)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-10-16T19:01:41+00:00",
-   "source_id": "workday:Maersk",
-   "title": "Assistant Supply Chain Manager",
-   "url": "https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers/job/IN---Mumbai/Assistant-Supply-Chain-Manager_R198550",
-   "via": "Company site",
-   "years": 4
-  },
   "ac4da2c83ae23bad": {
    "active": false,
    "baseline": false,
@@ -15042,7 +14270,7 @@
    "family": "sales",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "ac6ee9a8a399f40a",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Belarus, Bulgaria, India, Moldova, Ukraine",
    "places": [
@@ -15062,7 +14290,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ac6f9d7615fb4530",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -15122,7 +14350,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ace4bdf43c8d50a3",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -15142,7 +14370,7 @@
    "family": "hr",
    "first_seen": "2026-12-14T19:56:13+00:00",
    "key": "ad0519fa7203caa6",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia…",
    "places": [
@@ -15162,7 +14390,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ad1b4065d8df7631",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -15322,7 +14550,7 @@
    "family": "sales",
    "first_seen": "2026-12-21T21:14:20+00:00",
    "key": "af369828303887ab",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -15442,7 +14670,7 @@
    "family": "sales",
    "first_seen": "2026-12-22T19:33:56+00:00",
    "key": "b081c68a7d0f92e9",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -15462,7 +14690,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "b27151815ac51805",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -15622,7 +14850,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "b476be66dc9a5890",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -15662,7 +14890,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "b506a6c1ff9fc2e8",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: American Samoa, Anguilla, Antigua and Barbuda, Argentina, Aruba, Australia…",
    "places": [
@@ -15682,13 +14910,13 @@
    "family": "management",
    "first_seen": "2026-12-08T02:27:42+00:00",
    "key": "b52c2fce0000c26c",
-   "last_seen": "2026-12-29T20:17:40+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra, India",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-12-07T20:17:28+00:00",
+   "posted_at": "2026-12-07T19:49:45+00:00",
    "source_id": "workday:HP",
    "title": "Partner Business Manager",
    "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Mumbai-Maharashtra-India/Partner-Business-Manager_3170099-1",
@@ -15762,7 +14990,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "b63bae324be7f90b",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -15782,7 +15010,7 @@
    "family": "sales",
    "first_seen": "2026-11-25T21:55:15+00:00",
    "key": "b645861cc5d9ae2c",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -15802,7 +15030,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "b655e84bdf8b8a8c",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -15902,7 +15130,7 @@
    "family": "ops",
    "first_seen": "2026-11-30T14:16:51+00:00",
    "key": "b7a7d158d927db61",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -15995,26 +15223,6 @@
    "via": "Jobicy",
    "years": 5
   },
-  "b9f0611b221e104d": {
-   "active": false,
-   "baseline": true,
-   "company": "JLL",
-   "family": "management",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "b9f0611b221e104d",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, MH (On-site)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-10T19:01:42+00:00",
-   "source_id": "workday:JLL",
-   "title": "Assistant Manager / Manager - Solutions and Proposals",
-   "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Mumbai-MH/Assistant-Manager---Manager---Solutions-and-Proposals_REQ529700",
-   "via": "Company site",
-   "years": 3
-  },
   "ba03fc0a42ca1c15": {
    "active": false,
    "baseline": true,
@@ -16082,13 +15290,13 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "bacb6b11cc48f49a",
-   "last_seen": "2026-12-29T20:17:40+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra, India",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-11-29T20:17:28+00:00",
+   "posted_at": "2026-11-30T19:49:45+00:00",
    "source_id": "workday:HP",
    "title": "Commercial Account Manager",
    "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Mumbai-Maharashtra-India/Commercial-Account-Manager_3169680-1",
@@ -16143,7 +15351,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "bb6838b6f7729c18",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16163,14 +15371,14 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "bba82ed45e533280",
-   "last_seen": "2026-12-29T20:17:40+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "IN, Maharashtra, Mumbai (Remote)",
    "places": [
     "mumbai",
     "remote"
    ],
-   "posted_at": "2026-11-29T20:17:18+00:00",
+   "posted_at": "2026-11-30T19:49:41+00:00",
    "source_id": "workday:3M",
    "title": "AREA SALES MANAGER EM",
    "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/IN-Maharashtra-Mumbai/AREA-SALES-MANAGER-EM_R01169747-1",
@@ -16184,7 +15392,7 @@
    "family": "sales",
    "first_seen": "2026-12-23T10:43:38+00:00",
    "key": "bbd1fdc9bcb4e610",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16204,18 +15412,18 @@
    "family": "sales",
    "first_seen": "2026-12-21T11:04:54+00:00",
    "key": "bbe79ab66186cb8d",
-   "last_seen": "2026-12-29T11:30:42+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
-   "location": "Mumbai; Mumbai",
+   "location": "Mumbai",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-12-20T11:30:16+00:00",
+   "posted_at": "2026-12-20T19:49:30+00:00",
    "source_id": "workday:Gartner",
    "title": "Business Development Executive, LE/GE, GTS",
    "url": "https://gartner.wd5.myworkdayjobs.com/en-US/EXT/job/Mumbai/Business-Development-Executive--LE-GE--GTS_114044",
    "via": "Company site",
-   "years": null
+   "years": 5
   },
   "bc2a32f18517b91d": {
    "active": false,
@@ -16244,7 +15452,7 @@
    "family": "ops",
    "first_seen": "2026-12-11T20:00:08+00:00",
    "key": "bcd4a8a48cd427d2",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -16276,26 +15484,6 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805025",
    "via": "Company site",
    "years": null
-  },
-  "be3967889b58dddb": {
-   "active": false,
-   "baseline": true,
-   "company": "Nike",
-   "family": "management",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "be3967889b58dddb",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "stretch",
-   "location": "Dahisar, Mumbai",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-10-16T19:01:42+00:00",
-   "source_id": "workday:Nike",
-   "title": "Retail Team Lead - Nike (Dahisar, Mumbai)",
-   "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Dahisar-Mumbai/Senior-Retail-Associate---Nike--Mumbai-_R-89224",
-   "via": "Company site",
-   "years": 3
   },
   "be98be373bed87bd": {
    "active": false,
@@ -16344,7 +15532,7 @@
    "family": "management",
    "first_seen": "2026-12-28T12:13:22+00:00",
    "key": "bec0bd000fcbb5b1",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: APAC",
    "places": [
@@ -16384,7 +15572,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "bf0dfc5b9023effa",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India, Kenya, Pakistan, Philippines, Sri Lanka",
    "places": [
@@ -16444,7 +15632,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "bfb8478905c45a2a",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16464,7 +15652,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "bfc0b79486f60b17",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16544,7 +15732,7 @@
    "family": "sales",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "c0a81f7a4e0f0831",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia…",
    "places": [
@@ -16604,7 +15792,7 @@
    "family": "sales",
    "first_seen": "2026-11-22T11:52:12+00:00",
    "key": "c27e962d525149b9",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola…",
    "places": [
@@ -16624,7 +15812,7 @@
    "family": "management",
    "first_seen": "2026-12-15T10:15:20+00:00",
    "key": "c2bd7965a3b16362",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -16644,7 +15832,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "c2cb248280014cc5",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -16664,7 +15852,7 @@
    "family": "sales",
    "first_seen": "2026-11-20T12:03:21+00:00",
    "key": "c2f0a692137ca815",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16684,7 +15872,7 @@
    "family": "ops",
    "first_seen": "2026-12-25T10:59:07+00:00",
    "key": "c32ad4f1c5a995dc",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Bangladesh, India, Malaysia, Pakistan, Philippines",
    "places": [
@@ -16697,25 +15885,25 @@
    "via": "Himalayas",
    "years": 2
   },
-  "c37309c9b25cdd81": {
-   "active": false,
+  "c3776436f572312b": {
+   "active": true,
    "baseline": false,
-   "company": "Citi",
-   "family": "hr",
-   "first_seen": "2026-11-15T19:02:10+00:00",
-   "key": "c37309c9b25cdd81",
-   "last_seen": "2026-11-15T19:02:10+00:00",
+   "company": "BrowserStack",
+   "family": "sales",
+   "first_seen": "2026-12-30T19:50:03+00:00",
+   "key": "c3776436f572312b",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
-   "location": "Mumbai Maharashtra India (Hybrid)",
+   "location": "Remote: Asia Only",
    "places": [
-    "mumbai"
+    "remote"
    ],
-   "posted_at": "2026-11-02T19:01:47+00:00",
-   "source_id": "workday:Citi",
-   "title": "HR Benefits Analyst",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/HR-Benefits-Analyst_26998603",
-   "via": "Company site",
-   "years": 5
+   "posted_at": "2026-12-30T14:15:04+00:00",
+   "source_id": "weworkremotely",
+   "title": "Account Executive - Strategic Sales",
+   "url": "https://weworkremotely.com/remote-jobs/browserstack-account-executive-strategic-sales?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "via": "We Work Remotely",
+   "years": 4
   },
   "c3845db2006f500e": {
    "active": true,
@@ -16724,7 +15912,7 @@
    "family": "sales",
    "first_seen": "2026-11-22T11:52:12+00:00",
    "key": "c3845db2006f500e",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16784,7 +15972,7 @@
    "family": "hr",
    "first_seen": "2026-12-05T12:30:08+00:00",
    "key": "c4803ecb49385ab4",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16796,46 +15984,6 @@
    "url": "https://himalayas.app/companies/globalization-partners/jobs/human-resources-specialist-7053904583?utm_source=api",
    "via": "Himalayas",
    "years": 3
-  },
-  "c4e40da11a01bace": {
-   "active": false,
-   "baseline": true,
-   "company": "JLL",
-   "family": "admin",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "c4e40da11a01bace",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, MH (On-site)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-07T19:01:42+00:00",
-   "source_id": "workday:JLL",
-   "title": "Workplace Coordinator",
-   "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Mumbai-MH/Workplace-Coordinator_REQ547571",
-   "via": "Company site",
-   "years": null
-  },
-  "c4eb941eeac4d567": {
-   "active": false,
-   "baseline": true,
-   "company": "Johnson & Johnson",
-   "family": "sales",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "c4eb941eeac4d567",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "stretch",
-   "location": "Mumbai, India (Field-based)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-13T19:01:43+00:00",
-   "source_id": "workday:Johnson & Johnson",
-   "title": "Area Account Manager",
-   "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Mumbai-India/Area-Account-Manager_R-105728",
-   "via": "Company site",
-   "years": 0
   },
   "c55c9098530f6636": {
    "active": false,
@@ -17157,26 +16305,6 @@
    "via": "Himalayas",
    "years": null
   },
-  "ca5a54c01bc53b0e": {
-   "active": false,
-   "baseline": true,
-   "company": "JLL",
-   "family": "admin",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "ca5a54c01bc53b0e",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Navi Mumbai, MH (On-site)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-10-30T19:01:43+00:00",
-   "source_id": "workday:JLL",
-   "title": "Space Data Administrator",
-   "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Navi-Mumbai-MH/Space-Data-Administrator_REQ545068",
-   "via": "Company site",
-   "years": null
-  },
   "ca5df8a74c2436cf": {
    "active": false,
    "baseline": true,
@@ -17204,7 +16332,7 @@
    "family": "management",
    "first_seen": "2026-12-18T09:59:05+00:00",
    "key": "ca663dd9cde8ff2d",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -17217,6 +16345,26 @@
    "via": "Amazon Jobs",
    "years": null
   },
+  "cad3f28c0dba60e4": {
+   "active": true,
+   "baseline": false,
+   "company": "BrowserStack",
+   "family": "sales",
+   "first_seen": "2026-12-30T19:50:03+00:00",
+   "key": "cad3f28c0dba60e4",
+   "last_seen": "2026-12-30T19:50:03+00:00",
+   "level": "fit",
+   "location": "Remote: Asia Only",
+   "places": [
+    "remote"
+   ],
+   "posted_at": "2026-12-30T15:00:04+00:00",
+   "source_id": "weworkremotely",
+   "title": "Account Executive - Commercial Sales",
+   "url": "https://weworkremotely.com/remote-jobs/browserstack-account-executive-commercial-sales?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "via": "We Work Remotely",
+   "years": 3
+  },
   "cb12b4a23cad27d6": {
    "active": true,
    "baseline": false,
@@ -17224,7 +16372,7 @@
    "family": "management",
    "first_seen": "2026-12-15T23:43:17+00:00",
    "key": "cb12b4a23cad27d6",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -17304,7 +16452,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "cb9803eaf94d4feb",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: Afghanistan, Albania, Andorra, Argentina, Armenia, Australia…",
    "places": [
@@ -17384,7 +16532,7 @@
    "family": "hr",
    "first_seen": "2026-12-13T18:18:21+00:00",
    "key": "ccda13089f8a828c",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17404,7 +16552,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "cce9c5ade814df05",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17484,7 +16632,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ce3ca4a86e40fd59",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17516,26 +16664,6 @@
    "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/India---Mumbai/Manager-Marketing-Tech--CX-and-AI---Mumbai_31165255",
    "via": "Company site",
    "years": null
-  },
-  "ce557dd3fd8d55bb": {
-   "active": false,
-   "baseline": true,
-   "company": "Citi",
-   "family": "ops",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "ce557dd3fd8d55bb",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "stretch",
-   "location": "Mumbai Maharashtra India (Hybrid)",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-13T19:01:49+00:00",
-   "source_id": "workday:Citi",
-   "title": "Operations Support Supervisor",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Operations-Support-Supervisor_26991045",
-   "via": "Company site",
-   "years": 0
   },
   "ce8003684e1ec687": {
    "active": false,
@@ -17604,7 +16732,7 @@
    "family": "hr",
    "first_seen": "2026-11-28T20:27:46+00:00",
    "key": "cf7f962e27c7b369",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17624,7 +16752,7 @@
    "family": "management",
    "first_seen": "2026-12-22T19:33:56+00:00",
    "key": "d006cba74b80b612",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -17644,7 +16772,7 @@
    "family": "sales",
    "first_seen": "2026-12-18T09:59:05+00:00",
    "key": "d07beeec9b2fb15b",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -17705,7 +16833,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d2ec99619cae6a41",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17725,7 +16853,7 @@
    "family": "sales",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "d3085e12f25f3adf",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17785,13 +16913,13 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d3ae5947809a47dc",
-   "last_seen": "2026-12-29T11:30:42+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai; Bangalore",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-11-29T11:30:16+00:00",
+   "posted_at": "2026-11-30T19:49:30+00:00",
    "source_id": "workday:Gartner",
    "title": "Business Development Executive",
    "url": "https://gartner.wd5.myworkdayjobs.com/en-US/EXT/job/Mumbai/Business-Development-Executive_87913",
@@ -17805,7 +16933,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d410663179a1f23b",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17860,7 +16988,7 @@
    "years": null
   },
   "d44b29719b492dc0": {
-   "active": true,
+   "active": false,
    "baseline": false,
    "company": "Marsh McLennan",
    "family": "sales",
@@ -17926,7 +17054,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d53513c19422db80",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17986,7 +17114,7 @@
    "family": "ops",
    "first_seen": "2026-12-23T10:43:38+00:00",
    "key": "d6ff667bd2de532a",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -18006,7 +17134,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d7087ddba099e536",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -18026,7 +17154,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d70ecec30b515a94",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -18046,7 +17174,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d76318dfda04ca1e",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -18079,26 +17207,6 @@
    "via": "Workable",
    "years": 2
   },
-  "d87745a3a68fc699": {
-   "active": false,
-   "baseline": true,
-   "company": "JoVE",
-   "family": "sales",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "d87745a3a68fc699",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "TELECOMMUTE; Tamil Nadu, India (remote)",
-   "places": [
-    "remote"
-   ],
-   "posted_at": "2026-10-26T16:20:11+00:00",
-   "source_id": "workable",
-   "title": "Sales Account Executive, Edtech India (South Region)",
-   "url": "https://jobs.workable.com/view/5WRMVJbdxsmLgqLrGVvbqb/remote-sales-account-executive%2C-edtech-india-(south-region)-in-tamil-nadu-at-jove",
-   "via": "Workable",
-   "years": 3
-  },
   "d898ab27f5a78c02": {
    "active": false,
    "baseline": false,
@@ -18126,7 +17234,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d8e8dfee1301667a",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -18186,7 +17294,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "dac8b55992affbf3",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -18219,26 +17327,6 @@
    "via": "Workable",
    "years": 2
   },
-  "dbae4c3a47aa3d6f": {
-   "active": false,
-   "baseline": true,
-   "company": "Abbott",
-   "family": "sales",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "dbae4c3a47aa3d6f",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "stretch",
-   "location": "INDIA - MAHARASHTRA - MUMBAI",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-10-16T19:01:45+00:00",
-   "source_id": "workday:Abbott",
-   "title": "Territory Sales Manager",
-   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/INDIA---MAHARASHTRA---MUMBAI/Territory-Sales-Manager_31164156",
-   "via": "Company site",
-   "years": null
-  },
   "dbedf0134e0b3e47": {
    "active": true,
    "baseline": false,
@@ -18246,7 +17334,7 @@
    "family": "management",
    "first_seen": "2026-12-26T10:31:20+00:00",
    "key": "dbedf0134e0b3e47",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -18326,7 +17414,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "dc56d771d3f545f4",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -18366,7 +17454,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "dcebeeeef18b09cc",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -18386,7 +17474,7 @@
    "family": "hr",
    "first_seen": "2026-12-01T21:52:50+00:00",
    "key": "dd2c6523f82e0c9e",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -18426,7 +17514,7 @@
    "family": "sales",
    "first_seen": "2026-11-16T22:26:15+00:00",
    "key": "de430943b015b4b6",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra; Bangalore, Karnataka (onsite)",
    "places": [
@@ -18506,13 +17594,13 @@
    "family": "management",
    "first_seen": "2026-12-03T15:14:13+00:00",
    "key": "ded5ca010435beae",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, India",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-12-21T11:08:50+00:00",
+   "posted_at": "2026-12-21T19:49:24+00:00",
    "source_id": "workday:Morgan Stanley",
    "title": "Data Quality Governance, US Banks, Associate, Wealth Management",
    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Mumbai-India/Data-Quality-Governance--US-Banks--Associate--Wealth-Management_PT-JR047314-1",
@@ -18526,7 +17614,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "def865bb4496d188",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -18566,7 +17654,7 @@
    "family": "sales",
    "first_seen": "2026-12-25T18:55:16+00:00",
    "key": "df5533132e6a0a59",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -18626,7 +17714,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "dfb732c6b97ec4c6",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India, United States",
    "places": [
@@ -18640,7 +17728,7 @@
    "years": null
   },
   "e00e028edf11c209": {
-   "active": true,
+   "active": false,
    "baseline": false,
    "company": "Johnson & Johnson",
    "family": "sales",
@@ -18726,7 +17814,7 @@
    "family": "sales",
    "first_seen": "2026-12-16T14:46:52+00:00",
    "key": "e1e28365338517ae",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Bengaluru, Karnataka, India; Mumbai, Maharashtra, India",
    "places": [
@@ -18839,26 +17927,6 @@
    "via": "We Work Remotely",
    "years": 3
   },
-  "e318fe2412f5185d": {
-   "active": false,
-   "baseline": true,
-   "company": "State Street",
-   "family": "management",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "e318fe2412f5185d",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "stretch",
-   "location": "Mumbai, India",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-10-28T19:01:37+00:00",
-   "source_id": "workday:State Street",
-   "title": "Salesforce BAU Support Analyst, Team Lead",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Mumbai-India/Salesforce-BAU-Support-Analyst--Team-Lead_R-800082",
-   "via": "Company site",
-   "years": 3
-  },
   "e3da39b4a1c4c898": {
    "active": false,
    "baseline": false,
@@ -18927,13 +17995,13 @@
    "family": "management",
    "first_seen": "2026-11-21T19:38:45+00:00",
    "key": "e42724776ba18ccd",
-   "last_seen": "2026-12-29T20:17:40+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai - One World Center (Hybrid)",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-11-29T20:17:07+00:00",
+   "posted_at": "2026-11-30T19:49:25+00:00",
    "source_id": "workday:Marsh McLennan",
    "title": "Assistant Manager",
    "url": "https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Mumbai---One-World-Center/Senior-Specialist---Catastrophe-Risk-Management_R_358710",
@@ -18987,7 +18055,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "e498b894d0b2b1ae",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -19027,7 +18095,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "e54c90b2c5154be1",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -19047,7 +18115,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "e57bff7d04bcd58a",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -19087,7 +18155,7 @@
    "family": "sales",
    "first_seen": "2026-11-24T14:11:06+00:00",
    "key": "e6422160ef0f701b",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -19107,13 +18175,13 @@
    "family": "hr",
    "first_seen": "2026-12-22T10:40:24+00:00",
    "key": "e674b74f81f1e0da",
-   "last_seen": "2026-12-29T20:17:40+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Gurugram - Horizon; Mumbai - Maker Maxity (Hybrid)",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-12-17T20:17:07+00:00",
+   "posted_at": "2026-12-17T19:49:25+00:00",
    "source_id": "workday:Marsh McLennan",
    "title": "Oliver Wyman - Recruiting Manager (12 month Contract) - Gurugram or Mumbai",
    "url": "https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Gurugram---Horizon/Oliver-Wyman---Recruiting-Manager--12-month-Contract----Gurugram-or-Mumbai_R_376441-1",
@@ -19207,7 +18275,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "e72c60f555a5742b",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -19247,7 +18315,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "e75afc991fc6b3b6",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -19327,7 +18395,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "e8463a4dff43fa53",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -19487,7 +18555,7 @@
    "family": "ops",
    "first_seen": "2026-12-28T12:13:22+00:00",
    "key": "ea445f7f6be94f88",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -19501,7 +18569,7 @@
    "years": null
   },
   "ea4d531b58698c4a": {
-   "active": true,
+   "active": false,
    "baseline": false,
    "company": "Gartner",
    "family": "sales",
@@ -19527,7 +18595,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ea5bc613b8c9c0a6",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -19567,7 +18635,7 @@
    "family": "management",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ea79fea1d8662bb5",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -19607,7 +18675,7 @@
    "family": "hr",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "eabeee5905c58722",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia…",
    "places": [
@@ -19727,7 +18795,7 @@
    "family": "ops",
    "first_seen": "2026-11-27T13:00:06+00:00",
    "key": "ec5e923ca45b20d0",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -19867,7 +18935,7 @@
    "family": "ops",
    "first_seen": "2026-11-18T20:48:40+00:00",
    "key": "eded507158d85149",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -19907,7 +18975,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ee7a04966558b83f",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -20048,7 +19116,7 @@
    "family": "hr",
    "first_seen": "2026-12-29T20:17:40+00:00",
    "key": "f07e600b386468d8",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -20068,7 +19136,7 @@
    "family": "sales",
    "first_seen": "2026-12-18T09:59:05+00:00",
    "key": "f0b7c5ee307cb143",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Asia Only",
    "places": [
@@ -20128,7 +19196,7 @@
    "family": "management",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f21d135929b384f2",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Bengaluru, India; Mumbai, India; Bengaluru, India",
    "places": [
@@ -20148,7 +19216,7 @@
    "family": "hr",
    "first_seen": "2026-12-24T19:05:37+00:00",
    "key": "f21df3f8b6a65136",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -20168,7 +19236,7 @@
    "family": "admin",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f21e04f6bfdd0394",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -20188,7 +19256,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f25d3faddb12524a",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -20248,7 +19316,7 @@
    "family": "sales",
    "first_seen": "2026-11-20T12:03:21+00:00",
    "key": "f3aaa09490bb0fd1",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -20288,13 +19356,13 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f4068e2a698aed97",
-   "last_seen": "2026-12-29T20:17:40+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "IN, Maharashtra, Mumbai (On-site)",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-11-29T20:17:18+00:00",
+   "posted_at": "2026-11-30T19:49:41+00:00",
    "source_id": "workday:3M",
    "title": "Key Account Manager",
    "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/IN-Maharashtra-Mumbai/Key-Account-Manager_R01167889",
@@ -20308,7 +19376,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f42cd66ec420a886",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India, United States",
    "places": [
@@ -20321,26 +19389,6 @@
    "via": "Himalayas",
    "years": null
   },
-  "f44895a7a34382b6": {
-   "active": false,
-   "baseline": true,
-   "company": "Deutsche Bank",
-   "family": "admin",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "f44895a7a34382b6",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "fit",
-   "location": "Mumbai, Nirlon Knowledge Park",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-10-19T19:01:38+00:00",
-   "source_id": "workday:Deutsche Bank",
-   "title": "CLO Administrator (TSS Operations), AS",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/CLO-Administrator--TSS-Operations---AS_R0451101-1",
-   "via": "Company site",
-   "years": 5
-  },
   "f49c1266734a95fb": {
    "active": true,
    "baseline": false,
@@ -20348,7 +19396,7 @@
    "family": "hr",
    "first_seen": "2026-12-21T21:14:20+00:00",
    "key": "f49c1266734a95fb",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -20528,7 +19576,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f643bcd98299a67e",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -20668,7 +19716,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f7f57b78d55eff24",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -20741,26 +19789,6 @@
    "via": "Company site",
    "years": 2
   },
-  "f8f19ce6bb9dee1b": {
-   "active": false,
-   "baseline": true,
-   "company": "Hitachi",
-   "family": "sales",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "f8f19ce6bb9dee1b",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "stretch",
-   "location": "Mumbai, Maharashtra, India",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-10-16T19:01:45+00:00",
-   "source_id": "workday:Hitachi",
-   "title": "Business Development Manager – PGHV Zone West",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Mumbai-Maharashtra-India/Business-Development-Manager---PGHV-Zone-West_R0090667",
-   "via": "Company site",
-   "years": 5
-  },
   "f994743f5fcb81af": {
    "active": false,
    "baseline": false,
@@ -20788,7 +19816,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f99dd656e7258bb9",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -20841,26 +19869,6 @@
    "via": "Company site",
    "years": null
   },
-  "fa546a8208f103bd": {
-   "active": false,
-   "baseline": true,
-   "company": "JPMorganChase",
-   "family": "ops",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "fa546a8208f103bd",
-   "last_seen": "2026-11-15T19:02:10+00:00",
-   "level": "stretch",
-   "location": "Mumbai, Maharashtra, India",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-10-16T00:00:00+00:00",
-   "source_id": "oracle:JPMorganChase",
-   "title": "Fund Servicing Manager",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800843",
-   "via": "Company site",
-   "years": null
-  },
   "fa959230e2be5170": {
    "active": true,
    "baseline": false,
@@ -20868,7 +19876,7 @@
    "family": "management",
    "first_seen": "2026-12-07T14:02:59+00:00",
    "key": "fa959230e2be5170",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -20908,7 +19916,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "fb2096b671d02316",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -20948,7 +19956,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "fb67ec58a0defda9",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -21028,7 +20036,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "fe1e56d1d1361094",
-   "last_seen": "2026-12-30T11:09:30+00:00",
+   "last_seen": "2026-12-30T19:50:03+00:00",
    "level": "fit",
    "location": "Remote: Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan…",
    "places": [
@@ -21123,42 +20131,6 @@
   }
  },
  "runs": [
-  {
-   "active": 353,
-   "at": "2026-11-29T20:47:29+00:00",
-   "new": 1,
-   "sources_failed": [
-    "workday:3M",
-    "workday:Abbott",
-    "workday:BD",
-    "workday:Citi",
-    "workday:Deutsche Bank",
-    "workday:Diageo",
-    "workday:GSK",
-    "workday:Gartner",
-    "workday:Hitachi",
-    "workday:JLL",
-    "workday:Johnson & Johnson",
-    "workday:LSEG",
-    "workday:MSD",
-    "workday:Maersk",
-    "workday:Mars",
-    "workday:Marsh McLennan",
-    "workday:Medtronic",
-    "workday:Mondelez",
-    "workday:Morgan Stanley",
-    "workday:Morningstar",
-    "workday:Nike",
-    "workday:Novartis",
-    "workday:Pfizer",
-    "workday:S&P Global",
-    "workday:State Street",
-    "workday:Stryker",
-    "workday:Thomson Reuters",
-    "workday:TransUnion"
-   ],
-   "sources_ok": 32
-  },
   {
    "active": 353,
    "at": "2026-11-30T14:16:51+00:00",
@@ -23197,7 +22169,38 @@
     "workday:Workday"
    ],
    "sources_ok": 31
+  },
+  {
+   "active": 278,
+   "at": "2026-12-30T19:50:03+00:00",
+   "new": 6,
+   "sources_failed": [
+    "workable",
+    "workday:Abbott",
+    "workday:AstraZeneca",
+    "workday:BD",
+    "workday:Citi",
+    "workday:Deutsche Bank",
+    "workday:Diageo",
+    "workday:GSK",
+    "workday:Hitachi",
+    "workday:JLL",
+    "workday:Johnson & Johnson",
+    "workday:Kimberly-Clark",
+    "workday:LSEG",
+    "workday:MSD",
+    "workday:Maersk",
+    "workday:Mars",
+    "workday:Medtronic",
+    "workday:Mondelez",
+    "workday:Novartis",
+    "workday:Pfizer",
+    "workday:Sanofi",
+    "workday:Stryker",
+    "workday:Workday"
+   ],
+   "sources_ok": 37
   }
  ],
- "updated_at": "2026-12-30T11:09:30+00:00"
+ "updated_at": "2026-12-30T19:50:03+00:00"
 }
