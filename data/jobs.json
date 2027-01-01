@@ -9,7 +9,7 @@
   "006f64f484083902": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Colombia, Remote; Colombia; Remote - Colombia",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "0172c5b97cb3bb13": {
@@ -21,7 +21,7 @@
   "017dc612a1a7ccb8": {
    "checked": "2026-11-17T12:21:21+00:00",
    "location": "Bengaluru, India; Bengaluru",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 5
   },
   "019f4b2a2fdc1854": {
@@ -51,7 +51,7 @@
   "02fb84aebd9f5a05": {
    "checked": "2026-11-13T17:50:09+00:00",
    "location": "Kurukshetra, HR, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "032590c7699bec4a": {
@@ -63,13 +63,13 @@
   "03634df91ae30e47": {
    "checked": "2026-11-17T12:21:22+00:00",
    "location": "Rajahmundry, Andhra Pradhesh, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "0477a5ea64f4ad44": {
    "checked": "2026-12-22T10:40:21+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "04aa2f682f6013f6": {
@@ -99,7 +99,7 @@
   "0566afdbffa2ae47": {
    "checked": "2026-12-08T14:49:31+00:00",
    "location": "Bhopal, MP, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "05bf28b775d927a9": {
@@ -111,7 +111,7 @@
   "0686bac736773ee8": {
    "checked": "2026-12-08T14:49:31+00:00",
    "location": "Surat, GJ, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "0686d07d598c080f": {
@@ -171,7 +171,7 @@
   "09918e2de028a66a": {
    "checked": "2026-11-13T17:50:10+00:00",
    "location": "Srinagar, Jammu & Kashmir, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "09a8a5d3e8e444a8": {
@@ -201,7 +201,7 @@
   "0c0e4fa710bbfb4d": {
    "checked": "2026-12-16T06:04:07+00:00",
    "location": "Philippines Remote",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "0c2f68ddfb94976a": {
@@ -225,7 +225,7 @@
   "0d7970d5682922a9": {
    "checked": "2026-11-13T17:50:07+00:00",
    "location": "Guntur, AP, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "0d7f7acea5616304": {
@@ -273,7 +273,7 @@
   "10c34b928b2e9786": {
    "checked": "2026-12-10T18:47:46+00:00",
    "location": "Thanjavur, TN, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 2
   },
   "10ee8b386e976bff": {
@@ -297,13 +297,13 @@
   "114c53e6f0b21cef": {
    "checked": "2026-11-13T17:50:06+00:00",
    "location": "Kolkata, WB, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "117b45df4969c326": {
    "checked": "2026-11-13T17:50:05+00:00",
    "location": "Visakhapatnam, AP, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "118aa1b0171118b4": {
@@ -316,12 +316,6 @@
    "checked": "2026-11-13T17:49:49+00:00",
    "location": "India, Mumbai, Maharashtra (Hybrid)",
    "seen": "2026-11-19T20:54:34+00:00",
-   "years": null
-  },
-  "134ebab10760ade7": {
-   "checked": "2026-11-13T17:50:24+00:00",
-   "location": "Delhi, India; India",
-   "seen": "2026-11-16T22:26:14+00:00",
    "years": null
   },
   "1435a5b7eb51efc2": {
@@ -417,7 +411,7 @@
   "1954e23a73887a84": {
    "checked": "2026-12-24T19:05:34+00:00",
    "location": "Mumbai",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "195d8d3b8094ff0b": {
@@ -459,7 +453,7 @@
   "1c0a9bcb09e00286": {
    "checked": "2026-12-28T22:52:08+00:00",
    "location": "Dehradun, UK, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "1c3d31cbc78cd1cf": {
@@ -473,12 +467,6 @@
    "location": "India, Mumbai, 400079 (Site Based)",
    "seen": "2026-12-01T21:52:42+00:00",
    "years": null
-  },
-  "1c6a942538bdec72": {
-   "checked": "2026-11-13T17:50:02+00:00",
-   "location": "Raipur, CG, India",
-   "seen": "2026-11-16T22:26:14+00:00",
-   "years": 0
   },
   "1d1ebe4d9ce9975c": {
    "checked": "2026-11-13T17:50:19+00:00",
@@ -555,7 +543,7 @@
   "21bca1c02c9ac0de": {
    "checked": "2026-11-18T12:07:50+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 1
   },
   "21fb9e8e6c21ad3a": {
@@ -567,7 +555,7 @@
   "228dcfbfdbf4e863": {
    "checked": "2026-11-13T17:50:06+00:00",
    "location": "Shillong, ML, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "2353d3022a75dc0b": {
@@ -579,7 +567,7 @@
   "23a985a7654ae2ef": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "North Carolina, USA, Remote; Tennessee, USA, Remote; Charlotte; Raleigh; Remote - North Carolina; Remote - Tennessee",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "2643fcb85f8584fe": {
@@ -591,7 +579,7 @@
   "2656c7a2bf6cecfd": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Bengaluru, India; Bengaluru",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "26ab1565cd9c7121": {
@@ -657,7 +645,7 @@
   "2fbf15c157be6d49": {
    "checked": "2026-11-13T17:50:22+00:00",
    "location": "Bengaluru, India; Mumbai, India; Mumbai, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 5
   },
   "3056e911ddbd96e4": {
@@ -669,7 +657,7 @@
   "307a120531f4d4d2": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote; Remote - Michigan; Remote - Ohio; Remote - Pennsylvania",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "30cfa2f62c1ef7ca": {
@@ -693,7 +681,7 @@
   "3195f6468eeb4732": {
    "checked": "2026-12-17T18:00:00+00:00",
    "location": "Rajkot, GJ, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 2
   },
   "31fa083377402db5": {
@@ -729,7 +717,7 @@
   "3376d4696dc36aee": {
    "checked": "2026-11-13T17:50:05+00:00",
    "location": "Chennai, TN, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "339b957634c79b29": {
@@ -783,7 +771,7 @@
   "38139052594ec3ee": {
    "checked": "2026-12-03T15:14:07+00:00",
    "location": "Goa, Maharashtra, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 2
   },
   "384f5d17b554b3c6": {
@@ -801,7 +789,7 @@
   "3996247b6cdd8f3c": {
    "checked": "2026-11-13T17:50:24+00:00",
    "location": "Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote; Chicago; Michigan; Ohio; Texas",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 7
   },
   "39e3971adcfb84fa": {
@@ -837,13 +825,13 @@
   "3c5e7fad7ecc1a80": {
    "checked": "2026-11-13T17:50:17+00:00",
    "location": "Sikar, RJ, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "3c67a039dee117c4": {
    "checked": "2026-11-20T20:38:49+00:00",
    "location": "California Remote; Colorado Remote; San Francisco, CA, United States; US Remote West Coast",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 1
   },
   "3d597878a6595999": {
@@ -851,12 +839,6 @@
    "location": "Hyderabad, India",
    "seen": "2026-12-30T19:49:50+00:00",
    "years": null
-  },
-  "3da7fef470cda99c": {
-   "checked": "2026-11-13T17:50:01+00:00",
-   "location": "Patna, BR, India",
-   "seen": "2026-11-16T22:26:14+00:00",
-   "years": 0
   },
   "3defea214bd8b98c": {
    "checked": "2026-11-13T17:50:00+00:00",
@@ -867,7 +849,7 @@
   "3eabfa878bc4b612": {
    "checked": "2026-12-23T19:13:58+00:00",
    "location": "Jammu, Jammu and Kashmir, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "3fbfba2af89a77e9": {
@@ -897,13 +879,13 @@
   "4150c2378ba3ee8b": {
    "checked": "2026-11-13T17:50:14+00:00",
    "location": "Delhi, DL, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "41df29dd43ed3bec": {
    "checked": "2026-12-08T14:49:32+00:00",
    "location": "Jalandhar, PB, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "43fa8c6fc557ca4b": {
@@ -969,7 +951,7 @@
   "472266cce5cfd351": {
    "checked": "2026-11-13T17:50:16+00:00",
    "location": "Mumbai, MH, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "474554ae9cc70ece": {
@@ -987,13 +969,13 @@
   "48d6019c42e0a819": {
    "checked": "2026-11-13T17:50:16+00:00",
    "location": "Kurnool, AP, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "48e17b159b07f466": {
    "checked": "2026-12-01T21:52:43+00:00",
    "location": "Ahmedabad, GJ, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 2
   },
   "494e1de7b711ce74": {
@@ -1035,7 +1017,7 @@
   "4c425ab7425551f9": {
    "checked": "2026-11-13T17:50:18+00:00",
    "location": "Panipat, HR, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "4cfa4e394d8ef159": {
@@ -1065,25 +1047,25 @@
   "4e3bb8475f0dd306": {
    "checked": "2026-12-15T23:43:11+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "4ee5063d3467ded1": {
    "checked": "2026-11-18T20:48:33+00:00",
    "location": "Florida, USA, Remote; North Carolina, USA, Remote; Boston; New York; Remote - Florida; Remote - North Carolina; Remote - Rhode Island",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 7
   },
   "4f26aa678115a3d9": {
    "checked": "2026-11-13T17:50:22+00:00",
    "location": "Mumbai",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 4
   },
   "4f974f9dcd4060bb": {
    "checked": "2026-12-11T06:03:05+00:00",
    "location": "Roorkee, UK, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "4fcfc0dbaa03cb7f": {
@@ -1101,7 +1083,7 @@
   "503bb47cd59ca568": {
    "checked": "2026-12-23T19:13:57+00:00",
    "location": "India; Bangalore",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "5082b68049e6b3e7": {
@@ -1113,7 +1095,7 @@
   "51318c56529dd6c0": {
    "checked": "2026-12-24T19:05:31+00:00",
    "location": "Ahmedabad, GJ, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "516d9d27ec1bbd8d": {
@@ -1131,7 +1113,7 @@
   "51a72e5129e9bb87": {
    "checked": "2026-11-13T17:50:20+00:00",
    "location": "Hyderabad, TS, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "522c1017b1798231": {
@@ -1197,7 +1179,7 @@
   "56923ce3a64410fd": {
    "checked": "2026-11-13T17:50:12+00:00",
    "location": "Gwalior, MP, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "56e98d2df1770004": {
@@ -1221,7 +1203,7 @@
   "58d151a93507e121": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Florida, USA, Remote; Remote - Florida",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "5948724a21fd6009": {
@@ -1257,7 +1239,7 @@
   "5b976c9f7fc31bde": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "India; Gurugram",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 8
   },
   "5c3c00aa4e535dc8": {
@@ -1287,19 +1269,19 @@
   "5dd5a270bbd0d3c1": {
    "checked": "2026-11-18T20:48:33+00:00",
    "location": "Remote - Washington D.C.",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 5
   },
   "5ea2909ac21aa6b1": {
    "checked": "2026-11-13T17:50:15+00:00",
    "location": "Jaipur, RJ, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 4
   },
   "5fb7fbf60e3cdebd": {
    "checked": "2026-11-17T21:12:47+00:00",
    "location": "Los Angeles, California; Remote - California; San Francisco, California; New Hampshire",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 7
   },
   "5fecc757167d5531": {
@@ -1335,13 +1317,13 @@
   "6122f9bf29810247": {
    "checked": "2026-11-13T17:50:00+00:00",
    "location": "Ambur, TN, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 2
   },
   "618e534b53b99160": {
    "checked": "2026-12-17T18:00:00+00:00",
    "location": "Greater Noida, UP, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "628b8df7044b6ad8": {
@@ -1377,7 +1359,7 @@
   "66776cfa3aa6b06d": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Bengaluru, India; Bengaluru",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 10
   },
   "67b80f47f4a9930a": {
@@ -1431,7 +1413,7 @@
   "6b304b913f2b9950": {
    "checked": "2026-12-23T19:13:58+00:00",
    "location": "Tirupati, AP, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "6b5129692d7a2760": {
@@ -1473,7 +1455,7 @@
   "717110e35b25abb4": {
    "checked": "2026-11-13T17:50:12+00:00",
    "location": "Kolkata, WB, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "7187b76292beb6d9": {
@@ -1485,7 +1467,7 @@
   "71b8e8237679a8de": {
    "checked": "2026-11-13T17:50:00+00:00",
    "location": "India - Mumbai; India - Mumbai - Remote (Office - Based)",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "71f2d026aa41f254": {
@@ -1509,7 +1491,7 @@
   "74ad79367ee12426": {
    "checked": "2026-12-10T18:47:46+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "74bb606a0a3d2c99": {
@@ -1551,7 +1533,7 @@
   "780eaed359341823": {
    "checked": "2026-11-13T17:50:17+00:00",
    "location": "Coimbatore, TN, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 4
   },
   "7871f6aef020136c": {
@@ -1566,16 +1548,10 @@
    "seen": "2026-12-16T21:19:14+00:00",
    "years": 0
   },
-  "796ed3bb7fa3c237": {
-   "checked": "2026-11-13T17:50:04+00:00",
-   "location": "Bavla, GJ, India",
-   "seen": "2026-11-16T22:26:14+00:00",
-   "years": 0
-  },
   "7a115b589a4cbf02": {
    "checked": "2026-11-13T17:50:09+00:00",
    "location": "Mumbai, MH, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "7a4d68d3238a5b2f": {
@@ -1587,13 +1563,13 @@
   "7b51849347f917c0": {
    "checked": "2026-11-13T17:50:19+00:00",
    "location": "Mumbai, MH, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "7b6d525f75278842": {
    "checked": "2026-12-11T20:00:04+00:00",
    "location": "Bangalore, India; India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "7be9a4fd501f2077": {
@@ -1611,13 +1587,13 @@
   "7c5c23d494919b4e": {
    "checked": "2026-11-13T17:50:03+00:00",
    "location": "Pune, MH, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 4
   },
   "7c9af15ab29a2c15": {
    "checked": "2026-11-13T17:50:13+00:00",
    "location": "Jaisalmer, RJ, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "7cb0bcd220469fb4": {
@@ -1683,7 +1659,7 @@
   "8019be33fd792ce8": {
    "checked": "2026-12-22T10:40:20+00:00",
    "location": "India - Hyderabad; India - Bangalore; India - Pune; India - Mumbai; India - Gurgaon (Office - Flexible)",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "809ad37d31f9dbf3": {
@@ -1719,7 +1695,7 @@
   "851062d3a90ee949": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Remote - Washington; Remote - California",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 7
   },
   "85496ef346ec9ca9": {
@@ -1737,7 +1713,7 @@
   "864f4fbcd2dcf949": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Bengaluru, India; Bengaluru",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "86b18db32b261ca7": {
@@ -1752,16 +1728,10 @@
    "seen": "2026-11-22T19:55:00+00:00",
    "years": 5
   },
-  "86cef4e1df70cc48": {
-   "checked": "2026-11-13T17:50:10+00:00",
-   "location": "Azamgarh, UP, India",
-   "seen": "2026-11-16T22:26:14+00:00",
-   "years": 0
-  },
   "86f8c9e6bee2ec24": {
    "checked": "2026-11-13T17:50:06+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "87301676799bd1f9": {
@@ -1785,7 +1755,7 @@
   "88f3bda53525c0f6": {
    "checked": "2026-11-13T17:50:19+00:00",
    "location": "Ahmedabad, GJ, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "8976efdc939d8de2": {
@@ -1863,7 +1833,7 @@
   "9043fee2d0242e33": {
    "checked": "2026-12-29T11:30:35+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "904cb807df2b5310": {
@@ -1899,7 +1869,7 @@
   "9217a8eae6d8e002": {
    "checked": "2026-11-13T17:50:16+00:00",
    "location": "Hyderabad, TS, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "924ca01e167c9fe5": {
@@ -1917,19 +1887,19 @@
   "9323145847a6841d": {
    "checked": "2026-12-14T19:56:08+00:00",
    "location": "Kolkata, WB, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "9372b90b3d59a6f2": {
    "checked": "2026-12-29T11:30:35+00:00",
    "location": "Mumbai, MH, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 2
   },
   "93842ecc8f3d705b": {
    "checked": "2026-11-24T14:11:05+00:00",
    "location": "Bangalore, India; India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "96b9259f5c733387": {
@@ -1965,7 +1935,7 @@
   "984c982280cebd78": {
    "checked": "2026-11-13T17:50:22+00:00",
    "location": "Vadodara, GJ, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "98519639c111ddcd": {
@@ -2019,7 +1989,7 @@
   "9b07cfd48aabd6d4": {
    "checked": "2026-11-27T12:59:59+00:00",
    "location": "Srinagar, Jammu & Kashmir, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "9b2d556e5296fefc": {
@@ -2031,7 +2001,7 @@
   "9ba84c0cf29aea8a": {
    "checked": "2026-11-13T17:50:21+00:00",
    "location": "Hyderabad, TS, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 2
   },
   "9becf922181843ee": {
@@ -2055,13 +2025,13 @@
   "9dd39d47f2a64656": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Texas, USA, Remote; Remote - Texas",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "9e171f14da0e9452": {
    "checked": "2026-11-17T12:21:22+00:00",
    "location": "Surat, GJ, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "9e6cbd296c87aa8c": {
@@ -2085,7 +2055,7 @@
   "9f9d0c46b072624c": {
    "checked": "2026-11-13T17:50:24+00:00",
    "location": "California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote; San Francisco",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 7
   },
   "a0f52c32b7c070b7": {
@@ -2103,13 +2073,13 @@
   "a2e3df1d1725babf": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Georgia, USA, Remote; Atlanta; Remote - Georgia",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "a3621fe17146ab5a": {
    "checked": "2026-12-15T10:15:14+00:00",
    "location": "Jabalpur, MP, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "a3ff837a2571cdef": {
@@ -2133,7 +2103,7 @@
   "a5b1dd1fabeb77f3": {
    "checked": "2026-11-13T17:50:24+00:00",
    "location": "District of Columbia, USA, Remote; North Carolina, USA, Remote; Boston; New York; Remote - DC; Remote - North Carolina",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "a5d570ecbfd93171": {
@@ -2157,7 +2127,7 @@
   "a6a168e6f26683ce": {
    "checked": "2026-11-13T17:50:15+00:00",
    "location": "Chandigarh, CH, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "a6e92405074396c1": {
@@ -2205,7 +2175,7 @@
   "aa4ddbee2f5179c9": {
    "checked": "2026-12-30T19:49:57+00:00",
    "location": "Darbhanga, BR, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "aa881d86a3a6efbc": {
@@ -2271,7 +2241,7 @@
   "adb218455f71eac5": {
    "checked": "2026-11-13T17:50:14+00:00",
    "location": "Tiruchirappalli, TN, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "ae457d3386630d9b": {
@@ -2295,19 +2265,19 @@
   "afbad16d6439345d": {
    "checked": "2026-11-13T17:50:07+00:00",
    "location": "Mumbai, MH, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "b03d85b389cda7f9": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Remote; Chicago; Denver; Remote - Texas",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "b18603c41954e33a": {
    "checked": "2026-12-16T14:46:45+00:00",
    "location": "Hyderabad, TS, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "b19d8dce297a4d72": {
@@ -2325,7 +2295,7 @@
   "b31defc38619dad2": {
    "checked": "2026-11-13T17:50:24+00:00",
    "location": "California, USA, Remote; Remote - California; San Francisco",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "b3bafd70df2a89be": {
@@ -2337,7 +2307,7 @@
   "b3e452d0ef2c909e": {
    "checked": "2026-11-13T17:50:15+00:00",
    "location": "Delhi, DL, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "b4054b717df3ca64": {
@@ -2355,13 +2325,13 @@
   "b50d7c6137a3590e": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Washington, USA, Remote; Atlanta; Boston; Remote - DC; Remote - Florida",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "b51702efa04d1623": {
    "checked": "2026-11-16T11:57:55+00:00",
    "location": "Bengaluru, India; Bengaluru",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "b52c2fce0000c26c": {
@@ -2400,6 +2370,12 @@
    "seen": "2026-12-01T21:52:42+00:00",
    "years": 5
   },
+  "b72fba86581a6f4f": {
+   "checked": "2027-01-01T11:42:55+00:00",
+   "location": "Mumbai",
+   "seen": "2027-01-01T11:42:55+00:00",
+   "years": null
+  },
   "b8044de960267949": {
    "checked": "2026-12-04T04:43:55+00:00",
    "location": "Bangalore, India",
@@ -2415,7 +2391,7 @@
   "b89e90df0d98035a": {
    "checked": "2026-12-01T02:54:23+00:00",
    "location": "Remote - California; Remote - New York; Remote - Texas; San Francisco, California; Remote - Texas",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 5
   },
   "ba07f76bc7ba2bfa": {
@@ -2445,7 +2421,7 @@
   "bb1d2a84b103fdcd": {
    "checked": "2026-12-21T11:04:47+00:00",
    "location": "Chennai, TN, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 2
   },
   "bb7d726c23e2df36": {
@@ -2457,7 +2433,7 @@
   "bb81d6a81750553e": {
    "checked": "2026-12-29T20:17:33+00:00",
    "location": "Ajmer, RJ, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "bba82ed45e533280": {
@@ -2490,12 +2466,6 @@
    "seen": "2026-12-01T21:52:42+00:00",
    "years": 5
   },
-  "c209e8e1a3beea4e": {
-   "checked": "2026-11-13T17:50:01+00:00",
-   "location": "Moradabad, UP, India",
-   "seen": "2026-11-16T22:26:14+00:00",
-   "years": 0
-  },
   "c32a29782a5dbf42": {
    "checked": "2026-12-23T10:43:32+00:00",
    "location": "Bengaluru, , India",
@@ -2523,7 +2493,7 @@
   "c4b6fa172a7e7289": {
    "checked": "2026-11-13T17:50:15+00:00",
    "location": "Jaipur, RJ, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "c541ebb74b9012e5": {
@@ -2559,7 +2529,7 @@
   "c8963426418d2316": {
    "checked": "2026-12-23T10:43:32+00:00",
    "location": "Lucknow, UP, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "c8b9badc91836f2f": {
@@ -2583,7 +2553,7 @@
   "cb15f63f19d2cefa": {
    "checked": "2026-12-15T10:15:14+00:00",
    "location": "Ujjain, MP, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "cb2cb76c41cfbfb5": {
@@ -2619,7 +2589,7 @@
   "cce229ba69ae17cc": {
    "checked": "2026-12-10T18:47:46+00:00",
    "location": "Madurai, TN, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 2
   },
   "cd432e412d16fc2c": {
@@ -2661,7 +2631,7 @@
   "d2141d7a9dad3980": {
    "checked": "2026-11-13T17:50:05+00:00",
    "location": "Guwahati, AS, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "d288372c29c894c4": {
@@ -2679,13 +2649,13 @@
   "d35f0d1132ffdde8": {
    "checked": "2026-11-18T12:07:50+00:00",
    "location": "Vadodara, GJ, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "d376018fedbe385a": {
    "checked": "2026-11-13T17:50:04+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 5
   },
   "d37ae79be31cb91f": {
@@ -2745,7 +2715,7 @@
   "d6332cf2f7d10533": {
    "checked": "2026-11-30T14:16:45+00:00",
    "location": "India - Mumbai (Office - Based)",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 10
   },
   "d63ba73efca59a2f": {
@@ -2769,19 +2739,19 @@
   "d76a43bf08a5a0c9": {
    "checked": "2026-11-13T17:50:22+00:00",
    "location": "Chennai, TN, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "d7df5f27b5c42346": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Bengaluru, India; Mumbai, India; Mumbai, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 7
   },
   "d8038fe1dc97f1eb": {
    "checked": "2026-11-13T17:50:08+00:00",
    "location": "Tiruppur, TN, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "d8c9f13de4496cde": {
@@ -2805,7 +2775,7 @@
   "dababfdedd1dc0c9": {
    "checked": "2026-12-28T12:13:16+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 4
   },
   "dc2885d909398e1c": {
@@ -2841,7 +2811,7 @@
   "dc7c5f12cfbf01b1": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Bangalore, India; Bangalore",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 2
   },
   "dc9ee98f20200791": {
@@ -2973,7 +2943,7 @@
   "e836c29e5b9cfedc": {
    "checked": "2026-12-10T18:47:46+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "e8cc124c3dd814c8": {
@@ -3045,7 +3015,7 @@
   "ee9b720c2ab73266": {
    "checked": "2026-12-28T22:52:08+00:00",
    "location": "Kashipur, UP, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "efeea298f11121f7": {
@@ -3063,7 +3033,7 @@
   "f089136757498b4d": {
    "checked": "2026-11-13T17:50:19+00:00",
    "location": "Chennai, TN, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "f1a209eb902a313b": {
@@ -3075,31 +3045,31 @@
   "f1a51c5be768fbe1": {
    "checked": "2026-12-31T20:04:32+00:00",
    "location": "Mumbai",
-   "seen": "2026-12-31T20:04:32+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 2
   },
   "f21d135929b384f2": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Bengaluru, India; Mumbai, India; Bengaluru, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "f23877db0a0528d2": {
    "checked": "2026-11-13T17:50:17+00:00",
    "location": "Nagercoil, TN, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "f2f667d0bffa8fdf": {
    "checked": "2026-11-13T17:50:18+00:00",
    "location": "Ludhiana, PB, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "f301061e7fe38122": {
    "checked": "2026-11-25T13:23:34+00:00",
    "location": "Bengaluru, KA, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": null
   },
   "f3e1d5cf092d9b94": {
@@ -3117,7 +3087,7 @@
   "f500b6120ec0c098": {
    "checked": "2026-11-13T17:50:22+00:00",
    "location": "Bengaluru, India; Mumbai, India; Bengaluru, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 7
   },
   "f54777a595fb21de": {
@@ -3129,7 +3099,7 @@
   "f59ed334661ae066": {
    "checked": "2026-11-16T11:57:55+00:00",
    "location": "United Kingdom, Remote; London; Remote - UK",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 7
   },
   "f6d0b8ede878b149": {
@@ -3147,7 +3117,7 @@
   "f72f2936cba52cd6": {
    "checked": "2026-12-21T11:04:46+00:00",
    "location": "Firozabad, UP, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "f74a668ed1ed9bfe": {
@@ -3177,7 +3147,7 @@
   "f8a3c068c7e0f051": {
    "checked": "2026-12-21T11:04:47+00:00",
    "location": "Dharamshala, HP, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 0
   },
   "f8f10c589187b0d0": {
@@ -3189,7 +3159,7 @@
   "f9a424bb80bec7da": {
    "checked": "2026-11-13T17:50:21+00:00",
    "location": "Kolhapur, MH, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "fa4b2c5877e618d0": {
@@ -3201,7 +3171,7 @@
   "fb457f276e20d1a8": {
    "checked": "2026-11-13T17:50:15+00:00",
    "location": "Warangal, TS, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "fb7c08b868543c5f": {
@@ -3225,13 +3195,13 @@
   "fc2809441dd993d0": {
    "checked": "2026-11-13T17:50:21+00:00",
    "location": "Chennai, TN, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 2
   },
   "fd6f9f2fb924336f": {
    "checked": "2026-12-28T12:13:16+00:00",
    "location": "Chennai, TN, India",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 2
   },
   "fe83579059506e5f": {
@@ -3261,7 +3231,7 @@
   "ffc0eafe712cf2be": {
    "checked": "2026-11-13T17:50:23+00:00",
    "location": "Maryland, USA, Remote; Virginia, USA, Remote; Remote - DC; Remote - Maryland; Remote - Virginia; Virginia; Washington, DC",
-   "seen": "2026-12-31T20:04:31+00:00",
+   "seen": "2027-01-01T11:42:47+00:00",
    "years": 3
   },
   "ffddeda16cee4bd6": {
@@ -3282,19 +3252,19 @@
    "count": 250,
    "label": "Amazon Jobs",
    "ok": true,
-   "seconds": 2.8
+   "seconds": 1.4
   },
   "ashby:Snowflake": {
    "count": 390,
    "label": "Snowflake",
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "greenhouse:Databricks": {
    "count": 683,
    "label": "Databricks",
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "greenhouse:Datadog": {
    "count": 373,
@@ -3303,7 +3273,7 @@
    "seconds": 0.1
   },
   "greenhouse:Elastic": {
-   "count": 294,
+   "count": 293,
    "label": "Elastic",
    "ok": true,
    "seconds": 0.1
@@ -3318,7 +3288,7 @@
    "count": 9,
    "label": "Groww",
    "ok": true,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   "greenhouse:InMobi": {
    "count": 55,
@@ -3327,13 +3297,13 @@
    "seconds": 0.1
   },
   "greenhouse:MongoDB": {
-   "count": 431,
+   "count": 426,
    "label": "MongoDB",
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "greenhouse:Okta": {
-   "count": 307,
+   "count": 306,
    "label": "Okta",
    "ok": true,
    "seconds": 0.1
@@ -3342,49 +3312,49 @@
    "count": 374,
    "label": "Himalayas",
    "ok": true,
-   "seconds": 15.7
+   "seconds": 11.1
   },
   "jobicy": {
    "count": 106,
    "label": "Jobicy",
    "ok": true,
-   "seconds": 1.0
+   "seconds": 0.6
   },
   "lever:CRED": {
    "count": 12,
    "label": "CRED",
    "ok": true,
-   "seconds": 0.4
+   "seconds": 0.6
   },
   "lever:Meesho": {
    "count": 61,
    "label": "Meesho",
    "ok": true,
-   "seconds": 0.4
+   "seconds": 0.9
   },
   "lever:Paytm": {
    "count": 189,
    "label": "Paytm",
    "ok": true,
-   "seconds": 0.6
+   "seconds": 0.9
   },
   "lever:Spotify": {
    "count": 0,
    "label": "Spotify",
    "ok": true,
-   "seconds": 0.2
+   "seconds": 0.6
   },
   "lever:Zeta": {
    "count": 31,
    "label": "Zeta",
    "ok": true,
-   "seconds": 0.4
+   "seconds": 0.9
   },
   "oracle:JPMorganChase": {
-   "count": 75,
+   "count": 74,
    "label": "JPMorganChase",
    "ok": true,
-   "seconds": 3.8
+   "seconds": 2.9
   },
   "remotive": {
    "count": 9,
@@ -3396,10 +3366,10 @@
    "count": 121,
    "label": "Swiggy",
    "ok": true,
-   "seconds": 0.8
+   "seconds": 0.6
   },
   "weworkremotely": {
-   "count": 607,
+   "count": 595,
    "label": "We Work Remotely",
    "ok": true,
    "seconds": 0.7
@@ -3417,34 +3387,34 @@
    "ok": false
   },
   "workday:Abbott": {
-   "count": 35,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Abbott",
-   "ok": true,
-   "seconds": 1.7
+   "ok": false
   },
   "workday:AstraZeneca": {
    "count": 1,
    "label": "AstraZeneca",
    "ok": true,
-   "seconds": 3.4
+   "seconds": 7.2
   },
   "workday:BD": {
-   "count": 4,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "BD",
-   "ok": true,
-   "seconds": 1.1
+   "ok": false
   },
   "workday:BlackRock": {
-   "count": 5,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "BlackRock",
-   "ok": true,
-   "seconds": 0.4
+   "ok": false
   },
   "workday:Cisco": {
-   "count": 17,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Cisco",
-   "ok": true,
-   "seconds": 0.3
+   "ok": false
   },
   "workday:Citi": {
    "count": 0,
@@ -3465,22 +3435,22 @@
    "ok": false
   },
   "workday:GSK": {
-   "count": 3,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "GSK",
-   "ok": true,
-   "seconds": 1.0
+   "ok": false
   },
   "workday:Gartner": {
-   "count": 4,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Gartner",
-   "ok": true,
-   "seconds": 2.7
+   "ok": false
   },
   "workday:HP": {
-   "count": 5,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "HP",
-   "ok": true,
-   "seconds": 0.8
+   "ok": false
   },
   "workday:Hitachi": {
    "count": 0,
@@ -3495,28 +3465,28 @@
    "ok": false
   },
   "workday:Johnson & Johnson": {
-   "count": 7,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Johnson & Johnson",
-   "ok": true,
-   "seconds": 0.3
+   "ok": false
   },
   "workday:Kimberly-Clark": {
    "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Kimberly-Clark",
-   "ok": false
+   "ok": true,
+   "seconds": 0.8
   },
   "workday:LSEG": {
-   "count": 7,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "LSEG",
-   "ok": true,
-   "seconds": 1.4
+   "ok": false
   },
   "workday:MSD": {
-   "count": 2,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "MSD",
-   "ok": true,
-   "seconds": 0.3
+   "ok": false
   },
   "workday:Maersk": {
    "count": 0,
@@ -3525,16 +3495,16 @@
    "ok": false
   },
   "workday:Mars": {
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "count": 4,
    "label": "Mars",
-   "ok": false
+   "ok": true,
+   "seconds": 2.8
   },
   "workday:Marsh McLennan": {
-   "count": 25,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Marsh McLennan",
-   "ok": true,
-   "seconds": 1.8
+   "ok": false
   },
   "workday:Mastercard": {
    "count": 0,
@@ -3562,9 +3532,9 @@
   },
   "workday:Morningstar": {
    "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Morningstar",
-   "ok": true,
-   "seconds": 0.7
+   "ok": false
   },
   "workday:Nike": {
    "count": 0,
@@ -3579,10 +3549,10 @@
    "ok": false
   },
   "workday:Pfizer": {
-   "count": 3,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Pfizer",
-   "ok": true,
-   "seconds": 3.0
+   "ok": false
   },
   "workday:S&P Global": {
    "count": 0,
@@ -3600,7 +3570,7 @@
    "count": 3,
    "label": "Sanofi",
    "ok": true,
-   "seconds": 8.3
+   "seconds": 1.1
   },
   "workday:State Street": {
    "count": 0,
@@ -3616,27 +3586,27 @@
   },
   "workday:Thomson Reuters": {
    "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Thomson Reuters",
-   "ok": true,
-   "seconds": 6.9
+   "ok": false
   },
   "workday:TransUnion": {
    "count": 2,
    "label": "TransUnion",
    "ok": true,
-   "seconds": 2.9
+   "seconds": 2.6
   },
   "workday:Workday": {
-   "count": 6,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "label": "Workday",
-   "ok": true,
-   "seconds": 2.2
+   "ok": false
   },
   "workingnomads": {
    "count": 35,
    "label": "Working Nomads",
    "ok": true,
-   "seconds": 0.5
+   "seconds": 0.2
   }
  },
  "jobs": {
@@ -3747,7 +3717,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "010ea73aba898b2b",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -3867,7 +3837,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "026d3db29c6468ef",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -3967,7 +3937,7 @@
    "family": "admin",
    "first_seen": "2026-12-15T23:43:17+00:00",
    "key": "030745b4758c9180",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -3981,7 +3951,7 @@
    "years": null
   },
   "032590c7699bec4a": {
-   "active": true,
+   "active": false,
    "baseline": false,
    "company": "Mars",
    "family": "sales",
@@ -4027,7 +3997,7 @@
    "family": "ea",
    "first_seen": "2026-11-14T18:24:39+00:00",
    "key": "03c34fb7f688ee39",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -4047,7 +4017,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "03cc8bb32a3deb71",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -4067,7 +4037,7 @@
    "family": "ops",
    "first_seen": "2026-12-28T12:13:22+00:00",
    "key": "041b1a78692f87b8",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -4347,7 +4317,7 @@
    "family": "management",
    "first_seen": "2026-11-17T12:21:28+00:00",
    "key": "088f79b1a02bb797",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: American Samoa, Anguilla, Antigua and Barbuda, Argentina, Aruba, Australia…",
    "places": [
@@ -4407,7 +4377,7 @@
    "family": "sales",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "0a46b9bf884e05a1",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola…",
    "places": [
@@ -4441,7 +4411,7 @@
    "years": null
   },
   "0a8dfc89a64faba5": {
-   "active": true,
+   "active": false,
    "baseline": false,
    "company": "Mars",
    "family": "sales",
@@ -4667,7 +4637,7 @@
    "family": "sales",
    "first_seen": "2026-12-07T14:02:59+00:00",
    "key": "0e2c7ef4bc65d0a0",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -4767,7 +4737,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "10206348ec987a89",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -4867,7 +4837,7 @@
    "family": "sales",
    "first_seen": "2026-12-27T10:39:38+00:00",
    "key": "11f3da19254a2d00",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -4907,7 +4877,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "122badf58c97138a",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan…",
    "places": [
@@ -4967,7 +4937,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "12e51625c5cffff0",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: American Samoa, Anguilla, Antigua and Barbuda, Argentina, Aruba, Australia…",
    "places": [
@@ -5087,7 +5057,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "16225ecca28aba2a",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: Argentina, Brazil, Colombia, Costa Rica, India, Malaysia…",
    "places": [
@@ -5127,7 +5097,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "1630022dce0b071a",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola…",
    "places": [
@@ -5181,7 +5151,7 @@
    "years": null
   },
   "1761528ad8a99a2d": {
-   "active": true,
+   "active": false,
    "baseline": true,
    "company": "Deutsche Bank",
    "family": "management",
@@ -5227,7 +5197,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "1794b3c5207c2025",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -5267,7 +5237,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "17bee0434fad6118",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -5287,7 +5257,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "17c01412a10b57ef",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -5447,7 +5417,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "1a3a8236aa121559",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -5527,7 +5497,7 @@
    "family": "management",
    "first_seen": "2026-12-30T19:50:03+00:00",
    "key": "1c12425cac91e5aa",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra, India; Bengaluru, Karnataka, India",
    "places": [
@@ -5601,7 +5571,7 @@
    "years": 2
   },
   "1d63265de4dba8cb": {
-   "active": true,
+   "active": false,
    "baseline": false,
    "company": "Deutsche Bank",
    "family": "management",
@@ -5667,7 +5637,7 @@
    "family": "sales",
    "first_seen": "2026-12-09T17:14:35+00:00",
    "key": "202e0dbecd4f6102",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -5727,7 +5697,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "20f66b6173f399b8",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Brazil, India, Indonesia, Malaysia, Peru, Philippines…",
    "places": [
@@ -5827,7 +5797,7 @@
    "family": "sales",
    "first_seen": "2026-12-11T20:00:08+00:00",
    "key": "2267e7412b132681",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Asia Only",
    "places": [
@@ -5987,7 +5957,7 @@
    "family": "management",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "250f9ef368b8de37",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India, United Kingdom, United States",
    "places": [
@@ -6021,19 +5991,19 @@
    "years": null
   },
   "2788172e2194afb8": {
-   "active": false,
+   "active": true,
    "baseline": true,
    "company": "Paralucent",
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "2788172e2194afb8",
-   "last_seen": "2026-12-30T19:50:03+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
     "remote"
    ],
-   "posted_at": "2026-12-30T19:31:20+00:00",
+   "posted_at": "2026-12-31T22:54:25+00:00",
    "source_id": "himalayas",
    "title": "Technology Recruiter (PL706)",
    "url": "https://himalayas.app/companies/paralucent/jobs/technology-recruiter-pl706?utm_source=api",
@@ -6220,26 +6190,6 @@
    "via": "Workable",
    "years": 4
   },
-  "2942d88feccbec38": {
-   "active": false,
-   "baseline": true,
-   "company": "JPMorganChase",
-   "family": "ops",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "2942d88feccbec38",
-   "last_seen": "2026-11-16T22:26:15+00:00",
-   "level": "fit",
-   "location": "Mumbai, Maharashtra, India",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-11T00:00:00+00:00",
-   "source_id": "oracle:JPMorganChase",
-   "title": "Payment Lifecycle Analyst",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808420",
-   "via": "Company site",
-   "years": null
-  },
   "2994126a707eed27": {
    "active": true,
    "baseline": true,
@@ -6247,7 +6197,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "2994126a707eed27",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -6327,7 +6277,7 @@
    "family": "sales",
    "first_seen": "2026-11-18T20:48:40+00:00",
    "key": "2ac6b13db1d0fb09",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -6447,7 +6397,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "2c8a1c98fe542dc1",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -6507,7 +6457,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "2e3b90bc20d83d02",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -6547,7 +6497,7 @@
    "family": "sales",
    "first_seen": "2026-12-12T18:49:20+00:00",
    "key": "2faa038ca45a1ab7",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -6581,7 +6531,7 @@
    "years": 5
   },
   "3056e911ddbd96e4": {
-   "active": true,
+   "active": false,
    "baseline": true,
    "company": "Deutsche Bank",
    "family": "management",
@@ -6607,7 +6557,7 @@
    "family": "sales",
    "first_seen": "2026-11-16T11:57:56+00:00",
    "key": "307b375c6cdbbdcd",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -6627,7 +6577,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "30963bc97ae60cfb",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -6647,7 +6597,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "3100aabeae3bf34f",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -6928,7 +6878,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "35da35a6ce288db9",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -6948,7 +6898,7 @@
    "family": "sales",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "35ddc9130644c446",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -6968,7 +6918,7 @@
    "family": "sales",
    "first_seen": "2026-11-18T20:48:40+00:00",
    "key": "36320ceea08ce635",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7068,7 +7018,7 @@
    "family": "hr",
    "first_seen": "2026-12-23T19:14:04+00:00",
    "key": "38840a4edbe0d755",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7088,7 +7038,7 @@
    "family": "ops",
    "first_seen": "2026-12-15T23:43:17+00:00",
    "key": "38a33cb6c08aa0ec",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7202,7 +7152,7 @@
    "years": null
   },
   "39e3971adcfb84fa": {
-   "active": true,
+   "active": false,
    "baseline": true,
    "company": "Deutsche Bank",
    "family": "management",
@@ -7348,7 +7298,7 @@
    "family": "sales",
    "first_seen": "2026-12-19T09:34:52+00:00",
    "key": "3b40dd4a92004dd1",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7428,7 +7378,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "3da5ffd52a6ecd82",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7568,7 +7518,7 @@
    "family": "ops",
    "first_seen": "2026-11-20T12:03:21+00:00",
    "key": "3f879b1899decc83",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7628,7 +7578,7 @@
    "family": "hr",
    "first_seen": "2026-12-20T09:41:17+00:00",
    "key": "400633c89cf2873c",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7668,7 +7618,7 @@
    "family": "hr",
    "first_seen": "2026-12-24T19:05:37+00:00",
    "key": "40b96f59108fd123",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -7728,7 +7678,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "42fbc60f59218219",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7748,7 +7698,7 @@
    "family": "sales",
    "first_seen": "2026-12-25T10:59:07+00:00",
    "key": "4391dc83741529f3",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7768,7 +7718,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "43e3207dbb0aa231",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan…",
    "places": [
@@ -7828,7 +7778,7 @@
    "family": "hr",
    "first_seen": "2026-12-23T19:14:04+00:00",
    "key": "447282cef8fae00f",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Asia Only",
    "places": [
@@ -7868,7 +7818,7 @@
    "family": "admin",
    "first_seen": "2026-12-12T18:49:20+00:00",
    "key": "45209f52e81df1c8",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -7928,7 +7878,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "456fcae9030f9583",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -7989,7 +7939,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "45c1bef44564d1c7",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -8103,19 +8053,19 @@
    "years": 3
   },
   "477e9bb4da77cd0f": {
-   "active": false,
+   "active": true,
    "baseline": true,
    "company": "WebEngage",
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "477e9bb4da77cd0f",
-   "last_seen": "2026-12-31T11:28:11+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
     "remote"
    ],
-   "posted_at": "2026-12-30T02:47:48+00:00",
+   "posted_at": "2027-01-01T02:57:08+00:00",
    "source_id": "himalayas",
    "title": "Business Development Representative (Enterprises) - MEA",
    "url": "https://himalayas.app/companies/webengage/jobs/business-development-representative-enterprises-mea?utm_source=api",
@@ -8149,7 +8099,7 @@
    "family": "sales",
    "first_seen": "2026-12-17T18:00:08+00:00",
    "key": "48750a6148a37324",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -8249,7 +8199,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "4ade1df449901e78",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -8269,7 +8219,7 @@
    "family": "hr",
    "first_seen": "2026-12-19T17:14:44+00:00",
    "key": "4c14ebaa4aa97a3f",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -8510,7 +8460,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "50d4208f2f5d0929",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -8564,7 +8514,7 @@
    "years": null
   },
   "51c638c3787d1e00": {
-   "active": true,
+   "active": false,
    "baseline": false,
    "company": "Mondelēz International",
    "family": "ops",
@@ -8610,7 +8560,7 @@
    "family": "sales",
    "first_seen": "2026-12-08T14:49:38+00:00",
    "key": "51de2c42204fb3ea",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -8690,7 +8640,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "53a9d8d5ea798a1d",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -8710,7 +8660,7 @@
    "family": "hr",
    "first_seen": "2026-12-31T20:04:39+00:00",
    "key": "53cd061c1018c82d",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: APAC",
    "places": [
@@ -8784,7 +8734,7 @@
    "years": 5
   },
   "56180b87fe8ea746": {
-   "active": true,
+   "active": false,
    "baseline": false,
    "company": "Deutsche Bank",
    "family": "sales",
@@ -8870,7 +8820,7 @@
    "family": "sales",
    "first_seen": "2026-11-24T14:11:06+00:00",
    "key": "567e8eb3163d331b",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -8890,7 +8840,7 @@
    "family": "ops",
    "first_seen": "2026-12-30T11:09:30+00:00",
    "key": "56dc72f4bb50148b",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -8902,6 +8852,26 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820279",
    "via": "Company site",
    "years": null
+  },
+  "5726dcc12df28cd3": {
+   "active": true,
+   "baseline": false,
+   "company": "Motive",
+   "family": "sales",
+   "first_seen": "2027-01-01T11:42:55+00:00",
+   "key": "5726dcc12df28cd3",
+   "last_seen": "2027-01-01T11:42:55+00:00",
+   "level": "stretch",
+   "location": "Remote: APAC",
+   "places": [
+    "remote"
+   ],
+   "posted_at": "2027-01-01T02:12:16+00:00",
+   "source_id": "jobicy",
+   "title": "Commercial Account Manager",
+   "url": "https://jobicy.com/jobs/174097-commercial-account-manager",
+   "via": "Jobicy",
+   "years": 4
   },
   "573aeea8fd3d8739": {
    "active": false,
@@ -8970,7 +8940,7 @@
    "family": "ops",
    "first_seen": "2026-11-26T13:02:30+00:00",
    "key": "5827de8aec9acf21",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Brazil, Canada, Colombia, France, Germany, Ghana…",
    "places": [
@@ -9010,7 +8980,7 @@
    "family": "sales",
    "first_seen": "2026-12-30T19:50:03+00:00",
    "key": "58e5473160c83d4d",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India, Philippines",
    "places": [
@@ -9030,7 +9000,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "598862fa9e751f8d",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -9130,7 +9100,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "5acfc315577c8092",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -9150,7 +9120,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "5aeb5134d683cb24",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -9231,7 +9201,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "5c65f0d958ae9375",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -9271,7 +9241,7 @@
    "family": "ops",
    "first_seen": "2026-12-08T14:49:38+00:00",
    "key": "5ce24a9e12cca77f",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -9291,7 +9261,7 @@
    "family": "sales",
    "first_seen": "2026-12-08T02:27:42+00:00",
    "key": "5ce9e4c88945dbb2",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: Asia Only",
    "places": [
@@ -9311,7 +9281,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "5d0d5dc7924cf74c",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -9531,7 +9501,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "61e42e3acf292813",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -9591,7 +9561,7 @@
    "family": "hr",
    "first_seen": "2026-12-22T19:33:56+00:00",
    "key": "63514709cf7d949c",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -9651,7 +9621,7 @@
    "family": "ops",
    "first_seen": "2026-11-24T14:11:06+00:00",
    "key": "64085c68ffcc3e2e",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -9731,7 +9701,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "65fb3489917200eb",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -9751,7 +9721,7 @@
    "family": "ops",
    "first_seen": "2026-11-26T13:02:30+00:00",
    "key": "663896b45863752e",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -9831,7 +9801,7 @@
    "family": "sales",
    "first_seen": "2026-12-22T10:40:24+00:00",
    "key": "684748bf74ddd914",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: Asia Only",
    "places": [
@@ -9871,7 +9841,7 @@
    "family": "sales",
    "first_seen": "2026-12-27T10:39:38+00:00",
    "key": "69414302622f4968",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -9931,7 +9901,7 @@
    "family": "hr",
    "first_seen": "2026-11-18T20:48:40+00:00",
    "key": "6aa2b69227827a95",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10011,7 +9981,7 @@
    "family": "sales",
    "first_seen": "2026-12-31T11:28:11+00:00",
    "key": "6b75a206344d43dd",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -10152,7 +10122,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "6e84460532a1cf56",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10192,7 +10162,7 @@
    "family": "hr",
    "first_seen": "2026-12-12T18:49:20+00:00",
    "key": "6ed2d3b909627f02",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10332,7 +10302,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "70f8ba55a8f81465",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10352,7 +10322,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "711db62f29b04b05",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -10392,14 +10362,14 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "71b8e8237679a8de",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "India - Mumbai; India - Mumbai - Remote (Office - Based)",
    "places": [
     "mumbai",
     "remote"
    ],
-   "posted_at": "2026-12-01T20:04:27+00:00",
+   "posted_at": "2026-12-02T11:42:41+00:00",
    "source_id": "workday:Salesforce",
    "title": "Territory Account Executive - Healthcare & Realestate",
    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Account-Executive_JR350379",
@@ -10493,7 +10463,7 @@
    "family": "sales",
    "first_seen": "2026-11-24T14:11:06+00:00",
    "key": "726c55ebe98a600c",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -10513,7 +10483,7 @@
    "family": "sales",
    "first_seen": "2026-11-22T11:52:12+00:00",
    "key": "7291ca85ff69ee19",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10673,7 +10643,7 @@
    "family": "management",
    "first_seen": "2026-12-30T11:09:30+00:00",
    "key": "74b1faa446be3b8b",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -10713,7 +10683,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "7557857cfeab782f",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -10813,7 +10783,7 @@
    "family": "sales",
    "first_seen": "2026-12-23T19:14:04+00:00",
    "key": "75ee032de0303532",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: Asia Only",
    "places": [
@@ -10913,7 +10883,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "783129f4d7001d37",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10973,7 +10943,7 @@
    "family": "hr",
    "first_seen": "2026-12-21T21:14:20+00:00",
    "key": "79e61aa598d67705",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -10993,7 +10963,7 @@
    "family": "sales",
    "first_seen": "2026-12-21T21:14:20+00:00",
    "key": "7a33c021a442a2c8",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -11013,7 +10983,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "7ab3315cdca49552",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -11026,26 +10996,6 @@
    "via": "Himalayas",
    "years": null
   },
-  "7abec7aa568757e2": {
-   "active": false,
-   "baseline": true,
-   "company": "ASSPL - Maharashtra",
-   "family": "ops",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "7abec7aa568757e2",
-   "last_seen": "2026-11-16T22:26:15+00:00",
-   "level": "stretch",
-   "location": "Mumbai, Maharashtra, IND",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-09-18T00:00:00+00:00",
-   "source_id": "amazon",
-   "title": "Operations Manager, Linehaul",
-   "url": "https://www.amazon.jobs/en/jobs/10553266/operations-manager-linehaul",
-   "via": "Amazon Jobs",
-   "years": 2
-  },
   "7b08c4332c75518f": {
    "active": true,
    "baseline": false,
@@ -11053,7 +11003,7 @@
    "family": "sales",
    "first_seen": "2026-12-08T02:27:42+00:00",
    "key": "7b08c4332c75518f",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: Asia Only",
    "places": [
@@ -11133,7 +11083,7 @@
    "family": "ops",
    "first_seen": "2026-12-23T19:14:04+00:00",
    "key": "7d68316bdf955805",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -11253,7 +11203,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "7ee39bf94ccd6559",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -11333,7 +11283,7 @@
    "family": "ops",
    "first_seen": "2026-12-16T14:46:52+00:00",
    "key": "7fa8f3df47168cd2",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -11367,7 +11317,7 @@
    "years": 4
   },
   "7fff9b9d6c789a0a": {
-   "active": true,
+   "active": false,
    "baseline": false,
    "company": "PeopleCert",
    "family": "sales",
@@ -11393,13 +11343,13 @@
    "family": "management",
    "first_seen": "2026-12-22T10:40:24+00:00",
    "key": "8019be33fd792ce8",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "India - Hyderabad; India - Bangalore; India - Pune; India - Mumbai; India - Gurgaon (Office - Flexible)",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-12-22T20:04:27+00:00",
+   "posted_at": "2026-12-22T11:42:41+00:00",
    "source_id": "workday:Salesforce",
    "title": "Salesforce Project Manager",
    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Salesforce-Project-Manager_JR373440-1",
@@ -11473,7 +11423,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "80fbf3d341245ce0",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -11493,7 +11443,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "813543b1788f9e22",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -11533,7 +11483,7 @@
    "family": "ea",
    "first_seen": "2026-12-14T03:56:11+00:00",
    "key": "8221b64a270a6113",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -11547,7 +11497,7 @@
    "years": 2
   },
   "82362a8262f3186d": {
-   "active": true,
+   "active": false,
    "baseline": true,
    "company": "ASSPL - Maharashtra",
    "family": "management",
@@ -11573,7 +11523,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "825e54d1c9a51b71",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -11593,7 +11543,7 @@
    "family": "sales",
    "first_seen": "2026-12-25T18:55:16+00:00",
    "key": "82c820ff112cf145",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -11633,7 +11583,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "82ff6b9cb0f99798",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -11653,7 +11603,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "8391bc0a54a369d6",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -11793,7 +11743,7 @@
    "family": "hr",
    "first_seen": "2026-12-24T10:50:43+00:00",
    "key": "8508c08675f078a2",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -11833,7 +11783,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "85d5c2960fa73d96",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Argentina, Brazil, Cameroon, Colombia, India, Kenya…",
    "places": [
@@ -11933,7 +11883,7 @@
    "family": "ops",
    "first_seen": "2026-12-31T11:28:11+00:00",
    "key": "884e5e8cd302c428",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -11993,7 +11943,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "8915cbf218dbf83c",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -12013,7 +11963,7 @@
    "family": "sales",
    "first_seen": "2026-12-30T11:09:30+00:00",
    "key": "89415726f2fa9393",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12033,7 +11983,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "89c22e8de75352d3",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Argentina, Brazil, Cameroon, Colombia, Guatemala, India…",
    "places": [
@@ -12053,7 +12003,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "89e6e61da274b4b8",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12073,7 +12023,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "8a32f42327a5251d",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12087,7 +12037,7 @@
    "years": 2
   },
   "8a56083e2f74200e": {
-   "active": true,
+   "active": false,
    "baseline": true,
    "company": "Deutsche Bank",
    "family": "management",
@@ -12113,7 +12063,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "8a562c312fb47b9c",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola…",
    "places": [
@@ -12164,26 +12114,6 @@
    "title": "Sales Development Representative - INDIA",
    "url": "https://jobs.workable.com/view/1YhpiN3YL6VTZGmj9Q7tvw/remote-sales-development-representative---india-in-india-at-vestd",
    "via": "Workable",
-   "years": null
-  },
-  "8ac20989bd9d212f": {
-   "active": false,
-   "baseline": true,
-   "company": "JPMorganChase",
-   "family": "ops",
-   "first_seen": "2026-11-13T17:53:58+00:00",
-   "key": "8ac20989bd9d212f",
-   "last_seen": "2026-11-16T22:26:15+00:00",
-   "level": "fit",
-   "location": "Mumbai, Maharashtra, India",
-   "places": [
-    "mumbai"
-   ],
-   "posted_at": "2026-11-13T00:00:00+00:00",
-   "source_id": "oracle:JPMorganChase",
-   "title": "Trade Lifecycle Specialist",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808685",
-   "via": "Company site",
    "years": null
   },
   "8b0d1ee809d73acc": {
@@ -12333,7 +12263,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "8e33fde87e752d37",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12353,7 +12283,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "8e5c0e2fb3636d8b",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12413,7 +12343,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "8fcd610bc75697ae",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -12493,7 +12423,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "9114c6842029c6ff",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12633,7 +12563,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "92ac44aa57b3d3f1",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -12653,7 +12583,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "92ad3bb619a93965",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12693,7 +12623,7 @@
    "family": "sales",
    "first_seen": "2026-12-31T11:28:11+00:00",
    "key": "931e9bc3c433baf7",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: APAC",
    "places": [
@@ -12733,7 +12663,7 @@
    "family": "sales",
    "first_seen": "2026-12-29T11:30:42+00:00",
    "key": "9372b90b3d59a6f2",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Mumbai, MH, India",
    "places": [
@@ -12753,7 +12683,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "938ae864bef9b19e",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12773,7 +12703,7 @@
    "family": "sales",
    "first_seen": "2026-11-20T12:03:21+00:00",
    "key": "93b48e81a5601ecf",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -12873,7 +12803,7 @@
    "family": "ops",
    "first_seen": "2026-11-26T13:02:30+00:00",
    "key": "9556f6af0cbf3760",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Australia, India, Japan, New Zealand, Singapore, South Korea",
    "places": [
@@ -12893,7 +12823,7 @@
    "family": "sales",
    "first_seen": "2026-12-06T20:49:16+00:00",
    "key": "95a3293078f745bf",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -13373,7 +13303,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "9cc547fba0344125",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -13413,7 +13343,7 @@
    "family": "admin",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "9de380800a748440",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -13433,7 +13363,7 @@
    "family": "ops",
    "first_seen": "2026-11-24T14:11:06+00:00",
    "key": "9e0e7b80c061c822",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -13573,7 +13503,7 @@
    "family": "hr",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "a00514f2641a9864",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia…",
    "places": [
@@ -13593,7 +13523,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "a062fd2d182f7a87",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -13613,7 +13543,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "a06c64f6cfcb7de2",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -13774,7 +13704,7 @@
    "family": "management",
    "first_seen": "2026-12-15T10:15:20+00:00",
    "key": "a34694511cf47a25",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -13794,7 +13724,7 @@
    "family": "ops",
    "first_seen": "2026-12-23T10:43:38+00:00",
    "key": "a3b2e7f90ea0ab3f",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -13934,7 +13864,7 @@
    "family": "sales",
    "first_seen": "2026-12-24T19:05:37+00:00",
    "key": "a641b3af6738a2e3",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -13954,7 +13884,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "a64ef6095837615e",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -14074,7 +14004,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "a7802bd41a1d01e4",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -14094,7 +14024,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "a84b5e27ed680853",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola…",
    "places": [
@@ -14114,7 +14044,7 @@
    "family": "hr",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "a8f67ff61ddc1eb0",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -14234,7 +14164,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ab504297a13d15b2",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -14334,7 +14264,7 @@
    "family": "ops",
    "first_seen": "2026-12-31T11:28:11+00:00",
    "key": "ac67a93d09de01da",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -14354,7 +14284,7 @@
    "family": "sales",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "ac6ee9a8a399f40a",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Belarus, Bulgaria, India, Moldova, Ukraine",
    "places": [
@@ -14374,7 +14304,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ac6f9d7615fb4530",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -14434,7 +14364,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ace4bdf43c8d50a3",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -14454,7 +14384,7 @@
    "family": "hr",
    "first_seen": "2026-12-14T19:56:13+00:00",
    "key": "ad0519fa7203caa6",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia…",
    "places": [
@@ -14474,7 +14404,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ad1b4065d8df7631",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -14634,7 +14564,7 @@
    "family": "sales",
    "first_seen": "2026-12-21T21:14:20+00:00",
    "key": "af369828303887ab",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -14754,7 +14684,7 @@
    "family": "sales",
    "first_seen": "2026-12-22T19:33:56+00:00",
    "key": "b081c68a7d0f92e9",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -14934,7 +14864,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "b476be66dc9a5890",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -15054,7 +14984,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "b63bae324be7f90b",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -15074,7 +15004,7 @@
    "family": "sales",
    "first_seen": "2026-11-25T21:55:15+00:00",
    "key": "b645861cc5d9ae2c",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -15094,7 +15024,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "b655e84bdf8b8a8c",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -15154,13 +15084,13 @@
    "family": "sales",
    "first_seen": "2026-12-31T20:04:39+00:00",
    "key": "b72fba86581a6f4f",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
-   "location": "Mumbai; Mumbai",
+   "location": "Mumbai",
    "places": [
     "mumbai"
    ],
-   "posted_at": "2026-12-30T20:04:31+00:00",
+   "posted_at": "2026-12-30T11:42:36+00:00",
    "source_id": "workday:Sanofi",
    "title": "Scientific Sales Executive",
    "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Mumbai/Scientific-Sales-Executive_R2881045",
@@ -15214,7 +15144,7 @@
    "family": "ops",
    "first_seen": "2026-11-30T14:16:51+00:00",
    "key": "b7a7d158d927db61",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -15415,7 +15345,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "bb6838b6f7729c18",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -15456,7 +15386,7 @@
    "family": "sales",
    "first_seen": "2026-12-23T10:43:38+00:00",
    "key": "bbd1fdc9bcb4e610",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -15516,7 +15446,7 @@
    "family": "ops",
    "first_seen": "2026-12-11T20:00:08+00:00",
    "key": "bcd4a8a48cd427d2",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -15590,7 +15520,7 @@
    "years": null
   },
   "bec0bd000fcbb5b1": {
-   "active": true,
+   "active": false,
    "baseline": false,
    "company": "Clipboard",
    "family": "management",
@@ -15636,7 +15566,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "bf0dfc5b9023effa",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India, Kenya, Pakistan, Philippines, Sri Lanka",
    "places": [
@@ -15696,7 +15626,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "bfb8478905c45a2a",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -15716,7 +15646,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "bfc0b79486f60b17",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -15796,7 +15726,7 @@
    "family": "sales",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "c0a81f7a4e0f0831",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia…",
    "places": [
@@ -15856,7 +15786,7 @@
    "family": "sales",
    "first_seen": "2026-11-22T11:52:12+00:00",
    "key": "c27e962d525149b9",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola…",
    "places": [
@@ -15876,7 +15806,7 @@
    "family": "management",
    "first_seen": "2026-12-15T10:15:20+00:00",
    "key": "c2bd7965a3b16362",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -15896,7 +15826,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "c2cb248280014cc5",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -15916,7 +15846,7 @@
    "family": "sales",
    "first_seen": "2026-11-20T12:03:21+00:00",
    "key": "c2f0a692137ca815",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -15936,7 +15866,7 @@
    "family": "ops",
    "first_seen": "2026-12-25T10:59:07+00:00",
    "key": "c32ad4f1c5a995dc",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Bangladesh, India, Malaysia, Pakistan, Philippines",
    "places": [
@@ -15976,7 +15906,7 @@
    "family": "sales",
    "first_seen": "2026-11-22T11:52:12+00:00",
    "key": "c3845db2006f500e",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16036,7 +15966,7 @@
    "family": "hr",
    "first_seen": "2026-12-05T12:30:08+00:00",
    "key": "c4803ecb49385ab4",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16229,6 +16159,26 @@
    "via": "Company site",
    "years": null
   },
+  "c91d428aa1611322": {
+   "active": true,
+   "baseline": false,
+   "company": "HSP Group",
+   "family": "sales",
+   "first_seen": "2027-01-01T11:42:55+00:00",
+   "key": "c91d428aa1611322",
+   "last_seen": "2027-01-01T11:42:55+00:00",
+   "level": "fit",
+   "location": "Remote: India",
+   "places": [
+    "remote"
+   ],
+   "posted_at": "2027-01-01T10:32:26+00:00",
+   "source_id": "himalayas",
+   "title": "Sales Operations Specialist",
+   "url": "https://himalayas.app/companies/hsp-group/jobs/sales-operations-specialist?utm_source=api",
+   "via": "Himalayas",
+   "years": 2
+  },
   "c9773d4381699012": {
    "active": false,
    "baseline": false,
@@ -16376,7 +16326,7 @@
    "family": "management",
    "first_seen": "2026-12-18T09:59:05+00:00",
    "key": "ca663dd9cde8ff2d",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -16396,7 +16346,7 @@
    "family": "sales",
    "first_seen": "2026-12-30T19:50:03+00:00",
    "key": "cad3f28c0dba60e4",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Asia Only",
    "places": [
@@ -16416,7 +16366,7 @@
    "family": "management",
    "first_seen": "2026-12-15T23:43:17+00:00",
    "key": "cb12b4a23cad27d6",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -16496,7 +16446,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "cb9803eaf94d4feb",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: Afghanistan, Albania, Andorra, Argentina, Armenia, Australia…",
    "places": [
@@ -16576,7 +16526,7 @@
    "family": "hr",
    "first_seen": "2026-12-13T18:18:21+00:00",
    "key": "ccda13089f8a828c",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16596,7 +16546,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "cce9c5ade814df05",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16676,7 +16626,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ce3ca4a86e40fd59",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16776,7 +16726,7 @@
    "family": "hr",
    "first_seen": "2026-11-28T20:27:46+00:00",
    "key": "cf7f962e27c7b369",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16816,7 +16766,7 @@
    "family": "sales",
    "first_seen": "2026-12-18T09:59:05+00:00",
    "key": "d07beeec9b2fb15b",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -16877,7 +16827,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d2ec99619cae6a41",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16897,7 +16847,7 @@
    "family": "sales",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "d3085e12f25f3adf",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -16977,7 +16927,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d410663179a1f23b",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17072,7 +17022,7 @@
    "years": 4
   },
   "d4e6f7a7d13b1cbc": {
-   "active": true,
+   "active": false,
    "baseline": true,
    "company": "Novartis",
    "family": "sales",
@@ -17098,7 +17048,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d53513c19422db80",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17158,7 +17108,7 @@
    "family": "ops",
    "first_seen": "2026-12-23T10:43:38+00:00",
    "key": "d6ff667bd2de532a",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17178,7 +17128,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d7087ddba099e536",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17198,7 +17148,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d70ecec30b515a94",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17218,7 +17168,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d76318dfda04ca1e",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17278,7 +17228,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "d8e8dfee1301667a",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17338,7 +17288,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "dac8b55992affbf3",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17378,7 +17328,7 @@
    "family": "management",
    "first_seen": "2026-12-26T10:31:20+00:00",
    "key": "dbedf0134e0b3e47",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -17458,7 +17408,7 @@
    "family": "hr",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "dc56d771d3f545f4",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -17472,7 +17422,7 @@
    "years": null
   },
   "dc9ee98f20200791": {
-   "active": true,
+   "active": false,
    "baseline": true,
    "company": "Deutsche Bank",
    "family": "sales",
@@ -17498,7 +17448,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "dcebeeeef18b09cc",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -17518,7 +17468,7 @@
    "family": "hr",
    "first_seen": "2026-12-01T21:52:50+00:00",
    "key": "dd2c6523f82e0c9e",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, IND",
    "places": [
@@ -17558,7 +17508,7 @@
    "family": "sales",
    "first_seen": "2026-11-16T22:26:15+00:00",
    "key": "de430943b015b4b6",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Mumbai, Maharashtra; Bangalore, Karnataka (onsite)",
    "places": [
@@ -17658,7 +17608,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "def865bb4496d188",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -17698,7 +17648,7 @@
    "family": "sales",
    "first_seen": "2026-12-25T18:55:16+00:00",
    "key": "df5533132e6a0a59",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -17758,7 +17708,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "dfb732c6b97ec4c6",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India, United States",
    "places": [
@@ -18099,7 +18049,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "e498b894d0b2b1ae",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -18139,7 +18089,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "e54c90b2c5154be1",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -18199,7 +18149,7 @@
    "family": "sales",
    "first_seen": "2026-11-24T14:11:06+00:00",
    "key": "e6422160ef0f701b",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -18319,7 +18269,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "e72c60f555a5742b",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -18439,7 +18389,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "e8463a4dff43fa53",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -18599,7 +18549,7 @@
    "family": "ops",
    "first_seen": "2026-12-28T12:13:22+00:00",
    "key": "ea445f7f6be94f88",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Mumbai, Maharashtra, India",
    "places": [
@@ -18639,7 +18589,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ea5bc613b8c9c0a6",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -18679,7 +18629,7 @@
    "family": "management",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ea79fea1d8662bb5",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -18719,7 +18669,7 @@
    "family": "hr",
    "first_seen": "2026-12-02T11:06:19+00:00",
    "key": "eabeee5905c58722",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia…",
    "places": [
@@ -18839,7 +18789,7 @@
    "family": "ops",
    "first_seen": "2026-11-27T13:00:06+00:00",
    "key": "ec5e923ca45b20d0",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -18979,7 +18929,7 @@
    "family": "ops",
    "first_seen": "2026-11-18T20:48:40+00:00",
    "key": "eded507158d85149",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -19019,7 +18969,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "ee7a04966558b83f",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -19160,7 +19110,7 @@
    "family": "hr",
    "first_seen": "2026-12-29T20:17:40+00:00",
    "key": "f07e600b386468d8",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -19180,7 +19130,7 @@
    "family": "sales",
    "first_seen": "2026-12-18T09:59:05+00:00",
    "key": "f0b7c5ee307cb143",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Asia Only",
    "places": [
@@ -19240,7 +19190,7 @@
    "family": "management",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f21d135929b384f2",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Bengaluru, India; Mumbai, India; Bengaluru, India",
    "places": [
@@ -19280,7 +19230,7 @@
    "family": "admin",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f21e04f6bfdd0394",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -19300,7 +19250,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f25d3faddb12524a",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -19360,7 +19310,7 @@
    "family": "sales",
    "first_seen": "2026-11-20T12:03:21+00:00",
    "key": "f3aaa09490bb0fd1",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -19420,7 +19370,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f42cd66ec420a886",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India, United States",
    "places": [
@@ -19440,7 +19390,7 @@
    "family": "hr",
    "first_seen": "2026-12-21T21:14:20+00:00",
    "key": "f49c1266734a95fb",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -19534,7 +19484,7 @@
    "years": 4
   },
   "f525a51e3200372a": {
-   "active": true,
+   "active": false,
    "baseline": false,
    "company": "Deutsche Bank",
    "family": "ops",
@@ -19554,7 +19504,7 @@
    "years": null
   },
   "f54777a595fb21de": {
-   "active": true,
+   "active": false,
    "baseline": false,
    "company": "Deutsche Bank",
    "family": "sales",
@@ -19620,7 +19570,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f643bcd98299a67e",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam…",
    "places": [
@@ -19674,7 +19624,7 @@
    "years": null
   },
   "f74a668ed1ed9bfe": {
-   "active": true,
+   "active": false,
    "baseline": true,
    "company": "Deutsche Bank",
    "family": "sales",
@@ -19760,7 +19710,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f7f57b78d55eff24",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -19860,7 +19810,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "f99dd656e7258bb9",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "stretch",
    "location": "Remote: India",
    "places": [
@@ -19960,7 +19910,7 @@
    "family": "ea",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "fb2096b671d02316",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -20000,7 +19950,7 @@
    "family": "ops",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "fb67ec58a0defda9",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: India",
    "places": [
@@ -20060,7 +20010,7 @@
    "family": "sales",
    "first_seen": "2026-11-13T17:53:58+00:00",
    "key": "fe1e56d1d1361094",
-   "last_seen": "2026-12-31T20:04:39+00:00",
+   "last_seen": "2027-01-01T11:42:55+00:00",
    "level": "fit",
    "location": "Remote: Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan…",
    "places": [
@@ -20155,39 +20105,6 @@
   }
  },
  "runs": [
-  {
-   "active": 361,
-   "at": "2026-12-01T21:52:50+00:00",
-   "new": 12,
-   "sources_failed": [
-    "himalayas",
-    "workday:3M",
-    "workday:Abbott",
-    "workday:BD",
-    "workday:Cisco",
-    "workday:Citi",
-    "workday:GSK",
-    "workday:Gartner",
-    "workday:HP",
-    "workday:Hitachi",
-    "workday:JLL",
-    "workday:Johnson & Johnson",
-    "workday:Kimberly-Clark",
-    "workday:MSD",
-    "workday:Medtronic",
-    "workday:Morgan Stanley",
-    "workday:Morningstar",
-    "workday:Nike",
-    "workday:Pfizer",
-    "workday:S&P Global",
-    "workday:State Street",
-    "workday:Stryker",
-    "workday:Thomson Reuters",
-    "workday:TransUnion",
-    "workday:Workday"
-   ],
-   "sources_ok": 35
-  },
   {
    "active": 359,
    "at": "2026-12-02T11:06:19+00:00",
@@ -22218,7 +22135,47 @@
     "workday:Stryker"
    ],
    "sources_ok": 41
+  },
+  {
+   "active": 257,
+   "at": "2027-01-01T11:42:55+00:00",
+   "new": 2,
+   "sources_failed": [
+    "workable",
+    "workday:3M",
+    "workday:Abbott",
+    "workday:BD",
+    "workday:BlackRock",
+    "workday:Cisco",
+    "workday:Citi",
+    "workday:Deutsche Bank",
+    "workday:Diageo",
+    "workday:GSK",
+    "workday:Gartner",
+    "workday:HP",
+    "workday:Hitachi",
+    "workday:JLL",
+    "workday:Johnson & Johnson",
+    "workday:LSEG",
+    "workday:MSD",
+    "workday:Maersk",
+    "workday:Marsh McLennan",
+    "workday:Mastercard",
+    "workday:Medtronic",
+    "workday:Mondelez",
+    "workday:Morgan Stanley",
+    "workday:Morningstar",
+    "workday:Nike",
+    "workday:Novartis",
+    "workday:Pfizer",
+    "workday:S&P Global",
+    "workday:State Street",
+    "workday:Stryker",
+    "workday:Thomson Reuters",
+    "workday:Workday"
+   ],
+   "sources_ok": 28
   }
  ],
- "updated_at": "2026-12-31T20:04:39+00:00"
+ "updated_at": "2027-01-01T11:42:55+00:00"
 }
